@@ -8,15 +8,6 @@
     <lastBuildDate>Thu, 10 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://byte-mag.ir/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>اگر در WSS بیست دقیقه وقت داشتی تا یکی از باورهای رایج دانشجوهای مهندسی کامپیوتر را به چالش بکشی، کدام باور را انتخاب می‌کردی؟</title>
-      <link>https://byte-mag.ir/mags/00001100/wss-back-cover/</link>
-      <guid isPermaLink="true">https://byte-mag.ir/mags/00001100/wss-back-cover/</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <description>پاسخ پنج مدل هوش مصنوعی به پرسش پشت جلد ویژه‌نامۀ WSS دربارۀ باورهای رایج دانشجویان مهندسی کامپیوتر، به همراه شناسنامۀ شمارۀ دوازدهم بایت.</description>
-      <category>WSS</category>
-      <category>AI</category>
-    </item>
-    <item>
       <title>روایت یازده دورۀ WSS</title>
       <link>https://byte-mag.ir/mags/00001100/wss-timeline/</link>
       <guid isPermaLink="true">https://byte-mag.ir/mags/00001100/wss-timeline/</guid>
@@ -494,6 +485,16 @@
       <description>ابعاد اقتصادی و اجتماعی قطعی اینترنت — شاید سخن گفتن از خسارات قطعی اینترنت بر اقتصاد دیجیتال و تأثیرات روانی ناشی از آن پس از آن‌چه که در این مدت تجربه…</description>
       <dc:creator>سورنا کیا</dc:creator>
       <category>Internet</category>
+    </item>
+    <item>
+      <title>قطعی بزرگ! (بخش اول)</title>
+      <link>https://byte-mag.ir/mags/00001000/Major-Outage/</link>
+      <guid isPermaLink="true">https://byte-mag.ir/mags/00001000/Major-Outage/</guid>
+      <pubDate>Mon, 27 Jul 2026 00:00:00 GMT</pubDate>
+      <description>مروری بر زندانی کردن جهان آزاد در ایران — ۳۲ سال قبل، هنگامی که اینترنت به‌صورت همگانی در اختیار کاربران ایرانی قرار گرفت، کمتر کاربری در کشور تصور می‌کرد که…</description>
+      <dc:creator>سورنا کیا</dc:creator>
+      <category>Internet</category>
+      <category>Network</category>
     </item>
   </channel>
 </rss>
