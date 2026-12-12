@@ -1,0 +1,186 @@
+1:"$Sreact.fragment"
+2:I[979735,["/_next/static/chunks/0sgfejxcrxi91.js","/_next/static/chunks/3r3wldw7syj51.js","/_next/static/chunks/00vu3va802v1d.js","/_next/static/chunks/22tdxox2ojvkf.js","/_next/static/chunks/0oaz9y-7-lnj4.js","/_next/static/chunks/3v4c5hh_9lxux.js","/_next/static/chunks/0bzw9n_9oinv0.js","/_next/static/chunks/2mv5x17-ostju.js"],""]
+3:I[71738,["/_next/static/chunks/0sgfejxcrxi91.js","/_next/static/chunks/3r3wldw7syj51.js","/_next/static/chunks/00vu3va802v1d.js","/_next/static/chunks/22tdxox2ojvkf.js","/_next/static/chunks/0oaz9y-7-lnj4.js","/_next/static/chunks/3v4c5hh_9lxux.js","/_next/static/chunks/0bzw9n_9oinv0.js","/_next/static/chunks/2mv5x17-ostju.js"],"DocSidebar"]
+4:I[593772,["/_next/static/chunks/0sgfejxcrxi91.js","/_next/static/chunks/3r3wldw7syj51.js","/_next/static/chunks/00vu3va802v1d.js","/_next/static/chunks/22tdxox2ojvkf.js","/_next/static/chunks/0oaz9y-7-lnj4.js","/_next/static/chunks/3v4c5hh_9lxux.js","/_next/static/chunks/0bzw9n_9oinv0.js","/_next/static/chunks/2mv5x17-ostju.js"],"TableOfContents"]
+:HL["/img/social-card.png","image"]
+b:X
+10:X
+10:C
+0:{"buildId":"B48BFiCmhsHlf88ZpaX8l","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"mx-auto max-w-7xl px-4 py-10","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"TechArticle\",\"headline\":\"مقدمه\",\"description\":\"ما کی‌ایم، کدنایت از کجا اومده و قراره یک سال با هم چه مسیری رو طی کنیم.\",\"mainEntityOfPage\":\"https://byte-mag.ir/code-night/intro/\",\"url\":\"https://byte-mag.ir/code-night/intro/\",\"inLanguage\":\"fa-IR\",\"isAccessibleForFree\":true,\"image\":[\"https://byte-mag.ir/img/social-card.png\"],\"author\":[{\"@type\":\"Person\",\"name\":\"حسین میرزابیگی\",\"url\":\"https://byte-mag.ir/authors/HosseinMirzabeigi/\"}],\"publisher\":{\"@type\":\"Organization\",\"name\":\"نشریه‌ی علمی فرهنگی بایت\",\"url\":\"https://byte-mag.ir\"}}"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"کدنایت\",\"item\":\"https://byte-mag.ir/code-night/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"مقدمه\",\"item\":\"https://byte-mag.ir/code-night/intro/\"}]}"}}],["$","nav",null,{"data-iv":"ignore","aria-label":"مسیر صفحه","className":"mb-6 flex items-center gap-2 text-sm text-muted-foreground","children":[["$","span","/code-night",{"className":"flex items-center gap-2","children":[null,["$","$L2",null,{"href":"/code-night","className":"hover:text-foreground","children":"کدنایت"}]]}]]}],["$","div",null,{"className":"lg:grid lg:grid-cols-[15rem_minmax(0,1fr)] lg:gap-10 xl:grid-cols-[15rem_minmax(0,1fr)_14rem]","children":[["$","aside",null,{"data-iv":"ignore","className":"hidden lg:block","children":["$","div",null,{"className":"sticky top-20 max-h-[calc(100dvh-6rem)] overflow-y-auto scroll-subtle pb-6","children":["$","$L3",null,{"title":"کدنایت","ariaLabel":"یادداشت‌های کدنایت","firstNumber":0,"items":[{"url":"/code-night/intro","title":"مقدمه","section":""}]}]}]}],["$","article",null,{"className":"min-w-0","data-iv":"article","children":[["$","p",null,{"data-iv":"kicker","className":"sr-only","children":"کدنایت"}],["$","img",null,{"data-iv":"cover","src":"/img/social-card.png","alt":"","width":1200,"height":630,"className":"hidden"}],["$","header",null,{"className":"mb-8 border-b pb-8","children":[["$","div",null,{"data-iv":"ignore","className":"mb-3 flex flex-wrap items-center gap-3 text-sm","children":[null,["$","span",null,{"dir":"ltr","className":"font-mono text-xs text-muted-foreground","children":[["$","span",null,{"className":"text-warning","aria-hidden":true,"children":"★"}]," ","night ","00"]}]]}],["$","h1",null,{"className":"text-balance text-3xl font-black leading-[1.6] md:text-[2.1rem]","children":"مقدمه"}],["$","p",null,{"data-iv":"subtitle","className":"mt-4 text-lg leading-9 text-muted-foreground","children":"ما کی‌ایم، کدنایت از کجا اومده و قراره یک سال با هم چه مسیری رو طی کنیم."}],["$","div",null,{"className":"mt-6","children":["$","ul",null,{"data-iv":"authors","className":"flex flex-wrap items-center gap-x-4 gap-y-2","children":[["$","li","HosseinMirzabeigi",{"children":["$","$L2",null,{"href":"/authors/HosseinMirzabeigi","data-iv":"author","className":"flex items-center gap-2 text-sm transition-colors hover:text-issue","children":[null,["$","span",null,{"className":"font-medium","children":"حسین میرزابیگی"}]]}]}]]}]}]]}],["$","div",null,{"className":"mb-8 grid gap-3 lg:hidden","data-iv":"ignore","children":[["$","details",null,{"className":"rounded-lg border bg-muted/40 p-4","children":[["$","summary",null,{"className":"cursor-pointer font-bold","children":"یادداشت‌های کدنایت"}],["$","div",null,{"className":"mt-3","children":"$0:data:0:rsc:props:children:0:props:children:3:props:children:0:props:children:props:children"}]]}],["$","details",null,{"className":"rounded-lg border bg-muted/40 p-4","children":[["$","summary",null,{"className":"cursor-pointer font-bold","children":"فهرست مطلب"}],["$","div",null,{"className":"mt-3","children":["$","$L4",null,{"headings":[{"id":"ما-کیایم","text":"ما کی‌ایم؟","level":2},{"id":"قراره-چی-بخونیم","text":"قراره چی بخونیم؟","level":2},{"id":"یادداشتها-چه-شکلیان","text":"یادداشت‌ها چه شکلی‌ان؟","level":2},{"id":"این-راه-یکطرفه-نیست","text":"این راه یک‌طرفه نیست","level":2}]}]}]]}]]}],"$L5",null]}],"$L6"]}]]}],["$L7","$L8"],"$L9"]}],"isPartial":"$@a","staleTime":"$b","varyParams":null},{"rsc":"$Lc","isPartial":"$@d","staleTime":"$b","varyParams":null},{"rsc":"$Le","isPartial":"$@f","staleTime":"$b","varyParams":"$10"},{"rsc":"$L11","isPartial":"$@12","staleTime":"$b","varyParams":null}],"isUpgradeableISRFallback":false,"a":"$@13","rootVaryParams":null,"needsRuntimeRequest":"$@14"}
+17:I[804054,["/_next/static/chunks/0sgfejxcrxi91.js","/_next/static/chunks/3r3wldw7syj51.js","/_next/static/chunks/00vu3va802v1d.js","/_next/static/chunks/22tdxox2ojvkf.js","/_next/static/chunks/0oaz9y-7-lnj4.js","/_next/static/chunks/3v4c5hh_9lxux.js"],"OutletBoundary"]
+18:"$Sreact.suspense"
+1a:I[804054,["/_next/static/chunks/0sgfejxcrxi91.js","/_next/static/chunks/3r3wldw7syj51.js","/_next/static/chunks/00vu3va802v1d.js","/_next/static/chunks/22tdxox2ojvkf.js","/_next/static/chunks/0oaz9y-7-lnj4.js","/_next/static/chunks/3v4c5hh_9lxux.js"],"ViewportBoundary"]
+1b:I[804054,["/_next/static/chunks/0sgfejxcrxi91.js","/_next/static/chunks/3r3wldw7syj51.js","/_next/static/chunks/00vu3va802v1d.js","/_next/static/chunks/22tdxox2ojvkf.js","/_next/static/chunks/0oaz9y-7-lnj4.js","/_next/static/chunks/3v4c5hh_9lxux.js"],"MetadataBoundary"]
+1c:I[978246,["/_next/static/chunks/0sgfejxcrxi91.js","/_next/static/chunks/3r3wldw7syj51.js","/_next/static/chunks/00vu3va802v1d.js","/_next/static/chunks/22tdxox2ojvkf.js","/_next/static/chunks/0oaz9y-7-lnj4.js","/_next/static/chunks/3v4c5hh_9lxux.js"],"IconMark"]
+1d:I[591915,["/_next/static/chunks/0sgfejxcrxi91.js","/_next/static/chunks/3r3wldw7syj51.js","/_next/static/chunks/00vu3va802v1d.js","/_next/static/chunks/22tdxox2ojvkf.js","/_next/static/chunks/0oaz9y-7-lnj4.js","/_next/static/chunks/3v4c5hh_9lxux.js"],"default"]
+1e:I[344916,["/_next/static/chunks/0sgfejxcrxi91.js","/_next/static/chunks/3r3wldw7syj51.js","/_next/static/chunks/00vu3va802v1d.js","/_next/static/chunks/22tdxox2ojvkf.js","/_next/static/chunks/0oaz9y-7-lnj4.js","/_next/static/chunks/3v4c5hh_9lxux.js"],"default"]
+:HL["/_next/static/chunks/1f1doa0y1tv41.css","style"]
+5:["$","div",null,{"className":"prose max-w-none","data-iv":"body","children":[["$","p",null,{"children":"سلام بچه‌ها"}],"\n",["$","p",null,{"children":"اگه مدرسه خونهٔ دومتون بوده، به خونهٔ سومتون خوش اومدید. از طرف تیم کدنایت ورودتون به دانشکده رو تبریک می‌گم و امیدوارم از دوران دانشجویی حسابی لذت ببرید."}],"\n",["$","p",null,{"children":"اگه تا اینجا اومدید، احتمالاً این سؤال تو ذهنتون هست که این کدنایت دیگه چیه و ما کی‌ایم. جوابش همین‌جاست، توی همین مقدمه. قراره کمی دربارهٔ مسیری که با هم می‌ریم حرف بزنیم."}],"\n",["$","h2",null,{"id":"ما-کیایم","children":["$","$L2",null,{"href":"#ما-کیایم","className":"heading-anchor","children":"ما کی‌ایم؟"}]}],"\n",["$","p",null,{"children":"اول از خودمون بگم. بایت نشریهٔ علمی فرهنگی دانشکده‌ست و کدنایت پروژهٔ امسال تیم بایته؛ پروژه‌ای که مخاطبش مستقیماً شمایید، یعنی ورودی‌های جدید. قراره یک سال کنار هم چیزای تازه یاد بگیریم."}],"\n",["$","h2",null,{"id":"قراره-چی-بخونیم","children":["$","$L2",null,{"href":"#قراره-چی-بخونیم","className":"heading-anchor","children":"قراره چی بخونیم؟"}]}],"\n",["$","p",null,{"children":"نگران نباشید، سراغ مطالب سنگین و پیچیده نمی‌ریم. هر یادداشت به درد همین روزهای شما می‌خوره و دو جور مطلب داریم:"}],"\n",["$","ul",null,{"children":["\n",["$","li",null,{"children":[["$","strong",null,{"children":"مفاهیم عمومی دنیای کامپیوتر:"}]," اصطلاح‌ها و ابزارهایی که هر دانشجوی کامپیوتری از روز اول باید بدونه تا توی محیط جدید احساس غریبی نکنه (مثلاً ترمینال چیه، گیت به چه دردی می‌خوره)."]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"تجربه و ترفند:"}]," چه قبلاً کد زده باشید چه تازه شروع کرده باشید، نکته‌های ریز و تجربه‌های واقعی بهتون می‌گیم که توی یادگیری و کار عملی کمتر گیر کنید."]}],"\n"]}],"\n",["$","h2",null,{"id":"یادداشتها-چه-شکلیان","children":["$","$L2",null,{"href":"#یادداشتها-چه-شکلیان","className":"heading-anchor","children":"یادداشت‌ها چه شکلی‌ان؟"}]}],"\n",["$","p",null,{"children":"از نوشتنمون هم بگم. می‌دونیم وسط شلوغی کلاس‌ها و ترم اول حوصلهٔ متن طولانی و خشک ندارید، برای همین یادداشت‌ها کوتاهن و یکراست می‌رن سر اصل مطلب؛ یه استراحت بین دو کلاس براشون کافیه. موضوع رو با مثال‌های واقعی توضیح می‌دیم، از اشتباه‌هایی که خودمون قبلاً کردیم می‌گیم و آخرش هم یه چالش کوچیک می‌ذاریم که ذهنتون درگیر بمونه."}],"\n",["$","h2",null,{"id":"این-راه-یکطرفه-نیست","children":["$","$L2",null,{"href":"#این-راه-یکطرفه-نیست","className":"heading-anchor","children":"این راه یک‌طرفه نیست"}]}],"\n",["$","p",null,{"children":"ما می‌نویسیم، ولی کدنایت وقتی جون می‌گیره که شما هم وسط ماجرا باشید. هر جا سؤالی داشتید، به چیزی برخوردید که گنگ بود یا دلتون خواست دربارهٔ موضوعی بنویسیم، بهمون بگید. اگه هم نوشتن بهتون چسبید، درِ تیم کدنایت و نشریهٔ بایت همیشه به روتون بازه و خوشحال می‌شیم نویسندهٔ تیم بشید."}],"\n",["$","p",null,{"children":"یک بار دیگه ورودتون مبارک. ترم پر از یادگیری، تجربهٔ تازه و خاطره‌های خفن داشته باشید!"}],"\n",["$","div",null,{"className":"not-prose mt-10 flex flex-wrap items-center gap-3 border-t pt-6","children":[["$","div",null,{"className":"flex items-center gap-3 text-sm leading-7","children":[["$","svg",null,{"viewBox":"104 14 132 150","aria-hidden":true,"className":"h-12 w-auto shrink-0 text-foreground","children":[["$","path",null,{"d":"M189 36 A64 64 0 1 0 189 156 A55 55 0 0 1 189 36Z","style":{"fill":"var(--mark-moon, light-dark(#6350ad, #b5a4f5))"}}],["$","path",null,{"d":"M168 72 C154 72 159 94 149 96 C159 98 154 120 168 120 M184 72 C198 72 193 94 203 96 C193 98 198 120 184 120","fill":"none","stroke":"currentColor","strokeWidth":"5","strokeLinecap":"round"}],["$","path",null,{"d":"M215 43 Q216 54 226 56 Q216 58 215 69 Q213 58 203 56 Q213 54 215 43Z","style":{"fill":"light-dark(#c89536, #f4d99f)"}}],["$","circle",null,{"cx":"229","cy":"89","r":"2.5","style":{"fill":"var(--mark-moon, light-dark(#6350ad, #b5a4f5))"}}],["$","circle",null,{"cx":"199","cy":"25","r":"2","style":{"fill":"var(--mark-moon, light-dark(#6350ad, #b5a4f5))"},"opacity":".7"}]]}],["$","div",null,{"className":"font-bold [&>p]:m-0","children":"$L15"}]]}],"$L16"]}]]}]
+6:["$","aside",null,{"className":"hidden xl:block","children":["$","div",null,{"className":"sticky top-20 max-h-[calc(100dvh-6rem)] overflow-y-auto scroll-subtle pb-6","children":["$","$L4",null,{"headings":"$0:data:0:rsc:props:children:0:props:children:3:props:children:1:props:children:3:props:children:1:props:children:1:props:children:props:headings"}]}]}]
+7:["$","script","script-0",{"src":"/_next/static/chunks/0bzw9n_9oinv0.js","async":true}]
+8:["$","script","script-1",{"src":"/_next/static/chunks/2mv5x17-ostju.js","async":true}]
+9:["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]
+c:["$","$1","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#12151c"}],["$","meta","3",{"name":"theme-color","content":"#e8ebf2","media":"(prefers-color-scheme: light)"}],["$","meta","4",{"name":"theme-color","content":"#12151c","media":"(prefers-color-scheme: dark)"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1b",null,{"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"مقدمه | بایت"}],["$","meta","1",{"name":"description","content":"ما کی‌ایم، کدنایت از کجا اومده و قراره یک سال با هم چه مسیری رو طی کنیم."}],["$","meta","2",{"name":"application-name","content":"نشریه‌ی علمی فرهنگی بایت"}],["$","link","3",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","link","4",{"rel":"canonical","href":"https://byte-mag.ir/code-night/intro/"}],["$","link","5",{"rel":"alternate","type":"application/rss+xml","href":"https://byte-mag.ir/feed.xml"}],["$","meta","6",{"property":"og:title","content":"مقدمه"}],["$","meta","7",{"property":"og:description","content":"ما کی‌ایم، کدنایت از کجا اومده و قراره یک سال با هم چه مسیری رو طی کنیم."}],["$","meta","8",{"property":"og:url","content":"https://byte-mag.ir/code-night/intro/"}],["$","meta","9",{"property":"og:site_name","content":"نشریه‌ی علمی فرهنگی بایت"}],["$","meta","10",{"property":"og:locale","content":"fa_IR"}],["$","meta","11",{"property":"og:image","content":"https://byte-mag.ir/img/social-card.png"}],["$","meta","12",{"property":"og:image:type","content":"image/png"}],["$","meta","13",{"property":"og:image:width","content":"2400"}],["$","meta","14",{"property":"og:image:height","content":"1350"}],["$","meta","15",{"property":"og:image:alt","content":"مقدمه"}],["$","meta","16",{"property":"og:type","content":"website"}],["$","meta","17",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","18",{"name":"twitter:title","content":"مقدمه"}],["$","meta","19",{"name":"twitter:description","content":"ما کی‌ایم، کدنایت از کجا اومده و قراره یک سال با هم چه مسیری رو طی کنیم."}],["$","meta","20",{"name":"twitter:image","content":"https://byte-mag.ir/img/social-card.png"}],["$","link","21",{"rel":"icon","href":"/icon.svg","type":"image/svg+xml"}],["$","link","22",{"rel":"icon","href":"/img/favicon.ico","sizes":"any"}],["$","$L1c","23",{}]]}]}]}],null]}]
+e:["$","$1","c",{"children":[null,["$","$L1d",null,{"parallelRouterKey":"children","template":["$","$L1e",null,{}]}]]}]
+1f:Tec4,:root {
+  --cn-lavender: #b5a4f5;
+  --cn-gold: #f4d99f;
+  --cn-code-bg: #171e34;
+  --cn-code-lavender: #b5a4f5;
+  --cn-code-gold: #f4d99f;
+  --cn-code-bar: #121830;
+  --cn-code-line: #262f4c;
+  --cn-code-fg: #f5f3ff;
+  --cn-code-muted: #9da6bf;
+  --cn-code-dim: #4a5372;
+  --cn-code-console: #0d1224;
+  --background: #0d1224;
+  --foreground: #f5f3ff;
+  --card: #171e34;
+  --card-foreground: #f5f3ff;
+  --popover: #171e34;
+  --popover-foreground: #f5f3ff;
+  --primary: #b5a4f5;
+  --primary-foreground: #0d1224;
+  --secondary: #1d2541;
+  --secondary-foreground: #f5f3ff;
+  --muted: #171e34;
+  --muted-foreground: #9da6bf;
+  --accent: #b5a4f5;
+  --accent-foreground: #0d1224;
+  --accent-soft: color-mix(in oklab, #b5a4f5 28%, #0d1224);
+  --destructive: #f2a7b8;
+  --destructive-foreground: #0d1224;
+  --success: #a8d8b9;
+  --warning: #f4d99f;
+  --info: #90c8f6;
+  --border: #262f4c;
+  --input: #262f4c;
+  --ring: #b5a4f5;
+  --issue-accent: #b5a4f5;
+}
+@media (prefers-color-scheme: light) {
+  :root:not(.dark) {
+  --cn-lavender: #6350ad;
+  --cn-gold: #c89536;
+  --cn-code-bg: #171e34;
+  --cn-code-lavender: #b5a4f5;
+  --cn-code-gold: #f4d99f;
+  --cn-code-bar: #121830;
+  --cn-code-line: #262f4c;
+  --cn-code-fg: #f5f3ff;
+  --cn-code-muted: #9da6bf;
+  --cn-code-dim: #4a5372;
+  --cn-code-console: #0d1224;
+  --background: #f3f0fa;
+  --foreground: #30234f;
+  --card: #ffffff;
+  --card-foreground: #30234f;
+  --popover: #ffffff;
+  --popover-foreground: #30234f;
+  --primary: #6350ad;
+  --primary-foreground: #ffffff;
+  --secondary: #ece7fa;
+  --secondary-foreground: #30234f;
+  --muted: #ece7fa;
+  --muted-foreground: #6e6890;
+  --accent: #6350ad;
+  --accent-foreground: #ffffff;
+  --accent-soft: #ddd5f6;
+  --destructive: #b24a6a;
+  --destructive-foreground: #ffffff;
+  --success: #3f7f5a;
+  --warning: #c89536;
+  --info: #2f6fa6;
+  --border: #dcd4f0;
+  --input: #dcd4f0;
+  --ring: #6350ad;
+  --issue-accent: #6350ad;
+  }
+}
+.dark {
+  --cn-lavender: #b5a4f5;
+  --cn-gold: #f4d99f;
+  --cn-code-bg: #171e34;
+  --cn-code-lavender: #b5a4f5;
+  --cn-code-gold: #f4d99f;
+  --cn-code-bar: #121830;
+  --cn-code-line: #262f4c;
+  --cn-code-fg: #f5f3ff;
+  --cn-code-muted: #9da6bf;
+  --cn-code-dim: #4a5372;
+  --cn-code-console: #0d1224;
+  --background: #0d1224;
+  --foreground: #f5f3ff;
+  --card: #171e34;
+  --card-foreground: #f5f3ff;
+  --popover: #171e34;
+  --popover-foreground: #f5f3ff;
+  --primary: #b5a4f5;
+  --primary-foreground: #0d1224;
+  --secondary: #1d2541;
+  --secondary-foreground: #f5f3ff;
+  --muted: #171e34;
+  --muted-foreground: #9da6bf;
+  --accent: #b5a4f5;
+  --accent-foreground: #0d1224;
+  --accent-soft: color-mix(in oklab, #b5a4f5 28%, #0d1224);
+  --destructive: #f2a7b8;
+  --destructive-foreground: #0d1224;
+  --success: #a8d8b9;
+  --warning: #f4d99f;
+  --info: #90c8f6;
+  --border: #262f4c;
+  --input: #262f4c;
+  --ring: #b5a4f5;
+  --issue-accent: #b5a4f5;
+}
+.light {
+  --cn-lavender: #6350ad;
+  --cn-gold: #c89536;
+  --cn-code-bg: #171e34;
+  --cn-code-lavender: #b5a4f5;
+  --cn-code-gold: #f4d99f;
+  --cn-code-bar: #121830;
+  --cn-code-line: #262f4c;
+  --cn-code-fg: #f5f3ff;
+  --cn-code-muted: #9da6bf;
+  --cn-code-dim: #4a5372;
+  --cn-code-console: #0d1224;
+  --background: #f3f0fa;
+  --foreground: #30234f;
+  --card: #ffffff;
+  --card-foreground: #30234f;
+  --popover: #ffffff;
+  --popover-foreground: #30234f;
+  --primary: #6350ad;
+  --primary-foreground: #ffffff;
+  --secondary: #ece7fa;
+  --secondary-foreground: #30234f;
+  --muted: #ece7fa;
+  --muted-foreground: #6e6890;
+  --accent: #6350ad;
+  --accent-foreground: #ffffff;
+  --accent-soft: #ddd5f6;
+  --destructive: #b24a6a;
+  --destructive-foreground: #ffffff;
+  --success: #3f7f5a;
+  --warning: #c89536;
+  --info: #2f6fa6;
+  --border: #dcd4f0;
+  --input: #dcd4f0;
+  --ring: #6350ad;
+  --issue-accent: #6350ad;
+}11:["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1f1doa0y1tv41.css","precedence":"next"}]],[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"$1f"}}],"$L20"]]}]
+14:true
+15:["$","p",null,{"children":"تیم کدنایت، نشریهٔ علمی فرهنگی بایت"}]
+16:["$","a",null,{"href":"https://t.me/codenight_byte","target":"_blank","rel":"noopener noreferrer","dir":"ltr","className":"ms-auto inline-flex items-center gap-2 rounded-full bg-issue/10 px-3 py-1.5 font-sans text-sm font-semibold text-issue no-underline transition-colors hover:bg-issue/20 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-issue","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":16,"height":16,"fill":"currentColor","viewBox":"0 0 24 24","aria-hidden":"true","children":[["$","title",null,{"children":"Telegram"}],["$","path",null,{"d":"M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"}]]}],"@codenight_byte"]}]
+19:null
+20:["$","div",null,{"data-code-night":true,"children":["$","$L1d",null,{"parallelRouterKey":"children","template":["$","$L1e",null,{}]}]}]
+b:300
+b:C
+13:0
+d:"$undefined"
+f:"$undefined"
+12:"$undefined"
+a:"$undefined"

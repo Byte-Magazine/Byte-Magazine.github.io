@@ -1,0 +1,186 @@
+1:"$Sreact.fragment"
+2:I[10010,["/_next/static/chunks/0sgfejxcrxi91.js","/_next/static/chunks/3r3wldw7syj51.js","/_next/static/chunks/00vu3va802v1d.js","/_next/static/chunks/22tdxox2ojvkf.js","/_next/static/chunks/0oaz9y-7-lnj4.js","/_next/static/chunks/3v4c5hh_9lxux.js","/_next/static/chunks/2wcfcs-onq6dn.js"],"Reveal"]
+3:I[247345,["/_next/static/chunks/0sgfejxcrxi91.js","/_next/static/chunks/3r3wldw7syj51.js","/_next/static/chunks/00vu3va802v1d.js","/_next/static/chunks/22tdxox2ojvkf.js","/_next/static/chunks/0oaz9y-7-lnj4.js","/_next/static/chunks/3v4c5hh_9lxux.js","/_next/static/chunks/2wcfcs-onq6dn.js"],"Magnetic"]
+4:I[278393,["/_next/static/chunks/0sgfejxcrxi91.js","/_next/static/chunks/3r3wldw7syj51.js","/_next/static/chunks/00vu3va802v1d.js","/_next/static/chunks/22tdxox2ojvkf.js","/_next/static/chunks/0oaz9y-7-lnj4.js","/_next/static/chunks/3v4c5hh_9lxux.js","/_next/static/chunks/2wcfcs-onq6dn.js"],"Button"]
+5:I[979735,["/_next/static/chunks/0sgfejxcrxi91.js","/_next/static/chunks/3r3wldw7syj51.js","/_next/static/chunks/00vu3va802v1d.js","/_next/static/chunks/22tdxox2ojvkf.js","/_next/static/chunks/0oaz9y-7-lnj4.js","/_next/static/chunks/3v4c5hh_9lxux.js","/_next/static/chunks/2wcfcs-onq6dn.js"],""]
+6:I[407553,["/_next/static/chunks/0sgfejxcrxi91.js","/_next/static/chunks/3r3wldw7syj51.js","/_next/static/chunks/00vu3va802v1d.js","/_next/static/chunks/22tdxox2ojvkf.js","/_next/static/chunks/0oaz9y-7-lnj4.js","/_next/static/chunks/3v4c5hh_9lxux.js","/_next/static/chunks/2wcfcs-onq6dn.js"],"default"]
+7:I[933588,["/_next/static/chunks/0sgfejxcrxi91.js","/_next/static/chunks/3r3wldw7syj51.js","/_next/static/chunks/00vu3va802v1d.js","/_next/static/chunks/22tdxox2ojvkf.js","/_next/static/chunks/0oaz9y-7-lnj4.js","/_next/static/chunks/3v4c5hh_9lxux.js","/_next/static/chunks/2wcfcs-onq6dn.js"],"TiltCard"]
+10:X
+0:{"buildId":"B48BFiCmhsHlf88ZpaX8l","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"children":[["$","section",null,{"className":"relative overflow-hidden border-b","children":[["$","div",null,{"aria-hidden":true,"className":"pointer-events-none absolute inset-0 opacity-80 [background:radial-gradient(1.5px_1.5px_at_12%_22%,var(--cn-lavender)_99%,transparent),radial-gradient(1.2px_1.2px_at_28%_78%,var(--cn-lavender)_99%,transparent),radial-gradient(2px_2px_at_46%_14%,var(--cn-gold)_99%,transparent),radial-gradient(1.2px_1.2px_at_64%_86%,var(--cn-lavender)_99%,transparent),radial-gradient(1.6px_1.6px_at_88%_30%,var(--cn-gold)_99%,transparent),radial-gradient(1.2px_1.2px_at_94%_70%,var(--cn-lavender)_99%,transparent)]"}],["$","div",null,{"className":"relative mx-auto grid max-w-6xl items-center gap-12 px-4 pt-14 pb-16 md:pt-20 md:pb-20 lg:grid-cols-[1.15fr_0.85fr]","children":[["$","div",null,{"children":[["$","$L2",null,{"children":["$","h1",null,{"className":"text-4xl font-black leading-[1.35] md:text-6xl","children":["یادداشت‌های شبانه",["$","span",null,{"className":"block text-[var(--cn-lavender)]","children":"از دنیای علوم کامپیوتر"}]]}]}],["$","$L2",null,{"delay":220,"children":["$","p",null,{"className":"mt-6 max-w-xl text-lg leading-9 text-muted-foreground","children":"کمی علوم کامپیوتر قبل از خواب؛ یادداشت‌های کوتاه برای شما ورودی‌ها."}]}],["$","$L2",null,{"delay":380,"children":["$","div",null,{"className":"mt-9 flex flex-wrap items-center gap-3","children":[["$","$L3",null,{"children":["$","$L4",null,{"data-slot":"button","className":"group/button inline-flex shrink-0 items-center justify-center border border-transparent bg-clip-padding whitespace-nowrap transition-all outline-none select-none focus-visible:border-ring focus-visible:ring-1 focus-visible:ring-ring/50 active:not-aria-[haspopup]:translate-y-px disabled:pointer-events-none disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-1 aria-invalid:ring-destructive/20 dark:aria-invalid:border-destructive/50 dark:aria-invalid:ring-destructive/40 [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-4 bg-primary text-primary-foreground hover:bg-primary/80 gap-1.5 has-data-[icon=inline-end]:pe-2 has-data-[icon=inline-start]:ps-2 h-11 rounded-xl px-5 text-sm font-bold","nativeButton":false,"render":["$","$L5",null,{"href":"/code-night/intro","children":["شروع از مقدمه",["$","$L6",null,{"icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"size-4"}]]}]}]}],["$","$L4",null,{"data-slot":"button","className":"group/button inline-flex shrink-0 items-center justify-center border bg-clip-padding font-medium whitespace-nowrap transition-all outline-none select-none focus-visible:border-ring focus-visible:ring-1 focus-visible:ring-ring/50 active:not-aria-[haspopup]:translate-y-px disabled:pointer-events-none disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-1 aria-invalid:ring-destructive/20 dark:aria-invalid:border-destructive/50 dark:aria-invalid:ring-destructive/40 [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-4 border-border bg-background hover:bg-muted hover:text-foreground aria-expanded:bg-muted aria-expanded:text-foreground dark:border-input dark:bg-input/30 dark:hover:bg-input/50 gap-1.5 has-data-[icon=inline-end]:pe-2 has-data-[icon=inline-start]:ps-2 h-11 rounded-xl px-5 text-sm","nativeButton":false,"render":["$","a",null,{"href":"#notes","children":"فهرست یادداشت‌ها"}]}]]}]}]]}],["$","$L2",null,{"delay":200,"className":"order-first lg:order-none","children":["$","$L7",null,{"strength":6,"className":"mx-auto w-fit","children":["$","div",null,{"className":"grid justify-items-center gap-4 rounded-3xl border bg-card/60 px-10 py-9 backdrop-blur-sm","children":["$L8","$L9","$La"]}]}]}]]}]]}],"$Lb","$Lc"]}],["$Ld"],"$Le"]}],"isPartial":"$@f","staleTime":"$10","varyParams":null},{"rsc":"$L11","isPartial":"$@12","staleTime":"$10","varyParams":null},{"rsc":"$L13","isPartial":"$@14","staleTime":"$10","varyParams":null}],"isUpgradeableISRFallback":false,"a":"$@15","rootVaryParams":null,"needsRuntimeRequest":"$@16"}
+19:I[804054,["/_next/static/chunks/0sgfejxcrxi91.js","/_next/static/chunks/3r3wldw7syj51.js","/_next/static/chunks/00vu3va802v1d.js","/_next/static/chunks/22tdxox2ojvkf.js","/_next/static/chunks/0oaz9y-7-lnj4.js","/_next/static/chunks/3v4c5hh_9lxux.js"],"OutletBoundary"]
+1a:"$Sreact.suspense"
+1c:I[804054,["/_next/static/chunks/0sgfejxcrxi91.js","/_next/static/chunks/3r3wldw7syj51.js","/_next/static/chunks/00vu3va802v1d.js","/_next/static/chunks/22tdxox2ojvkf.js","/_next/static/chunks/0oaz9y-7-lnj4.js","/_next/static/chunks/3v4c5hh_9lxux.js"],"ViewportBoundary"]
+1d:I[804054,["/_next/static/chunks/0sgfejxcrxi91.js","/_next/static/chunks/3r3wldw7syj51.js","/_next/static/chunks/00vu3va802v1d.js","/_next/static/chunks/22tdxox2ojvkf.js","/_next/static/chunks/0oaz9y-7-lnj4.js","/_next/static/chunks/3v4c5hh_9lxux.js"],"MetadataBoundary"]
+1e:I[978246,["/_next/static/chunks/0sgfejxcrxi91.js","/_next/static/chunks/3r3wldw7syj51.js","/_next/static/chunks/00vu3va802v1d.js","/_next/static/chunks/22tdxox2ojvkf.js","/_next/static/chunks/0oaz9y-7-lnj4.js","/_next/static/chunks/3v4c5hh_9lxux.js"],"IconMark"]
+:HL["/_next/static/chunks/1f1doa0y1tv41.css","style"]
+8:["$","svg",null,{"viewBox":"104 14 132 150","aria-hidden":true,"className":"h-36 w-auto text-foreground md:h-48","children":[["$","path",null,{"d":"M189 36 A64 64 0 1 0 189 156 A55 55 0 0 1 189 36Z","style":{"fill":"var(--mark-moon, light-dark(#6350ad, #b5a4f5))"}}],["$","path",null,{"d":"M168 72 C154 72 159 94 149 96 C159 98 154 120 168 120 M184 72 C198 72 193 94 203 96 C193 98 198 120 184 120","fill":"none","stroke":"currentColor","strokeWidth":"5","strokeLinecap":"round"}],["$","path",null,{"d":"M215 43 Q216 54 226 56 Q216 58 215 69 Q213 58 203 56 Q213 54 215 43Z","style":{"fill":"light-dark(#c89536, #f4d99f)"}}],["$","circle",null,{"cx":"229","cy":"89","r":"2.5","style":{"fill":"var(--mark-moon, light-dark(#6350ad, #b5a4f5))"}}],["$","circle",null,{"cx":"199","cy":"25","r":"2","style":{"fill":"var(--mark-moon, light-dark(#6350ad, #b5a4f5))"},"opacity":".7"}]]}]
+9:["$","span",null,{"dir":"ltr","className":"text-4xl md:text-5xl","children":["$","span",null,{"className":"font-mono font-bold tracking-tight","children":["code",["$","span",null,{"className":"text-[var(--cn-lavender)]","children":"night"}],["$","span",null,{"className":"text-[var(--cn-gold)]","children":";"}]]}]}]
+a:["$","p",null,{"dir":"ltr","className":"font-mono text-sm tracking-wide text-muted-foreground","children":"A little CS before you sleep."}]
+b:["$","section",null,{"id":"notes","className":"mx-auto max-w-6xl scroll-mt-20 px-4 py-16","children":[["$","h2",null,{"className":"text-2xl font-black","children":"یادداشت‌ها"}],["$","div",null,{"className":"mt-10 space-y-14","children":[["$","$L2","0",{"as":"section","children":[null,["$","ol",null,{"className":"grid gap-4 md:grid-cols-2","children":[["$","li","/code-night/intro",{"children":["$","$L5",null,{"href":"/code-night/intro","className":"group flex h-full gap-4 rounded-2xl border bg-card p-5 transition-[border-color,transform] duration-200 hover:-translate-y-0.5 hover:border-issue","children":[["$","span",null,{"dir":"ltr","className":"grid size-14 shrink-0 place-items-center rounded-2xl bg-issue/15 font-mono text-lg font-bold text-issue","children":"00"}],["$","span",null,{"className":"min-w-0 flex-1","children":[["$","span",null,{"className":"block text-lg font-black leading-8","children":"مقدمه"}],["$","span",null,{"className":"mt-1 block text-sm leading-7 text-muted-foreground","children":"ما کی‌ایم، کدنایت از کجا اومده و قراره یک سال با هم چه مسیری رو طی کنیم."}],["$","span",null,{"className":"mt-3 flex flex-wrap gap-2 text-xs","children":["$","span",null,{"className":"inline-flex items-center gap-1 rounded-full bg-secondary px-2.5 py-0.5 text-secondary-foreground","children":[["$","$L6",null,{"icon":{"name":"clock","size":24,"node":[["circle",{"cx":"12","cy":"12","r":"10","key":"1mglay"}],["path",{"d":"M12 6v6l4 2","key":"mmk7yg"}]]},"className":"size-3","aria-hidden":true}],"۲"," دقیقه"]}]}]]}],["$","$L6",null,{"icon":"$0:data:0:rsc:props:children:0:props:children:0:props:children:1:props:children:0:props:children:2:props:children:props:children:0:props:children:props:render:props:children:1:props:icon","className":"mt-1 size-4 shrink-0 text-muted-foreground transition-transform group-hover:-translate-x-1 group-hover:text-issue"}]]}]}]]}]]}]]}]]}]
+c:["$","section",null,{"className":"mx-auto max-w-6xl px-4 pb-16","children":["$","div",null,{"className":"rounded-2xl border bg-card p-6 md:p-8","children":[["$","h2",null,{"className":"text-xl font-black","children":"راهنمای کادرها"}],["$","p",null,{"className":"mt-2 text-muted-foreground","children":"رنگ و آیکون هر کادر نوع آن را نشان می‌دهد. پاسخ تمرین‌ها پنهان است و با یک کلیک باز می‌شود."}],["$","ul",null,{"className":"mt-5 flex flex-wrap gap-2","children":[["$","li","مفهوم",{"className":"inline-flex items-center gap-1.5 rounded-xl border px-3.5 py-1.5 text-sm font-bold border-info/30 bg-info/[0.08] text-info","children":[["$","$L6",null,{"icon":{"name":"info","size":24,"node":[["circle",{"cx":"12","cy":"12","r":"10","key":"1mglay"}],["path",{"d":"M12 16v-4","key":"1dtifu"}],["path",{"d":"M12 8h.01","key":"e9boi3"}]]},"className":"size-4 text-info","aria-hidden":true}],["$","span",null,{"children":"مفهوم"}]]}],["$","li","Night Tip",{"className":"inline-flex items-center gap-1.5 rounded-xl border px-3.5 py-1.5 text-sm font-bold border-warning/30 bg-warning/[0.08] text-warning","children":[["$","$L6",null,{"icon":{"name":"star","size":24,"node":[["path",{"d":"M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z","key":"r04s7s"}]]},"className":"size-4 fill-warning text-warning","aria-hidden":true}],["$","span",null,{"dir":"ltr","children":"Night Tip"}]]}],["$","li","اشتباه رایج",{"className":"inline-flex items-center gap-1.5 rounded-xl border px-3.5 py-1.5 text-sm font-bold border-destructive/30 bg-destructive/[0.08] text-destructive","children":[["$","$L6",null,{"icon":{"name":"bug","size":24,"node":[["path",{"d":"M12 20v-9","key":"1qisl0"}],["path",{"d":"M14 7a4 4 0 0 1 4 4v3a6 6 0 0 1-12 0v-3a4 4 0 0 1 4-4z","key":"uouzyp"}],["path",{"d":"M14.12 3.88 16 2","key":"qol33r"}],["path",{"d":"M21 21a4 4 0 0 0-3.81-4","key":"1b0z45"}],["path",{"d":"M21 5a4 4 0 0 1-3.55 3.97","key":"5cxbf6"}],["path",{"d":"M22 13h-4","key":"1jl80f"}],["path",{"d":"M3 21a4 4 0 0 1 3.81-4","key":"1fjd4g"}],["path",{"d":"M3 5a4 4 0 0 0 3.55 3.97","key":"1d7oge"}],["path",{"d":"M6 13H2","key":"82j7cp"}],["path",{"d":"m8 2 1.88 1.88","key":"fmnt4t"}],["path",{"d":"M9 7.13V6a3 3 0 1 1 6 0v1.13","key":"1vgav8"}]]},"className":"size-4 text-destructive","aria-hidden":true}],["$","span",null,{"children":"اشتباه رایج"}]]}],["$","li","عمیق‌تر",{"className":"inline-flex items-center gap-1.5 rounded-xl border px-3.5 py-1.5 text-sm font-bold border-border bg-muted/60 text-muted-foreground","children":[["$","$L6",null,{"icon":{"name":"microscope","size":24,"node":[["path",{"d":"M6 18h8","key":"1borvv"}],["path",{"d":"M3 22h18","key":"8prr45"}],["path",{"d":"M14 22a7 7 0 1 0 0-14h-1","key":"1jwaiy"}],["path",{"d":"M9 14h2","key":"197e7h"}],["path",{"d":"M9 12a2 2 0 0 1-2-2V6h6v4a2 2 0 0 1-2 2Z","key":"1bmzmy"}],["path",{"d":"M12 6V3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3","key":"1drr47"}]]},"className":"size-4 text-muted-foreground","aria-hidden":true}],["$","span",null,{"children":"عمیق‌تر"}]]}],["$","li","تمرین",{"className":"inline-flex items-center gap-1.5 rounded-xl border px-3.5 py-1.5 text-sm font-bold border-issue/30 bg-issue/[0.08] text-issue","children":[["$","$L6",null,{"icon":{"name":"puzzle","size":24,"node":[["path",{"d":"M15.39 4.39a1 1 0 0 0 1.68-.474 2.5 2.5 0 1 1 3.014 3.015 1 1 0 0 0-.474 1.68l1.683 1.682a2.414 2.414 0 0 1 0 3.414L19.61 15.39a1 1 0 0 1-1.68-.474 2.5 2.5 0 1 0-3.014 3.015 1 1 0 0 1 .474 1.68l-1.683 1.682a2.414 2.414 0 0 1-3.414 0L8.61 19.61a1 1 0 0 0-1.68.474 2.5 2.5 0 1 1-3.014-3.015 1 1 0 0 0 .474-1.68l-1.683-1.682a2.414 2.414 0 0 1 0-3.414L4.39 8.61a1 1 0 0 1 1.68.474 2.5 2.5 0 1 0 3.014-3.015 1 1 0 0 1-.474-1.68l1.683-1.682a2.414 2.414 0 0 1 3.414 0z","key":"w46dr5"}]]},"className":"size-4 text-issue","aria-hidden":true}],"$L17"]}],"$L18"]}]]}]}]
+d:["$","script","script-0",{"src":"/_next/static/chunks/2wcfcs-onq6dn.js","async":true}]
+e:["$","$L19",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@1b"}]}]
+11:["$","$1","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#12151c"}],["$","meta","3",{"name":"theme-color","content":"#e8ebf2","media":"(prefers-color-scheme: light)"}],["$","meta","4",{"name":"theme-color","content":"#12151c","media":"(prefers-color-scheme: dark)"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1d",null,{"children":["$","$1a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"کدنایت | بایت"}],["$","meta","1",{"name":"description","content":"کمی علوم کامپیوتر قبل از خواب؛ یادداشت‌های کوتاه برای شما ورودی‌ها."}],["$","meta","2",{"name":"application-name","content":"نشریه‌ی علمی فرهنگی بایت"}],["$","link","3",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","link","4",{"rel":"canonical","href":"https://byte-mag.ir/code-night/"}],["$","link","5",{"rel":"alternate","type":"application/rss+xml","href":"https://byte-mag.ir/feed.xml"}],["$","meta","6",{"property":"og:title","content":"کدنایت"}],["$","meta","7",{"property":"og:description","content":"کمی علوم کامپیوتر قبل از خواب؛ یادداشت‌های کوتاه برای شما ورودی‌ها."}],["$","meta","8",{"property":"og:url","content":"https://byte-mag.ir/code-night/"}],["$","meta","9",{"property":"og:site_name","content":"نشریه‌ی علمی فرهنگی بایت"}],["$","meta","10",{"property":"og:locale","content":"fa_IR"}],["$","meta","11",{"property":"og:image","content":"https://byte-mag.ir/img/social-card.png"}],["$","meta","12",{"property":"og:image:type","content":"image/png"}],["$","meta","13",{"property":"og:image:width","content":"2400"}],["$","meta","14",{"property":"og:image:height","content":"1350"}],["$","meta","15",{"property":"og:image:alt","content":"کدنایت"}],["$","meta","16",{"property":"og:type","content":"website"}],["$","meta","17",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","18",{"name":"twitter:title","content":"کدنایت"}],["$","meta","19",{"name":"twitter:description","content":"کمی علوم کامپیوتر قبل از خواب؛ یادداشت‌های کوتاه برای شما ورودی‌ها."}],["$","meta","20",{"name":"twitter:image","content":"https://byte-mag.ir/img/social-card.png"}],["$","link","21",{"rel":"icon","href":"/icon.svg","type":"image/svg+xml"}],["$","link","22",{"rel":"icon","href":"/img/favicon.ico","sizes":"any"}],["$","$L1e","23",{}]]}]}]}],null]}]
+1f:Tec4,:root {
+  --cn-lavender: #b5a4f5;
+  --cn-gold: #f4d99f;
+  --cn-code-bg: #171e34;
+  --cn-code-lavender: #b5a4f5;
+  --cn-code-gold: #f4d99f;
+  --cn-code-bar: #121830;
+  --cn-code-line: #262f4c;
+  --cn-code-fg: #f5f3ff;
+  --cn-code-muted: #9da6bf;
+  --cn-code-dim: #4a5372;
+  --cn-code-console: #0d1224;
+  --background: #0d1224;
+  --foreground: #f5f3ff;
+  --card: #171e34;
+  --card-foreground: #f5f3ff;
+  --popover: #171e34;
+  --popover-foreground: #f5f3ff;
+  --primary: #b5a4f5;
+  --primary-foreground: #0d1224;
+  --secondary: #1d2541;
+  --secondary-foreground: #f5f3ff;
+  --muted: #171e34;
+  --muted-foreground: #9da6bf;
+  --accent: #b5a4f5;
+  --accent-foreground: #0d1224;
+  --accent-soft: color-mix(in oklab, #b5a4f5 28%, #0d1224);
+  --destructive: #f2a7b8;
+  --destructive-foreground: #0d1224;
+  --success: #a8d8b9;
+  --warning: #f4d99f;
+  --info: #90c8f6;
+  --border: #262f4c;
+  --input: #262f4c;
+  --ring: #b5a4f5;
+  --issue-accent: #b5a4f5;
+}
+@media (prefers-color-scheme: light) {
+  :root:not(.dark) {
+  --cn-lavender: #6350ad;
+  --cn-gold: #c89536;
+  --cn-code-bg: #171e34;
+  --cn-code-lavender: #b5a4f5;
+  --cn-code-gold: #f4d99f;
+  --cn-code-bar: #121830;
+  --cn-code-line: #262f4c;
+  --cn-code-fg: #f5f3ff;
+  --cn-code-muted: #9da6bf;
+  --cn-code-dim: #4a5372;
+  --cn-code-console: #0d1224;
+  --background: #f3f0fa;
+  --foreground: #30234f;
+  --card: #ffffff;
+  --card-foreground: #30234f;
+  --popover: #ffffff;
+  --popover-foreground: #30234f;
+  --primary: #6350ad;
+  --primary-foreground: #ffffff;
+  --secondary: #ece7fa;
+  --secondary-foreground: #30234f;
+  --muted: #ece7fa;
+  --muted-foreground: #6e6890;
+  --accent: #6350ad;
+  --accent-foreground: #ffffff;
+  --accent-soft: #ddd5f6;
+  --destructive: #b24a6a;
+  --destructive-foreground: #ffffff;
+  --success: #3f7f5a;
+  --warning: #c89536;
+  --info: #2f6fa6;
+  --border: #dcd4f0;
+  --input: #dcd4f0;
+  --ring: #6350ad;
+  --issue-accent: #6350ad;
+  }
+}
+.dark {
+  --cn-lavender: #b5a4f5;
+  --cn-gold: #f4d99f;
+  --cn-code-bg: #171e34;
+  --cn-code-lavender: #b5a4f5;
+  --cn-code-gold: #f4d99f;
+  --cn-code-bar: #121830;
+  --cn-code-line: #262f4c;
+  --cn-code-fg: #f5f3ff;
+  --cn-code-muted: #9da6bf;
+  --cn-code-dim: #4a5372;
+  --cn-code-console: #0d1224;
+  --background: #0d1224;
+  --foreground: #f5f3ff;
+  --card: #171e34;
+  --card-foreground: #f5f3ff;
+  --popover: #171e34;
+  --popover-foreground: #f5f3ff;
+  --primary: #b5a4f5;
+  --primary-foreground: #0d1224;
+  --secondary: #1d2541;
+  --secondary-foreground: #f5f3ff;
+  --muted: #171e34;
+  --muted-foreground: #9da6bf;
+  --accent: #b5a4f5;
+  --accent-foreground: #0d1224;
+  --accent-soft: color-mix(in oklab, #b5a4f5 28%, #0d1224);
+  --destructive: #f2a7b8;
+  --destructive-foreground: #0d1224;
+  --success: #a8d8b9;
+  --warning: #f4d99f;
+  --info: #90c8f6;
+  --border: #262f4c;
+  --input: #262f4c;
+  --ring: #b5a4f5;
+  --issue-accent: #b5a4f5;
+}
+.light {
+  --cn-lavender: #6350ad;
+  --cn-gold: #c89536;
+  --cn-code-bg: #171e34;
+  --cn-code-lavender: #b5a4f5;
+  --cn-code-gold: #f4d99f;
+  --cn-code-bar: #121830;
+  --cn-code-line: #262f4c;
+  --cn-code-fg: #f5f3ff;
+  --cn-code-muted: #9da6bf;
+  --cn-code-dim: #4a5372;
+  --cn-code-console: #0d1224;
+  --background: #f3f0fa;
+  --foreground: #30234f;
+  --card: #ffffff;
+  --card-foreground: #30234f;
+  --popover: #ffffff;
+  --popover-foreground: #30234f;
+  --primary: #6350ad;
+  --primary-foreground: #ffffff;
+  --secondary: #ece7fa;
+  --secondary-foreground: #30234f;
+  --muted: #ece7fa;
+  --muted-foreground: #6e6890;
+  --accent: #6350ad;
+  --accent-foreground: #ffffff;
+  --accent-soft: #ddd5f6;
+  --destructive: #b24a6a;
+  --destructive-foreground: #ffffff;
+  --success: #3f7f5a;
+  --warning: #c89536;
+  --info: #2f6fa6;
+  --border: #dcd4f0;
+  --input: #dcd4f0;
+  --ring: #6350ad;
+  --issue-accent: #6350ad;
+}13:["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1f1doa0y1tv41.css","precedence":"next"}]],[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"$1f"}}],"$L20"]]}]
+16:true
+21:I[591915,["/_next/static/chunks/0sgfejxcrxi91.js","/_next/static/chunks/3r3wldw7syj51.js","/_next/static/chunks/00vu3va802v1d.js","/_next/static/chunks/22tdxox2ojvkf.js","/_next/static/chunks/0oaz9y-7-lnj4.js","/_next/static/chunks/3v4c5hh_9lxux.js"],"default"]
+22:I[344916,["/_next/static/chunks/0sgfejxcrxi91.js","/_next/static/chunks/3r3wldw7syj51.js","/_next/static/chunks/00vu3va802v1d.js","/_next/static/chunks/22tdxox2ojvkf.js","/_next/static/chunks/0oaz9y-7-lnj4.js","/_next/static/chunks/3v4c5hh_9lxux.js"],"default"]
+17:["$","span",null,{"children":"تمرین"}]
+18:["$","li","جمع‌بندی",{"className":"inline-flex items-center gap-1.5 rounded-xl border px-3.5 py-1.5 text-sm font-bold border-border bg-muted/60 text-muted-foreground","children":[["$","$L6",null,{"icon":{"name":"sticky-note","size":24,"node":[["path",{"d":"M21 9a2.4 2.4 0 0 0-.706-1.706l-3.588-3.588A2.4 2.4 0 0 0 15 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2z","key":"1dfntj"}],["path",{"d":"M15 3v5a1 1 0 0 0 1 1h5","key":"6s6qgf"}]]},"className":"size-4 text-muted-foreground","aria-hidden":true}],["$","span",null,{"children":"جمع‌بندی"}]]}]
+1b:null
+20:["$","div",null,{"data-code-night":true,"children":["$","$L21",null,{"parallelRouterKey":"children","template":["$","$L22",null,{}]}]}]
+10:300
+10:C
+15:0
+12:"$undefined"
+14:"$undefined"
+f:"$undefined"
