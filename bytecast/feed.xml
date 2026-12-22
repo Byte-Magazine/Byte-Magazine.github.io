@@ -11,10 +11,26 @@
       <itunes:name>نشریه‌ی علمی فرهنگی بایت</itunes:name>
       <itunes:email>bytepublication@gmail.com</itunes:email>
     </itunes:owner>
-    <itunes:image href="https://byte-mag.ir/img/bytecast/s01e03-cover.jpg"/>
+    <itunes:image href="https://byte-mag.ir/img/bytecast/s01e04-cover.jpg"/>
     <itunes:category text="Education"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>گفت‌وگو با دکتر محمدعلی آبام</title>
+      <link>https://byte-mag.ir/bytecast/season/1/episode/4/</link>
+      <guid isPermaLink="false">bytecast-s01e04</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+      <description>امیرحسین صوری با دکتر محمدعلی آبام از دانشکده‌ی مهندسی کامپیوتر شریف گفت‌وگو می‌کند: از دوراهی فوتبال و المپیاد تا خاطره‌های مسابقه‌ی ACM، پژوهش در هندسه‌ی محاسباتی، رابطه‌ی پژوهش و صنعت، تعادل میان درس و کار و ورزش و اهمیت ارتباط با دیگران.</description>
+      <enclosure url="https://s3.byte-mag.ir/podcast/ByteCast-E04-final.mp3" length="30399119" type="audio/mpeg"/>
+      <itunes:title>گفت‌وگو با دکتر محمدعلی آبام</itunes:title>
+      <itunes:summary>امیرحسین صوری با دکتر محمدعلی آبام از دانشکده‌ی مهندسی کامپیوتر شریف گفت‌وگو می‌کند: از دوراهی فوتبال و المپیاد تا خاطره‌های مسابقه‌ی ACM، پژوهش در هندسه‌ی محاسباتی، رابطه‌ی پژوهش و صنعت، تعادل میان درس و کار و ورزش و اهمیت ارتباط با دیگران.</itunes:summary>
+      <itunes:duration>2528</itunes:duration>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://byte-mag.ir/img/bytecast/s01e04-cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>گفت‌وگو با دکتر حسین اسدی</title>
       <link>https://byte-mag.ir/bytecast/season/1/episode/3/</link>
