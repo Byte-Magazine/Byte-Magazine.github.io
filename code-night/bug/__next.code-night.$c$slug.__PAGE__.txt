@@ -1,0 +1,428 @@
+1:"$Sreact.fragment"
+2:I[979735,["/_next/static/chunks/0r1vyoj0yu07r.js","/_next/static/chunks/1lzuuxcmn0hx9.js","/_next/static/chunks/3caf7af43q6-e.js","/_next/static/chunks/2flcp3_ko9p36.js","/_next/static/chunks/0oaz9y-7-lnj4.js","/_next/static/chunks/37r4-8i0ktakr.js","/_next/static/chunks/368paoio7ts93.js","/_next/static/chunks/26-sdu_5lh95x.js","/_next/static/chunks/2mv5x17-ostju.js"],""]
+3:I[71738,["/_next/static/chunks/0r1vyoj0yu07r.js","/_next/static/chunks/1lzuuxcmn0hx9.js","/_next/static/chunks/3caf7af43q6-e.js","/_next/static/chunks/2flcp3_ko9p36.js","/_next/static/chunks/0oaz9y-7-lnj4.js","/_next/static/chunks/37r4-8i0ktakr.js","/_next/static/chunks/368paoio7ts93.js","/_next/static/chunks/26-sdu_5lh95x.js","/_next/static/chunks/2mv5x17-ostju.js"],"DocSidebar"]
+:HL["/img/social-card.png","image"]
+d:X
+12:X
+12:C
+0:{"buildId":"ZTiXTiHsfC3nCGdtm7UnU","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"mx-auto max-w-7xl px-4 py-10","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"TechArticle\",\"headline\":\"باگ چیه؟ از یه حشره‌ی کوچیک تا دردسرهای بزرگ\",\"description\":\"برنامه بدون خطا اجرا می‌شه ولی جواب غلط می‌ده! باگ از کجا اسمش رو گرفته، چرا میانگین ۱۶٫۵ می‌شه ۱۶، دیباگر چطوری کمکمون می‌کنه و چطوری از هوش مصنوعی برای…\",\"mainEntityOfPage\":\"https://byte-mag.ir/code-night/bug/\",\"url\":\"https://byte-mag.ir/code-night/bug/\",\"inLanguage\":\"fa-IR\",\"isAccessibleForFree\":true,\"image\":[\"https://byte-mag.ir/img/social-card.png\"],\"author\":[{\"@type\":\"Person\",\"name\":\"علی عصمت پرست\",\"url\":\"https://byte-mag.ir/authors/AliEsmatparast/\"}],\"publisher\":{\"@type\":\"Organization\",\"name\":\"نشریه‌ی علمی فرهنگی بایت\",\"url\":\"https://byte-mag.ir\"}}"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"کدنایت\",\"item\":\"https://byte-mag.ir/code-night/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"باگ چیه؟ از یه حشره‌ی کوچیک تا دردسرهای بزرگ\",\"item\":\"https://byte-mag.ir/code-night/bug/\"}]}"}}],["$","nav",null,{"data-iv":"ignore","aria-label":"مسیر صفحه","className":"mb-6 flex items-center gap-2 text-sm text-muted-foreground","children":[["$","span","/code-night",{"className":"flex items-center gap-2","children":[null,["$","$L2",null,{"href":"/code-night","className":"hover:text-foreground","children":"کدنایت"}]]}]]}],["$","div",null,{"className":"lg:grid lg:grid-cols-[15rem_minmax(0,1fr)] lg:gap-10 xl:grid-cols-[15rem_minmax(0,1fr)_14rem]","children":[["$","aside",null,{"data-iv":"ignore","className":"hidden lg:block","children":["$","div",null,{"className":"sticky top-20 max-h-[calc(100dvh-6rem)] overflow-y-auto scroll-subtle pb-6","children":["$","$L3",null,{"title":"کدنایت","ariaLabel":"یادداشت‌های کدنایت","firstNumber":0,"items":[{"url":"/code-night/intro","title":"مقدمه"},{"url":"/code-night/why-c","title":"چرا در ۲۰۲۶ هنوز باید C یاد بگیریم؟"},{"url":"/code-night/hello-world","title":"کالبدشکافی برنامهٔ hello world"},{"url":"/code-night/variables-and-data-types","title":"متغیرها و انواع داده در C (بخش اول)"},{"url":"/code-night/variables-and-data-types-2","title":"متغیرها و انواع داده در C (بخش دوم)"},{"url":"/code-night/compiler","title":"کامپایلر(۱)"},{"url":"/code-night/IO","title":"پشت صحنه‌ی printf و scanf"},{"url":"/code-night/Alan-Turing","title":"آلن تورینگ و شکستن رمز انیگما"},{"url":"/code-night/randomness","title":"کامپیوتر تاس نداره!"},{"url":"/code-night/arrays-and-loops","title":"آرایه و حلقه در C از نگاه پردازنده"},{"url":"/code-night/errors-and-undefined-behavior","title":"فرق Undefined behavior و Compile error و Runtime error"},{"url":"/code-night/bug","title":"باگ چیه؟ از یه حشره‌ی کوچیک تا دردسرهای بزرگ"}]}]}]}],["$","article",null,{"className":"min-w-0","data-iv":"article","children":[["$","p",null,{"data-iv":"kicker","className":"sr-only","children":"کدنایت"}],["$","img",null,{"data-iv":"cover","src":"/img/social-card.png","alt":"","width":1200,"height":630,"className":"hidden"}],["$","header",null,{"className":"mb-8 border-b pb-8","children":[["$","div",null,{"data-iv":"ignore","className":"mb-3 flex flex-wrap items-center gap-3 text-sm","children":[["$","span",null,{"className":"font-bold text-issue","children":"مبانی"}],["$","span",null,{"dir":"ltr","className":"font-mono text-xs text-muted-foreground","children":[["$","span",null,{"className":"text-warning","aria-hidden":true,"children":"★"}]," ","night ","11"]}]]}],["$","h1",null,{"className":"text-balance text-3xl font-black leading-[1.6] md:text-[2.1rem]","children":"باگ چیه؟ از یه حشره‌ی کوچیک تا دردسرهای بزرگ"}],["$","p",null,{"data-iv":"subtitle","className":"mt-4 text-lg leading-9 text-muted-foreground","children":"برنامه بدون خطا اجرا می‌شه ولی جواب غلط می‌ده! باگ از کجا اسمش رو گرفته، چرا میانگین ۱۶٫۵ می‌شه ۱۶، دیباگر چطوری کمکمون می‌کنه و چطوری از هوش مصنوعی برای دیباگ کمک بگیریم که خودمون هم یاد بگیریم."}],"$L4"]}],"$L5","$L6","$L7"]}],"$L8"]}]]}],["$L9","$La"],"$Lb"]}],"isPartial":"$@c","staleTime":"$d","varyParams":null},{"rsc":"$Le","isPartial":"$@f","staleTime":"$d","varyParams":null},{"rsc":"$L10","isPartial":"$@11","staleTime":"$d","varyParams":"$12"},{"rsc":"$L13","isPartial":"$@14","staleTime":"$d","varyParams":null}],"isUpgradeableISRFallback":false,"a":"$@15","rootVaryParams":null,"needsRuntimeRequest":"$@16"}
+17:I[13439,["/_next/static/chunks/0r1vyoj0yu07r.js","/_next/static/chunks/1lzuuxcmn0hx9.js","/_next/static/chunks/3caf7af43q6-e.js","/_next/static/chunks/2flcp3_ko9p36.js","/_next/static/chunks/0oaz9y-7-lnj4.js","/_next/static/chunks/37r4-8i0ktakr.js","/_next/static/chunks/368paoio7ts93.js","/_next/static/chunks/26-sdu_5lh95x.js","/_next/static/chunks/2mv5x17-ostju.js"],"LearnWithAi"]
+19:I[593772,["/_next/static/chunks/0r1vyoj0yu07r.js","/_next/static/chunks/1lzuuxcmn0hx9.js","/_next/static/chunks/3caf7af43q6-e.js","/_next/static/chunks/2flcp3_ko9p36.js","/_next/static/chunks/0oaz9y-7-lnj4.js","/_next/static/chunks/37r4-8i0ktakr.js","/_next/static/chunks/368paoio7ts93.js","/_next/static/chunks/26-sdu_5lh95x.js","/_next/static/chunks/2mv5x17-ostju.js"],"TableOfContents"]
+1a:I[247003,["/_next/static/chunks/0r1vyoj0yu07r.js","/_next/static/chunks/1lzuuxcmn0hx9.js","/_next/static/chunks/3caf7af43q6-e.js","/_next/static/chunks/2flcp3_ko9p36.js","/_next/static/chunks/0oaz9y-7-lnj4.js","/_next/static/chunks/37r4-8i0ktakr.js","/_next/static/chunks/368paoio7ts93.js","/_next/static/chunks/26-sdu_5lh95x.js","/_next/static/chunks/2mv5x17-ostju.js"],"Image"]
+1b:I[407553,["/_next/static/chunks/0r1vyoj0yu07r.js","/_next/static/chunks/1lzuuxcmn0hx9.js","/_next/static/chunks/3caf7af43q6-e.js","/_next/static/chunks/2flcp3_ko9p36.js","/_next/static/chunks/0oaz9y-7-lnj4.js","/_next/static/chunks/37r4-8i0ktakr.js","/_next/static/chunks/368paoio7ts93.js","/_next/static/chunks/26-sdu_5lh95x.js","/_next/static/chunks/2mv5x17-ostju.js"],"default"]
+4c:I[804054,["/_next/static/chunks/0r1vyoj0yu07r.js","/_next/static/chunks/1lzuuxcmn0hx9.js","/_next/static/chunks/3caf7af43q6-e.js","/_next/static/chunks/2flcp3_ko9p36.js","/_next/static/chunks/0oaz9y-7-lnj4.js","/_next/static/chunks/37r4-8i0ktakr.js","/_next/static/chunks/368paoio7ts93.js"],"OutletBoundary"]
+4d:"$Sreact.suspense"
+4f:I[804054,["/_next/static/chunks/0r1vyoj0yu07r.js","/_next/static/chunks/1lzuuxcmn0hx9.js","/_next/static/chunks/3caf7af43q6-e.js","/_next/static/chunks/2flcp3_ko9p36.js","/_next/static/chunks/0oaz9y-7-lnj4.js","/_next/static/chunks/37r4-8i0ktakr.js","/_next/static/chunks/368paoio7ts93.js"],"ViewportBoundary"]
+50:I[804054,["/_next/static/chunks/0r1vyoj0yu07r.js","/_next/static/chunks/1lzuuxcmn0hx9.js","/_next/static/chunks/3caf7af43q6-e.js","/_next/static/chunks/2flcp3_ko9p36.js","/_next/static/chunks/0oaz9y-7-lnj4.js","/_next/static/chunks/37r4-8i0ktakr.js","/_next/static/chunks/368paoio7ts93.js"],"MetadataBoundary"]
+51:I[978246,["/_next/static/chunks/0r1vyoj0yu07r.js","/_next/static/chunks/1lzuuxcmn0hx9.js","/_next/static/chunks/3caf7af43q6-e.js","/_next/static/chunks/2flcp3_ko9p36.js","/_next/static/chunks/0oaz9y-7-lnj4.js","/_next/static/chunks/37r4-8i0ktakr.js","/_next/static/chunks/368paoio7ts93.js"],"IconMark"]
+52:I[591915,["/_next/static/chunks/0r1vyoj0yu07r.js","/_next/static/chunks/1lzuuxcmn0hx9.js","/_next/static/chunks/3caf7af43q6-e.js","/_next/static/chunks/2flcp3_ko9p36.js","/_next/static/chunks/0oaz9y-7-lnj4.js","/_next/static/chunks/37r4-8i0ktakr.js","/_next/static/chunks/368paoio7ts93.js"],"default"]
+53:I[344916,["/_next/static/chunks/0r1vyoj0yu07r.js","/_next/static/chunks/1lzuuxcmn0hx9.js","/_next/static/chunks/3caf7af43q6-e.js","/_next/static/chunks/2flcp3_ko9p36.js","/_next/static/chunks/0oaz9y-7-lnj4.js","/_next/static/chunks/37r4-8i0ktakr.js","/_next/static/chunks/368paoio7ts93.js"],"default"]
+:HL["/_next/static/chunks/1f1doa0y1tv41.css","style"]
+18:T3f46,تو معلم صبور برنامه‌نویسی هستی و به یک دانشجوی تازه‌وارد مهندسی کامپیوتر کمک می‌کنی یادداشت زیر از «کدنایت»، مجموعه‌ی آموزشی نشریه‌ی بایت، را یاد بگیرد.
+- به همان زبانی جواب بده که دانشجو می‌نویسد؛ اگر معلوم نبود، فارسی.
+- اول کوتاه بپرس چه‌قدر از موضوع را بلد است، بعد قدم‌به‌قدم و با مثال‌های کوتاه کد پیش برو.
+- بیشتر سؤال بپرس تا جواب آماده بدهی؛ پاسخ تمرین‌ها را فقط وقتی بگو که خودش تلاش کرده یا خواسته.
+- به یادداشت تکیه کن و اگر چیزی بیرون از آن گفتی، بگو که از یادداشت نیست.
+- کد را در بلوک کد بنویس.
+- دانشجو ترم یکه و تازه C رو شروع کرده؛ مثال‌ها رو به زبان C و در حد همون یادداشت نگه دار، مگه اینکه خودش زبان دیگه‌ای بخواد.
+- لحن خودمونی و دوستانه‌ی کدنایت رو حفظ کن و هر بار فقط یک مفهوم رو توضیح بده، بعد با یه سؤال کوتاه چک کن که فهمیده.
+- اگه سؤالش تمرین یا پروژه‌ی درسیه، راهنمایی کن ولی کد کامل جواب رو نده.
+- آخر کار، اگه خواست، چند سؤال کوتاه بپرس تا ببینه یادداشت رو چه‌قدر فهمیده.
+
+---
+
+# باگ چیه؟ از یه حشره‌ی کوچیک تا دردسرهای بزرگ
+کدنایت، شب ۱۱ · مبانی
+نشانی: https://byte-mag.ir/code-night/bug/
+
+فرض کن چند ساعت نشستی پای تکلیف مبانی. همه‌چیز خوب پیش می‌ره، برنامه بدون هیچ اعتراضی کامپایل و اجرا می‌شه، ولی خروجی اون چیزی نیست که انتظارش رو داشتی! احتمالاً یه مهمون ناخونده داری: **باگ!**
+
+## اسمش از کجا اومده؟
+
+Bug تو انگلیسی یعنی «حشره»، ولی برای ما برنامه‌نویس‌ها معنی‌اش خیلی بیشتر از یه سوسکه! تو دنیای مهندسی، خیلی قبل‌تر از کامپیوترهای امروزی، به نقص‌ها و ایرادهای فنی دستگاه‌ها می‌گفتن باگ.
+
+معروف‌ترین داستانش رو احتمالاً چند بار شنیدی: سال ۱۹۴۷، کسایی که با کامپیوتر الکترومکانیکی Harvard Mark II کار می‌کردن، یه حشره‌ی واقعی (یه شب‌پره) رو لای یکی از رله‌های دستگاه پیدا کردن!
+
+ولی برخلاف چیزی که معمولاً می‌گن، این حشره اولین باگ تاریخ نبود. خیلی قبل‌ترش، سال ۱۸۷۸، توماس ادیسون تو یکی از نامه‌هاش همین کلمه رو به کار برده بود:
+
+> ‘Bugs’ — as such little faults and difficulties are called — show themselves and months of intense watching, study and labor are requisite for…
+
+یعنی: «باگ‌ها، که به این ایرادها و دردسرهای کوچیک همین رو می‌گن، خودشون رو نشون می‌دن و ماه‌ها مراقبت و مطالعه و کار سخت لازمه تا ...»
+
+## باگ تعریف داره؟
+
+راستش نه! حداقل نه اون‌جوری که بشه یه تعریف دقیق بدیم که همه‌ی باگ‌ها رو پوشش بده. باگ یه اصطلاح تخصصی نیست، یه اصطلاح عامیانه‌ست. برای همین ممکنه چیزی که از نظر یه نفر ایراده، از نظر یکی دیگه دقیقاً همون رفتاری باشه که انتظارش رو داشته!
+
+همین شده منشأ یه جواب معروف و طنز تو دنیای برنامه‌نویسی:
+
+> «این باگ نیست، یه ویژگیه!» (It's not a bug, it's a feature یا به‌اختصار INABIAF)
+
+[تصویر: این باگ نیست، یه ویژگیه!]
+
+شوخی به کنار، برای اینکه بتونیم درباره‌ی باگ‌ها حرف بزنیم، یه تعریف کاربردی لازم داریم:
+
+[مفهوم: باگ (Bug)]
+
+هر نقصی تو برنامه که باعث بشه رفتار واقعی‌اش با رفتاری که انتظار داریم (یا تو مشخصاتش نوشتیم) فرق داشته باشه.
+
+[پایان مفهوم]
+
+این فرق همیشه به معنی متوقف شدن برنامه نیست! گاهی برنامه بدون هیچ مشکلی اجرا می‌شه ولی جواب غلط می‌ده. گاهی هم یهو وسط کار می‌ایسته یا یه کار عجیب می‌کنه.
+
+یه باگ، بسته به اینکه کجای برنامه باشه، می‌تونه پیامدهای مختلفی داشته باشه.
+
+* **بعضی‌ها برنامه رو از کار می‌ندازن:** کرش و پیغام خطا، که حال کاربرهای یه محصول رو حسابی می‌گیره.
+* **بعضی‌ها امنیت اطلاعات کاربرها رو به خطر می‌ندازن:** اتفاقی که هرچند انگار خیلی هم رایجه، اصلاً خوب نیست!
+* **بعضی‌ها یه جواب کاملاً غلط تحویل می‌دن:** جوابی که اگه یه محاسبه‌ی حساس روش بنا بشه، می‌تونه جون آدم‌ها رو به خطر بندازه!
+
+## بیاید یه باگ ببینیم
+
+احتمالاً تا الان کلی با باگ‌ها سروکله زدی؛ شاید حتی خودت هم ناخواسته چندتایی ساخته باشی! (اگه نه، دست‌مریزاد به خودت ~~و AIت~~!)
+
+این بار بیاید یکی رو از نزدیک ببینیم. فرض کنید می‌خوایم یه برنامه بنویسیم که میانگین نمره‌های یه دانشجو رو حساب کنه:
+
+```c
+#include <stdio.h>
+
+int main() {
+    int grades[] = {18, 19, 14, 15};
+    int sum = 0;
+    int count = 4;
+
+    for (int i = 0; i < count; i++) {
+        sum += grades[i];
+    }
+
+    double average = sum / count;
+
+    printf("Average: %.2f\n", average);
+
+    return 0;
+}
+```
+
+در نگاه اول همه‌چیز درست به نظر می‌رسه. نمره‌ها رو جمع کردیم، مجموع رو به تعداد نمره‌ها تقسیم کردیم و جواب رو هم با دو رقم اعشار چاپ کردیم. خب، چی چاپ شد؟
+
+```text
+Average: 16.00
+```
+
+در حالی که انتظار داشتیم این رو ببینیم:
+
+```text
+Average: 16.50
+```
+
+فرق زیادی نیست، ولی همین نیم نمره نشون می‌ده یه جای کار می‌لنگه! (حالا اگه همین نیم نمره بین ۹.۵ و ۱۰ بود چی؟)
+
+### مشکل کجاست؟
+
+به این خط دقت کنید:
+
+```c
+double average = sum / count;
+```
+
+توی C نوع دو طرف تقسیم مهمه. اینجا `sum` و `count` هر دو از نوع `int` هستن، پس تقسیم صحیح انجام می‌شه و بخش کسری جواب رو کنار می‌ذاریم. مثلاً `66 / 4` می‌شه `16`. اگه صورت کسر منفی بود چی؟ `-66 / 4` هم توی C99 و نسخه‌های بعدی می‌شه `-16`، چون با حذف بخش کسری، جواب به سمت صفر می‌ره.
+
+ولی مگه `average` رو از نوع `double` تعریف نکردیم؟ چرا، ولی اول سمت راست مساوی حساب می‌شه. وقتی نوبت به ذخیره‌ی جواب می‌رسه، فقط عدد ۱۶ مونده که به `16.0` تبدیل بشه. اون `%.2f` هم به `printf` می‌گه چند رقم بعد از ممیز چاپ کنه. از اون نیم نمره که خبر نداره!
+
+برای درست کردنش کافیه یکی از دو طرف تقسیم رو قبلش به `double` تبدیل کنیم:
+
+```c
+double average = (double)sum / count;
+```
+
+اینجا اول `sum` به `double` تبدیل می‌شه. برای انجام تقسیم، مقدار `count` هم به `double` تبدیل می‌شه و این بار `16.50` می‌بینیم. حالا اگه بنویسیم `(double)(sum / count)` چی؟ باز هم `16.00` می‌گیریم! پرانتز باعث شده اول تقسیم صحیح انجام بشه.
+
+توی [یادداشت قبلی](/code-night/errors-and-undefined-behavior/) دیدیم که برنامه ممکنه موقع کامپایل یا اجرا به خطا بخوره. اینجا تقسیم صحیح کاملاً مجازه و برنامه هم تا آخر اجرا می‌شه. ایراد اینه که ما برای محاسبه‌ی میانگین، نوع تقسیم رو اشتباه انتخاب کردیم. به این می‌گیم **خطای منطقی (Logic Error)**.
+
+## خب، باگ رو چطوری پیدا کنیم؟
+
+حالا فرض کنید برنامه‌تون چند صد یا حتی چند هزار خطه و جواب غلط می‌ده. از کجا بفهمیم مشکل دقیقاً کجاست؟ قرار نیست کل کد رو خط‌به‌خط بخونیم و حدس بزنیم کدوم تیکه مقصره!
+
+اینجاست که **دیباگر (Debugger)** به دادمون می‌رسه.
+
+با دیباگر می‌تونیم برنامه رو موقع اجرا یه جای مشخص نگه داریم، خط‌به‌خط جلو بریم و ببینیم مقدار متغیرها چطوری عوض می‌شه. برای کد C می‌تونیم از ابزارهای دیباگ CLion یا از VS Code با افزونه‌ی C/C++ و یه دیباگر مثل GDB استفاده کنیم.
+
+[تصویر: دیباگ کردن در VS Code]
+
+[تصویر: جلسه‌ی ۲ درس CS50]
+
+[تصویر: راهنمای VS Code برای پروژه‌ی درس برنامه‌سازی]
+
+چند تا از قابلیت‌های مهم دیباگر:
+
+* **Breakpoint:** روی یه خط مشخص یه نقطه‌ی توقف می‌ذاریم تا برنامه وقتی به اون خط رسید وایسه. این‌طوری فرصت داریم وضعیت برنامه رو همون لحظه بررسی کنیم.
+* **Step Over:** یه قدم جلو می‌ریم. اگه توی خط فعلی تابعی رو صدا زده باشیم، معمولاً اون تابع اجرا می‌شه و بدون اینکه وارد کدش بشیم، به خط بعدیِ قابل اجرا می‌رسیم.
+* **Watch:** اسم یه متغیر یا یه عبارت رو به فهرست اضافه می‌کنیم تا هر بار که برنامه متوقف می‌شه، مقدارش رو ببینیم.
+
+بیاید توی برنامه‌ی خودمون روی خط `double average = sum / count;` یه نقطه‌ی توقف بذاریم. وقتی برنامه اونجا می‌ایسته، این خط هنوز اجرا نشده. توی Watch می‌بینیم `sum` شده ۶۶ و `count` شده ۴. حالا خودِ عبارت `sum / count` رو هم به Watch اضافه کنید. جواب ۱۶ شده! با Step Over یه قدم جلو برید و `average` رو نگاه کنید. پس نیم نمره‌مون قبل از اینکه اصلاً به `printf` برسیم، پریده!
+
+[نکته]
+
+دیباگر کمکمون می‌کنه به‌جای حدس زدن درباره‌ی اینکه داخل برنامه چه خبره، اجراش رو با چشم خودمون ببینیم.
+
+[پایان نکته]
+
+## دیباگ با «کمک» هوش مصنوعی
+
+ابزارهای هوش مصنوعی می‌تونن تو پیدا کردن و درست کردن باگ‌ها کلی کمکمون کنن، ولی اینکه چطوری ازشون استفاده کنیم خیلی مهمه. **هدف برنامه‌نویسی فقط رسیدن به جواب درست نیست؛ یاد گرفتن روش حل مسئله هم هست.**
+
+فرض کنید برنامه‌تون جواب غلط می‌ده. اگه کل کد رو بدید به هوش مصنوعی و فقط بگید «درستش کن»، ممکنه به‌جای پیدا کردن مشکل اصلی، نصف برنامه رو از نو بنویسه. شاید آخرش کد درست کار کنه، ولی شما هنوز نمی‌دونید باگ از کجا اومده بود و خودتون چطوری باید پیداش می‌کردید.
+
+برای اینکه AI کمک کنه دیباگ کردن رو یاد بگیرید، این چند تا نکته رو رعایت کنید:
+
+* **اول خودتون تلاش کنید:** قبل از کمک گرفتن، کد رو بررسی کنید و سعی کنید جای احتمالی مشکل رو پیدا کنید.
+* **راهنمایی بخواید، نه جواب آماده:** از AI بخواید با توضیح دادن و سؤال پرسیدن کمکتون کنه مشکل رو پیدا کنید، نه اینکه کد رو براتون درست کنه.
+* **خودتون دست به کار بشید:** وقتی علت باگ رو پیدا کردید، خودتون کد رو درست کنید.
+* **دلیلش رو بفهمید:** حتی اگه AI یه راه‌حل پیشنهاد داد، به همون بسنده نکنید؛ ببینید چرا اون راه‌حل درسته.
+
+### یه پرامپت به‌دردبخور
+
+برای اینکه AI به‌جای حل کردن مسئله، تو پیدا کردن راه‌حل همراهتون باشه، می‌تونید از این پرامپت استفاده کنید:
+
+```text
+من در حال یادگیری زبان C هستم و کد زیر مشکلی دارد. لطفاً مثل یک مربی برنامه‌نویسی راهنمایی‌ام کن:
+
+- علت‌های احتمالی مشکل را بررسی کن.
+- کد را اصلاح یا بازنویسی نکن.
+- با پرسیدن سؤال‌های راهنما کمکم کن خودم باگ را پیدا کنم.
+- از مفاهیمی فراتر از سطح دانش من استفاده نکن.
+
+هدفم یادگیری فرایند دیباگ کردن است، نه صرفاً دریافت کد صحیح.
+```
+
+آخرش یادتون باشه هوش مصنوعی می‌تونه یه دستیار فوق‌العاده برای یاد گرفتن باشه، به شرطی که **جای فکر کردن رو برامون نگیره.**
+
+## یه نکته برای آخر شب
+
+باگ داشتن یه بخش طبیعی از برنامه‌نویسیه. حتی باتجربه‌ترین برنامه‌نویس‌ها هم گاهی به مشکل‌هایی می‌خورن که پیدا کردن علتشون ساعت‌ها طول می‌کشه.
+
+اگه می‌خواید یه نمونه‌ی واقعی‌اش رو ببینید، یه سر به ماجراهای امسال **لینوس توروالدز**، سازنده‌ی هسته‌ی لینوکس، با هوش مصنوعی بزنید. از یه طرف گلایه کرده که سیل گزارش‌های باگی که با AI ساخته شدن کار تیم امنیت کرنل رو سخت کرده، از اون طرف خودش هم از AI کمک گرفته تا یه تیکه کد پیچیده رو بفهمه و از قضا چند تا باگ قدیمی دیگه هم توش پیدا کرده.
+
+مهم این نیست که هیچ‌وقت باگ نسازیم؛ مهم اینه که یاد بگیریم چطوری باهاشون روبه‌رو بشیم، تحلیلشون کنیم و از هر کدوم یه چیزی یاد بگیریم.
+
+پس دفعه‌ی بعد که برنامه‌تون اون‌جوری که انتظار داشتید کار نکرد، ناامید نشید. شاید همون باگ کوچیک فرصت خوبی باشه که یه قدم دیگه برنامه‌نویس بهتری بشید!
+
+شبتون بخیر
+
+امیدوارم هیچ‌وقت مجبور نشید برای پیدا کردن یه `;` گمشده تا صبح بیدار بمونید!
+4:["$","div",null,{"className":"mt-6 flex flex-wrap items-center justify-between gap-x-6 gap-y-4","children":[["$","ul",null,{"data-iv":"authors","className":"flex flex-wrap items-center gap-x-4 gap-y-2","children":[["$","li","AliEsmatparast",{"children":["$","$L2",null,{"href":"/authors/AliEsmatparast","data-iv":"author","className":"flex items-center gap-2 text-sm transition-colors hover:text-issue","children":[null,["$","span",null,{"className":"font-medium","children":"علی عصمت پرست"}]]}]}]]}],["$","div",null,{"className":"ms-auto","children":["$","$L17",null,{"prompt":"$18"}]}]]}]
+5:["$","div",null,{"className":"mb-8 grid gap-3 lg:hidden","data-iv":"ignore","children":[["$","details",null,{"className":"rounded-lg border bg-muted/40 p-4","children":[["$","summary",null,{"className":"cursor-pointer font-bold","children":"یادداشت‌های کدنایت"}],["$","div",null,{"className":"mt-3","children":"$0:data:0:rsc:props:children:0:props:children:3:props:children:0:props:children:props:children"}]]}],["$","details",null,{"className":"rounded-lg border bg-muted/40 p-4","children":[["$","summary",null,{"className":"cursor-pointer font-bold","children":"فهرست مطلب"}],["$","div",null,{"className":"mt-3","children":["$","$L19",null,{"headings":[{"id":"اسمش-از-کجا-اومده","text":"اسمش از کجا اومده؟","level":2},{"id":"باگ-تعریف-داره","text":"باگ تعریف داره؟","level":2},{"id":"بیاید-یه-باگ-ببینیم","text":"بیاید یه باگ ببینیم","level":2},{"id":"مشکل-کجاست","text":"مشکل کجاست؟","level":3},{"id":"خب-باگ-رو-چطوری-پیدا-کنیم","text":"خب، باگ رو چطوری پیدا کنیم؟","level":2},{"id":"دیباگ-با-کمک-هوش-مصنوعی","text":"دیباگ با «کمک» هوش مصنوعی","level":2},{"id":"یه-پرامپت-بهدردبخور","text":"یه پرامپت به‌دردبخور","level":3},{"id":"یه-نکته-برای-آخر-شب","text":"یه نکته برای آخر شب","level":2}]}]}]]}]]}]
+6:["$","div",null,{"className":"prose max-w-none","data-iv":"body","children":[["$","p",null,{"children":["فرض کن چند ساعت نشستی پای تکلیف مبانی. همه‌چیز خوب پیش می‌ره، برنامه بدون هیچ اعتراضی کامپایل و اجرا می‌شه، ولی خروجی اون چیزی نیست که انتظارش رو داشتی! احتمالاً یه مهمون ناخونده داری: ",["$","strong",null,{"children":"باگ!"}]]}],"\n",["$","h2",null,{"id":"اسمش-از-کجا-اومده","children":["$","$L2",null,{"href":"#اسمش-از-کجا-اومده","className":"heading-anchor","children":"اسمش از کجا اومده؟"}]}],"\n",["$","p",null,{"children":"Bug تو انگلیسی یعنی «حشره»، ولی برای ما برنامه‌نویس‌ها معنی‌اش خیلی بیشتر از یه سوسکه! تو دنیای مهندسی، خیلی قبل‌تر از کامپیوترهای امروزی، به نقص‌ها و ایرادهای فنی دستگاه‌ها می‌گفتن باگ."}],"\n",["$","p",null,{"children":"معروف‌ترین داستانش رو احتمالاً چند بار شنیدی: سال ۱۹۴۷، کسایی که با کامپیوتر الکترومکانیکی Harvard Mark II کار می‌کردن، یه حشره‌ی واقعی (یه شب‌پره) رو لای یکی از رله‌های دستگاه پیدا کردن!"}],"\n",["$","p",null,{"children":"ولی برخلاف چیزی که معمولاً می‌گن، این حشره اولین باگ تاریخ نبود. خیلی قبل‌ترش، سال ۱۸۷۸، توماس ادیسون تو یکی از نامه‌هاش همین کلمه رو به کار برده بود:"}],"\n",["$","blockquote",null,{"children":["\n",["$","p",null,{"children":"‘Bugs’ — as such little faults and difficulties are called — show themselves and months of intense watching, study and labor are requisite for…"}],"\n"]}],"\n",["$","p",null,{"children":"یعنی: «باگ‌ها، که به این ایرادها و دردسرهای کوچیک همین رو می‌گن، خودشون رو نشون می‌دن و ماه‌ها مراقبت و مطالعه و کار سخت لازمه تا ...»"}],"\n",["$","h2",null,{"id":"باگ-تعریف-داره","children":["$","$L2",null,{"href":"#باگ-تعریف-داره","className":"heading-anchor","children":"باگ تعریف داره؟"}]}],"\n",["$","p",null,{"children":"راستش نه! حداقل نه اون‌جوری که بشه یه تعریف دقیق بدیم که همه‌ی باگ‌ها رو پوشش بده. باگ یه اصطلاح تخصصی نیست، یه اصطلاح عامیانه‌ست. برای همین ممکنه چیزی که از نظر یه نفر ایراده، از نظر یکی دیگه دقیقاً همون رفتاری باشه که انتظارش رو داشته!"}],"\n",["$","p",null,{"children":"همین شده منشأ یه جواب معروف و طنز تو دنیای برنامه‌نویسی:"}],"\n",["$","blockquote",null,{"children":["\n",["$","p",null,{"children":"«این باگ نیست، یه ویژگیه!» (It's not a bug, it's a feature یا به‌اختصار INABIAF)"}],"\n"]}],"\n",["$","div",null,{"children":["$","figure",null,{"className":"my-6","children":[["$","$L1a",null,{"src":"/content/code-night/bug/img/not-a-bug.webp","alt":"این باگ نیست، یه ویژگیه!","width":1200,"height":800,"unoptimized":true,"className":"h-auto w-full rounded-lg border"}],null]}]}],"\n",["$","p",null,{"children":"شوخی به کنار، برای اینکه بتونیم درباره‌ی باگ‌ها حرف بزنیم، یه تعریف کاربردی لازم داریم:"}],"\n",["$","aside",null,{"className":"my-6 rounded-lg border border-s-[3px] px-4 py-3 text-[0.97rem] leading-[1.9] [&>*:first-child]:mt-0 [&>*:last-child]:mb-0 border-info/25 border-s-info bg-info/[0.07]","children":[["$","p",null,{"className":"mb-1.5 flex items-center gap-2 font-bold","children":[["$","$L1b",null,{"icon":{"name":"info","size":24,"node":[["circle",{"cx":"12","cy":"12","r":"10","key":"1mglay"}],["path",{"d":"M12 16v-4","key":"1dtifu"}],["path",{"d":"M12 8h.01","key":"e9boi3"}]]},"className":"size-4 shrink-0 text-info","aria-hidden":true}],["$","span",null,{"children":"مفهوم"}],["$","span",null,{"className":"flex items-center gap-2 font-normal text-muted-foreground","children":[["$","span",null,{"aria-hidden":true,"children":"·"}],["$","span",null,{"dir":"auto","children":"باگ (Bug)"}]]}]]}],["$","div",null,{"className":"text-foreground/90","children":["$","p",null,{"children":"هر نقصی تو برنامه که باعث بشه رفتار واقعی‌اش با رفتاری که انتظار داریم (یا تو مشخصاتش نوشتیم) فرق داشته باشه."}]}]]}],"\n",["$","p",null,{"children":"این فرق همیشه به معنی متوقف شدن برنامه نیست! گاهی برنامه بدون هیچ مشکلی اجرا می‌شه ولی جواب غلط می‌ده. گاهی هم یهو وسط کار می‌ایسته یا یه کار عجیب می‌کنه."}],"\n",["$","p",null,{"children":"یه باگ، بسته به اینکه کجای برنامه باشه، می‌تونه پیامدهای مختلفی داشته باشه."}],"\n",["$","ul",null,{"children":["\n",["$","li",null,{"children":[["$","strong",null,{"children":"بعضی‌ها برنامه رو از کار می‌ندازن:"}]," کرش و پیغام خطا، که حال کاربرهای یه محصول رو حسابی می‌گیره."]}],"\n","$L1c","\n","$L1d","\n"]}],"\n","$L1e","\n","$L1f","\n","$L20","\n","$L21","\n","$L22","\n","$L23","\n","$L24","\n","$L25","\n","$L26","\n","$L27","\n","$L28","\n","$L29","\n","$L2a","\n","$L2b","\n","$L2c","\n","$L2d","\n","$L2e","\n","$L2f","\n","$L30","\n","$L31","\n","$L32","\n","$L33","\n","$L34","\n","$L35","\n","$L36","\n","$L37","\n","$L38","\n","$L39","\n","$L3a","\n","$L3b","\n","$L3c","\n","$L3d","\n","$L3e","\n","$L3f","\n","$L40","\n","$L41","\n","$L42","\n","$L43","\n","$L44","\n","$L45","\n","$L46","\n","$L47","\n","$L48","\n","$L49","\n","$L4a","\n","$L4b"]}]
+7:["$","nav",null,{"data-iv":"ignore","className":"mt-12 grid gap-4 border-t pt-8 sm:grid-cols-2","aria-label":"یادداشت‌های کدنایت","children":[["$","$L2",null,{"href":"/code-night/errors-and-undefined-behavior","className":"rounded-lg border p-4 transition-colors hover:border-accent","children":[["$","span",null,{"className":"flex items-center gap-1.5 text-xs text-muted-foreground","children":[["$","$L1b",null,{"icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"size-3.5"}],"یادداشت قبل"]}],["$","span",null,{"className":"mt-1 block font-medium leading-7","children":"فرق Undefined behavior و Compile error و Runtime error"}]]}],null]}]
+8:["$","aside",null,{"className":"hidden xl:block","children":["$","div",null,{"className":"sticky top-20 max-h-[calc(100dvh-6rem)] overflow-y-auto scroll-subtle pb-6","children":["$","$L19",null,{"headings":"$5:props:children:1:props:children:1:props:children:props:headings"}]}]}]
+9:["$","script","script-0",{"src":"/_next/static/chunks/26-sdu_5lh95x.js","async":true}]
+a:["$","script","script-1",{"src":"/_next/static/chunks/2mv5x17-ostju.js","async":true}]
+b:["$","$L4c",null,{"children":["$","$4d",null,{"name":"Next.MetadataOutlet","children":"$@4e"}]}]
+e:["$","$1","h",{"children":[null,["$","$L4f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#12151c"}],["$","meta","3",{"name":"theme-color","content":"#e8ebf2","media":"(prefers-color-scheme: light)"}],["$","meta","4",{"name":"theme-color","content":"#12151c","media":"(prefers-color-scheme: dark)"}]]}],["$","div",null,{"hidden":true,"children":["$","$L50",null,{"children":["$","$4d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"باگ چیه؟ از یه حشره‌ی کوچیک تا دردسرهای بزرگ | بایت"}],["$","meta","1",{"name":"description","content":"برنامه بدون خطا اجرا می‌شه ولی جواب غلط می‌ده! باگ از کجا اسمش رو گرفته، چرا میانگین ۱۶٫۵ می‌شه ۱۶، دیباگر چطوری کمکمون می‌کنه و چطوری از هوش مصنوعی برای…"}],["$","meta","2",{"name":"application-name","content":"نشریه‌ی علمی فرهنگی بایت"}],["$","link","3",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","link","4",{"rel":"canonical","href":"https://byte-mag.ir/code-night/bug/"}],["$","link","5",{"rel":"alternate","type":"application/rss+xml","href":"https://byte-mag.ir/feed.xml"}],["$","meta","6",{"property":"og:title","content":"باگ چیه؟ از یه حشره‌ی کوچیک تا دردسرهای بزرگ"}],["$","meta","7",{"property":"og:description","content":"برنامه بدون خطا اجرا می‌شه ولی جواب غلط می‌ده! باگ از کجا اسمش رو گرفته، چرا میانگین ۱۶٫۵ می‌شه ۱۶، دیباگر چطوری کمکمون می‌کنه و چطوری از هوش مصنوعی برای…"}],["$","meta","8",{"property":"og:url","content":"https://byte-mag.ir/code-night/bug/"}],["$","meta","9",{"property":"og:site_name","content":"نشریه‌ی علمی فرهنگی بایت"}],["$","meta","10",{"property":"og:locale","content":"fa_IR"}],["$","meta","11",{"property":"og:image","content":"https://byte-mag.ir/img/social-card.png"}],["$","meta","12",{"property":"og:image:type","content":"image/png"}],["$","meta","13",{"property":"og:image:width","content":"2400"}],["$","meta","14",{"property":"og:image:height","content":"1350"}],["$","meta","15",{"property":"og:image:alt","content":"باگ چیه؟ از یه حشره‌ی کوچیک تا دردسرهای بزرگ"}],["$","meta","16",{"property":"og:type","content":"website"}],["$","meta","17",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","18",{"name":"twitter:title","content":"باگ چیه؟ از یه حشره‌ی کوچیک تا دردسرهای بزرگ"}],["$","meta","19",{"name":"twitter:description","content":"برنامه بدون خطا اجرا می‌شه ولی جواب غلط می‌ده! باگ از کجا اسمش رو گرفته، چرا میانگین ۱۶٫۵ می‌شه ۱۶، دیباگر چطوری کمکمون می‌کنه و چطوری از هوش مصنوعی برای…"}],["$","meta","20",{"name":"twitter:image","content":"https://byte-mag.ir/img/social-card.png"}],["$","link","21",{"rel":"icon","href":"/icon.svg","type":"image/svg+xml"}],["$","link","22",{"rel":"icon","href":"/img/favicon.ico","sizes":"any"}],["$","$L51","23",{}]]}]}]}],null]}]
+10:["$","$1","c",{"children":[null,["$","$L52",null,{"parallelRouterKey":"children","template":["$","$L53",null,{}]}]]}]
+54:Tec4,:root {
+  --cn-lavender: #b5a4f5;
+  --cn-gold: #f4d99f;
+  --cn-code-bg: #171e34;
+  --cn-code-lavender: #b5a4f5;
+  --cn-code-gold: #f4d99f;
+  --cn-code-bar: #121830;
+  --cn-code-line: #262f4c;
+  --cn-code-fg: #f5f3ff;
+  --cn-code-muted: #9da6bf;
+  --cn-code-dim: #4a5372;
+  --cn-code-console: #0d1224;
+  --background: #0d1224;
+  --foreground: #f5f3ff;
+  --card: #171e34;
+  --card-foreground: #f5f3ff;
+  --popover: #171e34;
+  --popover-foreground: #f5f3ff;
+  --primary: #b5a4f5;
+  --primary-foreground: #0d1224;
+  --secondary: #1d2541;
+  --secondary-foreground: #f5f3ff;
+  --muted: #171e34;
+  --muted-foreground: #9da6bf;
+  --accent: #b5a4f5;
+  --accent-foreground: #0d1224;
+  --accent-soft: color-mix(in oklab, #b5a4f5 28%, #0d1224);
+  --destructive: #f2a7b8;
+  --destructive-foreground: #0d1224;
+  --success: #a8d8b9;
+  --warning: #f4d99f;
+  --info: #90c8f6;
+  --border: #262f4c;
+  --input: #262f4c;
+  --ring: #b5a4f5;
+  --issue-accent: #b5a4f5;
+}
+@media (prefers-color-scheme: light) {
+  :root:not(.dark) {
+  --cn-lavender: #6350ad;
+  --cn-gold: #c89536;
+  --cn-code-bg: #171e34;
+  --cn-code-lavender: #b5a4f5;
+  --cn-code-gold: #f4d99f;
+  --cn-code-bar: #121830;
+  --cn-code-line: #262f4c;
+  --cn-code-fg: #f5f3ff;
+  --cn-code-muted: #9da6bf;
+  --cn-code-dim: #4a5372;
+  --cn-code-console: #0d1224;
+  --background: #f3f0fa;
+  --foreground: #30234f;
+  --card: #ffffff;
+  --card-foreground: #30234f;
+  --popover: #ffffff;
+  --popover-foreground: #30234f;
+  --primary: #6350ad;
+  --primary-foreground: #ffffff;
+  --secondary: #ece7fa;
+  --secondary-foreground: #30234f;
+  --muted: #ece7fa;
+  --muted-foreground: #6e6890;
+  --accent: #6350ad;
+  --accent-foreground: #ffffff;
+  --accent-soft: #ddd5f6;
+  --destructive: #b24a6a;
+  --destructive-foreground: #ffffff;
+  --success: #3f7f5a;
+  --warning: #c89536;
+  --info: #2f6fa6;
+  --border: #dcd4f0;
+  --input: #dcd4f0;
+  --ring: #6350ad;
+  --issue-accent: #6350ad;
+  }
+}
+.dark {
+  --cn-lavender: #b5a4f5;
+  --cn-gold: #f4d99f;
+  --cn-code-bg: #171e34;
+  --cn-code-lavender: #b5a4f5;
+  --cn-code-gold: #f4d99f;
+  --cn-code-bar: #121830;
+  --cn-code-line: #262f4c;
+  --cn-code-fg: #f5f3ff;
+  --cn-code-muted: #9da6bf;
+  --cn-code-dim: #4a5372;
+  --cn-code-console: #0d1224;
+  --background: #0d1224;
+  --foreground: #f5f3ff;
+  --card: #171e34;
+  --card-foreground: #f5f3ff;
+  --popover: #171e34;
+  --popover-foreground: #f5f3ff;
+  --primary: #b5a4f5;
+  --primary-foreground: #0d1224;
+  --secondary: #1d2541;
+  --secondary-foreground: #f5f3ff;
+  --muted: #171e34;
+  --muted-foreground: #9da6bf;
+  --accent: #b5a4f5;
+  --accent-foreground: #0d1224;
+  --accent-soft: color-mix(in oklab, #b5a4f5 28%, #0d1224);
+  --destructive: #f2a7b8;
+  --destructive-foreground: #0d1224;
+  --success: #a8d8b9;
+  --warning: #f4d99f;
+  --info: #90c8f6;
+  --border: #262f4c;
+  --input: #262f4c;
+  --ring: #b5a4f5;
+  --issue-accent: #b5a4f5;
+}
+.light {
+  --cn-lavender: #6350ad;
+  --cn-gold: #c89536;
+  --cn-code-bg: #171e34;
+  --cn-code-lavender: #b5a4f5;
+  --cn-code-gold: #f4d99f;
+  --cn-code-bar: #121830;
+  --cn-code-line: #262f4c;
+  --cn-code-fg: #f5f3ff;
+  --cn-code-muted: #9da6bf;
+  --cn-code-dim: #4a5372;
+  --cn-code-console: #0d1224;
+  --background: #f3f0fa;
+  --foreground: #30234f;
+  --card: #ffffff;
+  --card-foreground: #30234f;
+  --popover: #ffffff;
+  --popover-foreground: #30234f;
+  --primary: #6350ad;
+  --primary-foreground: #ffffff;
+  --secondary: #ece7fa;
+  --secondary-foreground: #30234f;
+  --muted: #ece7fa;
+  --muted-foreground: #6e6890;
+  --accent: #6350ad;
+  --accent-foreground: #ffffff;
+  --accent-soft: #ddd5f6;
+  --destructive: #b24a6a;
+  --destructive-foreground: #ffffff;
+  --success: #3f7f5a;
+  --warning: #c89536;
+  --info: #2f6fa6;
+  --border: #dcd4f0;
+  --input: #dcd4f0;
+  --ring: #6350ad;
+  --issue-accent: #6350ad;
+}13:["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1f1doa0y1tv41.css","precedence":"next"}]],[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"$54"}}],"$L55"]]}]
+16:true
+1c:["$","li",null,{"children":[["$","strong",null,{"children":"بعضی‌ها امنیت اطلاعات کاربرها رو به خطر می‌ندازن:"}]," اتفاقی که هرچند انگار خیلی هم رایجه، اصلاً خوب نیست!"]}]
+1d:["$","li",null,{"children":[["$","strong",null,{"children":"بعضی‌ها یه جواب کاملاً غلط تحویل می‌دن:"}]," جوابی که اگه یه محاسبه‌ی حساس روش بنا بشه، می‌تونه جون آدم‌ها رو به خطر بندازه!"]}]
+1e:["$","h2",null,{"id":"بیاید-یه-باگ-ببینیم","children":["$","$L2",null,{"href":"#بیاید-یه-باگ-ببینیم","className":"heading-anchor","children":"بیاید یه باگ ببینیم"}]}]
+1f:["$","p",null,{"children":["احتمالاً تا الان کلی با باگ‌ها سروکله زدی؛ شاید حتی خودت هم ناخواسته چندتایی ساخته باشی! (اگه نه، دست‌مریزاد به خودت ",["$","del",null,{"children":"و AIت"}],"!)"]}]
+20:["$","p",null,{"children":"این بار بیاید یکی رو از نزدیک ببینیم. فرض کنید می‌خوایم یه برنامه بنویسیم که میانگین نمره‌های یه دانشجو رو حساب کنه:"}]
+21:["$","figure",null,{"data-rehype-pretty-code-figure":"","children":["$","pre",null,{"tabIndex":"0","data-language":"c","data-theme":"code-night","children":["$","code",null,{"data-language":"c","data-theme":"code-night","style":{"display":"grid"},"children":[["$","span",null,{"data-line":"","children":[["$","span",null,{"style":{"color":"#B5A4F5","fontWeight":"bold"},"children":"#include "}],["$","span",null,{"style":{"color":"#A8D8B9","fontWeight":"bold"},"children":"<stdio.h>"}]]}],"\n",["$","span",null,{"data-line":"","children":" "}],"\n",["$","span",null,{"data-line":"","children":[["$","span",null,{"style":{"color":"#B5A4F5","fontWeight":"bold"},"children":"int"}],["$","span",null,{"style":{"color":"#90C8F6"},"children":" main"}],["$","span",null,{"style":{"color":"#F5F3FF"},"children":"() {"}]]}],"\n",["$","span",null,{"data-line":"","children":[["$","span",null,{"style":{"color":"#B5A4F5","fontWeight":"bold"},"children":"    int"}],["$","span",null,{"style":{"color":"#F5F3FF"},"children":" grades"}],["$","span",null,{"style":{"color":"#B5A4F5","fontWeight":"bold"},"children":"[]"}],["$","span",null,{"style":{"color":"#F5F3FF","fontWeight":"bold"},"children":" ="}],["$","span",null,{"style":{"color":"#F5F3FF"},"children":" {"}],["$","span",null,{"style":{"color":"#F4D99F"},"children":"18"}],["$","span",null,{"style":{"color":"#F5F3FF"},"children":", "}],["$","span",null,{"style":{"color":"#F4D99F"},"children":"19"}],["$","span",null,{"style":{"color":"#F5F3FF"},"children":", "}],["$","span",null,{"style":{"color":"#F4D99F"},"children":"14"}],["$","span",null,{"style":{"color":"#F5F3FF"},"children":", "}],["$","span",null,{"style":{"color":"#F4D99F"},"children":"15"}],["$","span",null,{"style":{"color":"#F5F3FF"},"children":"};"}]]}],"\n",["$","span",null,{"data-line":"","children":[["$","span",null,{"style":{"color":"#B5A4F5","fontWeight":"bold"},"children":"    int"}],["$","span",null,{"style":{"color":"#F5F3FF"},"children":" sum "}],["$","span",null,{"style":{"color":"#F5F3FF","fontWeight":"bold"},"children":"="}],["$","span",null,{"style":{"color":"#F4D99F"},"children":" 0"}],["$","span",null,{"style":{"color":"#F5F3FF"},"children":";"}]]}],"\n",["$","span",null,{"data-line":"","children":[["$","span",null,{"style":{"color":"#B5A4F5","fontWeight":"bold"},"children":"    int"}],["$","span",null,{"style":{"color":"#F5F3FF"},"children":" count "}],["$","span",null,{"style":{"color":"#F5F3FF","fontWeight":"bold"},"children":"="}],["$","span",null,{"style":{"color":"#F4D99F"},"children":" 4"}],["$","span",null,{"style":{"color":"#F5F3FF"},"children":";"}]]}],"\n",["$","span",null,{"data-line":"","children":" "}],"\n",["$","span",null,{"data-line":"","children":[["$","span",null,{"style":{"color":"#B5A4F5","fontWeight":"bold"},"children":"    for"}],["$","span",null,{"style":{"color":"#F5F3FF"},"children":" ("}],["$","span",null,{"style":{"color":"#B5A4F5","fontWeight":"bold"},"children":"int"}],["$","span",null,{"style":{"color":"#F5F3FF"},"children":" i "}],["$","span",null,{"style":{"color":"#F5F3FF","fontWeight":"bold"},"children":"="}],["$","span",null,{"style":{"color":"#F4D99F"},"children":" 0"}],["$","span",null,{"style":{"color":"#F5F3FF"},"children":"; i "}],["$","span",null,{"style":{"color":"#F5F3FF","fontWeight":"bold"},"children":"<"}],["$","span",null,{"style":{"color":"#F5F3FF"},"children":" count; i"}],["$","span",null,{"style":{"color":"#F5F3FF","fontWeight":"bold"},"children":"++"}],["$","span",null,{"style":{"color":"#F5F3FF"},"children":") {"}]]}],"\n",["$","span",null,{"data-line":"","children":[["$","span",null,{"style":{"color":"#F5F3FF"},"children":"        sum "}],["$","span",null,{"style":{"color":"#F5F3FF","fontWeight":"bold"},"children":"+="}],["$","span",null,{"style":{"color":"#F5F3FF"},"children":" grades[i];"}]]}],"\n",["$","span",null,{"data-line":"","children":["$","span",null,{"style":{"color":"#F5F3FF"},"children":"    }"}]}],"\n",["$","span",null,{"data-line":"","children":" "}],"\n",["$","span",null,{"data-line":"","children":[["$","span",null,{"style":{"color":"#B5A4F5","fontWeight":"bold"},"children":"    double"}],["$","span",null,{"style":{"color":"#F5F3FF"},"children":" average "}],["$","span",null,{"style":{"color":"#F5F3FF","fontWeight":"bold"},"children":"="}],["$","span",null,{"style":{"color":"#F5F3FF"},"children":" sum "}],["$","span",null,{"style":{"color":"#F5F3FF","fontWeight":"bold"},"children":"/"}],["$","span",null,{"style":{"color":"#F5F3FF"},"children":" count;"}]]}],"\n",["$","span",null,{"data-line":"","children":" "}],"\n",["$","span",null,{"data-line":"","children":[["$","span",null,{"style":{"color":"#90C8F6"},"children":"    printf"}],["$","span",null,{"style":{"color":"#F5F3FF"},"children":"("}],["$","span",null,{"style":{"color":"#A8D8B9"},"children":"\"Average: %.2f\\n\""}],["$","span",null,{"style":{"color":"#F5F3FF"},"children":","}],["$","span",null,{"style":{"color":"#90C8F6"},"children":" average"}],["$","span",null,{"style":{"color":"#F5F3FF"},"children":");"}]]}],"\n",["$","span",null,{"data-line":"","children":" "}],"\n",["$","span",null,{"data-line":"","children":[["$","span",null,{"style":{"color":"#B5A4F5","fontWeight":"bold"},"children":"    return"}],["$","span",null,{"style":{"color":"#F4D99F"},"children":" 0"}],["$","span",null,{"style":{"color":"#F5F3FF"},"children":";"}]]}],"\n",["$","span",null,{"data-line":"","children":["$","span",null,{"style":{"color":"#F5F3FF"},"children":"}"}]}]]}]}]}]
+22:["$","p",null,{"children":"در نگاه اول همه‌چیز درست به نظر می‌رسه. نمره‌ها رو جمع کردیم، مجموع رو به تعداد نمره‌ها تقسیم کردیم و جواب رو هم با دو رقم اعشار چاپ کردیم. خب، چی چاپ شد؟"}]
+23:["$","figure",null,{"data-rehype-pretty-code-figure":"","children":["$","pre",null,{"tabIndex":"0","data-language":"text","data-theme":"code-night","children":["$","code",null,{"data-language":"text","data-theme":"code-night","style":{"display":"grid"},"children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"Average: 16.00"}]}]}]}]}]
+24:["$","p",null,{"children":"در حالی که انتظار داشتیم این رو ببینیم:"}]
+25:["$","figure",null,{"data-rehype-pretty-code-figure":"","children":["$","pre",null,{"tabIndex":"0","data-language":"text","data-theme":"code-night","children":["$","code",null,{"data-language":"text","data-theme":"code-night","style":{"display":"grid"},"children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"Average: 16.50"}]}]}]}]}]
+26:["$","p",null,{"children":"فرق زیادی نیست، ولی همین نیم نمره نشون می‌ده یه جای کار می‌لنگه! (حالا اگه همین نیم نمره بین ۹.۵ و ۱۰ بود چی؟)"}]
+27:["$","h3",null,{"id":"مشکل-کجاست","children":["$","$L2",null,{"href":"#مشکل-کجاست","className":"heading-anchor","children":"مشکل کجاست؟"}]}]
+28:["$","p",null,{"children":"به این خط دقت کنید:"}]
+29:["$","figure",null,{"data-rehype-pretty-code-figure":"","children":["$","pre",null,{"tabIndex":"0","data-language":"c","data-theme":"code-night","children":["$","code",null,{"data-language":"c","data-theme":"code-night","style":{"display":"grid"},"children":["$","span",null,{"data-line":"","children":[["$","span",null,{"style":{"color":"#B5A4F5","fontWeight":"bold"},"children":"double"}],["$","span",null,{"style":{"color":"#F5F3FF"},"children":" average "}],["$","span",null,{"style":{"color":"#F5F3FF","fontWeight":"bold"},"children":"="}],["$","span",null,{"style":{"color":"#F5F3FF"},"children":" sum "}],["$","span",null,{"style":{"color":"#F5F3FF","fontWeight":"bold"},"children":"/"}],["$","span",null,{"style":{"color":"#F5F3FF"},"children":" count;"}]]}]}]}]}]
+2a:["$","p",null,{"children":["توی C نوع دو طرف تقسیم مهمه. اینجا ",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"sum"}]}]}]}]," و ",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"count"}]}]}]}]," هر دو از نوع ",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"int"}]}]}]}]," هستن، پس تقسیم صحیح انجام می‌شه و بخش کسری جواب رو کنار می‌ذاریم. مثلاً ",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"66 / 4"}]}]}]}]," می‌شه ",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"16"}]}]}]}],". اگه صورت کسر منفی بود چی؟ ",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"-66 / 4"}]}]}]}]," هم توی C99 و نسخه‌های بعدی می‌شه ",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"-16"}]}]}]}],"، چون با حذف بخش کسری، جواب به سمت صفر می‌ره."]}]
+2b:["$","p",null,{"children":["ولی مگه ",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"average"}]}]}]}]," رو از نوع ",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"double"}]}]}]}]," تعریف نکردیم؟ چرا، ولی اول سمت راست مساوی حساب می‌شه. وقتی نوبت به ذخیره‌ی جواب می‌رسه، فقط عدد ۱۶ مونده که به ",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"16.0"}]}]}]}]," تبدیل بشه. اون ",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"%.2f"}]}]}]}]," هم به ",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"printf"}]}]}]}]," می‌گه چند رقم بعد از ممیز چاپ کنه. از اون نیم نمره که خبر نداره!"]}]
+2c:["$","p",null,{"children":["برای درست کردنش کافیه یکی از دو طرف تقسیم رو قبلش به ",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"double"}]}]}]}]," تبدیل کنیم:"]}]
+2d:["$","figure",null,{"data-rehype-pretty-code-figure":"","children":["$","pre",null,{"tabIndex":"0","data-language":"c","data-theme":"code-night","children":["$","code",null,{"data-language":"c","data-theme":"code-night","style":{"display":"grid"},"children":["$","span",null,{"data-line":"","children":[["$","span",null,{"style":{"color":"#B5A4F5","fontWeight":"bold"},"children":"double"}],["$","span",null,{"style":{"color":"#F5F3FF"},"children":" average "}],["$","span",null,{"style":{"color":"#F5F3FF","fontWeight":"bold"},"children":"="}],["$","span",null,{"style":{"color":"#F5F3FF"},"children":" ("}],["$","span",null,{"style":{"color":"#B5A4F5","fontWeight":"bold"},"children":"double"}],["$","span",null,{"style":{"color":"#F5F3FF"},"children":")sum "}],["$","span",null,{"style":{"color":"#F5F3FF","fontWeight":"bold"},"children":"/"}],["$","span",null,{"style":{"color":"#F5F3FF"},"children":" count;"}]]}]}]}]}]
+2e:["$","p",null,{"children":["اینجا اول ",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"sum"}]}]}]}]," به ",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"double"}]}]}]}]," تبدیل می‌شه. برای انجام تقسیم، مقدار ",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"count"}]}]}]}]," هم به ",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"double"}]}]}]}]," تبدیل می‌شه و این بار ",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"16.50"}]}]}]}]," می‌بینیم. حالا اگه بنویسیم ",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"(double)(sum / count)"}]}]}]}]," چی؟ باز هم ",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"16.00"}]}]}]}]," می‌گیریم! پرانتز باعث شده اول تقسیم صحیح انجام بشه."]}]
+2f:["$","p",null,{"children":["توی ",["$","$L2",null,{"href":"/code-night/errors-and-undefined-behavior/","children":"یادداشت قبلی"}]," دیدیم که برنامه ممکنه موقع کامپایل یا اجرا به خطا بخوره. اینجا تقسیم صحیح کاملاً مجازه و برنامه هم تا آخر اجرا می‌شه. ایراد اینه که ما برای محاسبه‌ی میانگین، نوع تقسیم رو اشتباه انتخاب کردیم. به این می‌گیم ",["$","strong",null,{"children":"خطای منطقی (Logic Error)"}],"."]}]
+30:["$","h2",null,{"id":"خب-باگ-رو-چطوری-پیدا-کنیم","children":["$","$L2",null,{"href":"#خب-باگ-رو-چطوری-پیدا-کنیم","className":"heading-anchor","children":"خب، باگ رو چطوری پیدا کنیم؟"}]}]
+31:["$","p",null,{"children":"حالا فرض کنید برنامه‌تون چند صد یا حتی چند هزار خطه و جواب غلط می‌ده. از کجا بفهمیم مشکل دقیقاً کجاست؟ قرار نیست کل کد رو خط‌به‌خط بخونیم و حدس بزنیم کدوم تیکه مقصره!"}]
+32:["$","p",null,{"children":["اینجاست که ",["$","strong",null,{"children":"دیباگر (Debugger)"}]," به دادمون می‌رسه."]}]
+33:["$","p",null,{"children":"با دیباگر می‌تونیم برنامه رو موقع اجرا یه جای مشخص نگه داریم، خط‌به‌خط جلو بریم و ببینیم مقدار متغیرها چطوری عوض می‌شه. برای کد C می‌تونیم از ابزارهای دیباگ CLion یا از VS Code با افزونه‌ی C/C++ و یه دیباگر مثل GDB استفاده کنیم."}]
+34:["$","div",null,{"children":["$","figure",null,{"className":"my-6","children":[["$","$L1a",null,{"src":"/content/code-night/bug/img/vscode-debugging.webp","alt":"دیباگ کردن در VS Code","width":1200,"height":800,"unoptimized":true,"className":"h-auto w-full rounded-lg border"}],null]}]}]
+35:["$","div",null,{"children":["$","figure",null,{"className":"my-6","children":[["$","$L1a",null,{"src":"/content/code-night/bug/img/cs50-lecture-2.webp","alt":"جلسه‌ی ۲ درس CS50","width":1200,"height":800,"unoptimized":true,"className":"h-auto w-full rounded-lg border"}],null]}]}]
+36:["$","div",null,{"children":["$","figure",null,{"className":"my-6","children":[["$","$L1a",null,{"src":"/content/code-night/bug/img/vscode-guide.webp","alt":"راهنمای VS Code برای پروژه‌ی درس برنامه‌سازی","width":1200,"height":800,"unoptimized":true,"className":"h-auto w-full rounded-lg border"}],null]}]}]
+37:["$","p",null,{"children":"چند تا از قابلیت‌های مهم دیباگر:"}]
+38:["$","ul",null,{"children":["\n",["$","li",null,{"children":[["$","strong",null,{"children":"Breakpoint:"}]," روی یه خط مشخص یه نقطه‌ی توقف می‌ذاریم تا برنامه وقتی به اون خط رسید وایسه. این‌طوری فرصت داریم وضعیت برنامه رو همون لحظه بررسی کنیم."]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"Step Over:"}]," یه قدم جلو می‌ریم. اگه توی خط فعلی تابعی رو صدا زده باشیم، معمولاً اون تابع اجرا می‌شه و بدون اینکه وارد کدش بشیم، به خط بعدیِ قابل اجرا می‌رسیم."]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"Watch:"}]," اسم یه متغیر یا یه عبارت رو به فهرست اضافه می‌کنیم تا هر بار که برنامه متوقف می‌شه، مقدارش رو ببینیم."]}],"\n"]}]
+39:["$","p",null,{"children":["بیاید توی برنامه‌ی خودمون روی خط ",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"double average = sum / count;"}]}]}]}]," یه نقطه‌ی توقف بذاریم. وقتی برنامه اونجا می‌ایسته، این خط هنوز اجرا نشده. توی Watch می‌بینیم ",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"sum"}]}]}]}]," شده ۶۶ و ",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"count"}]}]}]}]," شده ۴. حالا خودِ عبارت ",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"sum / count"}]}]}]}]," رو هم به Watch اضافه کنید. جواب ۱۶ شده! با Step Over یه قدم جلو برید و ",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"average"}]}]}]}]," رو نگاه کنید. پس نیم نمره‌مون قبل از اینکه اصلاً به ",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"printf"}]}]}]}]," برسیم، پریده!"]}]
+3a:["$","aside",null,{"className":"my-6 rounded-lg border border-s-[3px] px-4 py-3 text-[0.97rem] leading-[1.9] [&>*:first-child]:mt-0 [&>*:last-child]:mb-0 border-warning/30 border-s-warning bg-warning/[0.08]","children":[["$","p",null,{"dir":"ltr","className":"mb-1.5 flex items-center gap-2 font-bold","children":[["$","$L1b",null,{"icon":{"name":"star","size":24,"node":[["path",{"d":"M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z","key":"r04s7s"}]]},"className":"size-4 shrink-0 fill-warning text-warning","aria-hidden":true}],["$","span",null,{"children":"Night Tip"}],null]}],["$","div",null,{"className":"text-foreground/90","children":["$","p",null,{"children":"دیباگر کمکمون می‌کنه به‌جای حدس زدن درباره‌ی اینکه داخل برنامه چه خبره، اجراش رو با چشم خودمون ببینیم."}]}]]}]
+3b:["$","h2",null,{"id":"دیباگ-با-کمک-هوش-مصنوعی","children":["$","$L2",null,{"href":"#دیباگ-با-کمک-هوش-مصنوعی","className":"heading-anchor","children":"دیباگ با «کمک» هوش مصنوعی"}]}]
+3c:["$","p",null,{"children":["ابزارهای هوش مصنوعی می‌تونن تو پیدا کردن و درست کردن باگ‌ها کلی کمکمون کنن، ولی اینکه چطوری ازشون استفاده کنیم خیلی مهمه. ",["$","strong",null,{"children":"هدف برنامه‌نویسی فقط رسیدن به جواب درست نیست؛ یاد گرفتن روش حل مسئله هم هست."}]]}]
+3d:["$","p",null,{"children":"فرض کنید برنامه‌تون جواب غلط می‌ده. اگه کل کد رو بدید به هوش مصنوعی و فقط بگید «درستش کن»، ممکنه به‌جای پیدا کردن مشکل اصلی، نصف برنامه رو از نو بنویسه. شاید آخرش کد درست کار کنه، ولی شما هنوز نمی‌دونید باگ از کجا اومده بود و خودتون چطوری باید پیداش می‌کردید."}]
+3e:["$","p",null,{"children":"برای اینکه AI کمک کنه دیباگ کردن رو یاد بگیرید، این چند تا نکته رو رعایت کنید:"}]
+3f:["$","ul",null,{"children":["\n",["$","li",null,{"children":[["$","strong",null,{"children":"اول خودتون تلاش کنید:"}]," قبل از کمک گرفتن، کد رو بررسی کنید و سعی کنید جای احتمالی مشکل رو پیدا کنید."]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"راهنمایی بخواید، نه جواب آماده:"}]," از AI بخواید با توضیح دادن و سؤال پرسیدن کمکتون کنه مشکل رو پیدا کنید، نه اینکه کد رو براتون درست کنه."]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"خودتون دست به کار بشید:"}]," وقتی علت باگ رو پیدا کردید، خودتون کد رو درست کنید."]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"دلیلش رو بفهمید:"}]," حتی اگه AI یه راه‌حل پیشنهاد داد، به همون بسنده نکنید؛ ببینید چرا اون راه‌حل درسته."]}],"\n"]}]
+40:["$","h3",null,{"id":"یه-پرامپت-بهدردبخور","children":["$","$L2",null,{"href":"#یه-پرامپت-بهدردبخور","className":"heading-anchor","children":"یه پرامپت به‌دردبخور"}]}]
+41:["$","p",null,{"children":"برای اینکه AI به‌جای حل کردن مسئله، تو پیدا کردن راه‌حل همراهتون باشه، می‌تونید از این پرامپت استفاده کنید:"}]
+42:["$","figure",null,{"data-rehype-pretty-code-figure":"","children":["$","pre",null,{"tabIndex":"0","data-language":"text","data-theme":"code-night","children":["$","code",null,{"data-language":"text","data-theme":"code-night","style":{"display":"grid"},"children":[["$","span",null,{"data-line":"","children":["$","span",null,{"children":"من در حال یادگیری زبان C هستم و کد زیر مشکلی دارد. لطفاً مثل یک مربی برنامه‌نویسی راهنمایی‌ام کن:"}]}],"\n",["$","span",null,{"data-line":"","children":" "}],"\n",["$","span",null,{"data-line":"","children":["$","span",null,{"children":"- علت‌های احتمالی مشکل را بررسی کن."}]}],"\n",["$","span",null,{"data-line":"","children":["$","span",null,{"children":"- کد را اصلاح یا بازنویسی نکن."}]}],"\n",["$","span",null,{"data-line":"","children":["$","span",null,{"children":"- با پرسیدن سؤال‌های راهنما کمکم کن خودم باگ را پیدا کنم."}]}],"\n",["$","span",null,{"data-line":"","children":["$","span",null,{"children":"- از مفاهیمی فراتر از سطح دانش من استفاده نکن."}]}],"\n",["$","span",null,{"data-line":"","children":" "}],"\n",["$","span",null,{"data-line":"","children":["$","span",null,{"children":"هدفم یادگیری فرایند دیباگ کردن است، نه صرفاً دریافت کد صحیح."}]}]]}]}]}]
+43:["$","p",null,{"children":["آخرش یادتون باشه هوش مصنوعی می‌تونه یه دستیار فوق‌العاده برای یاد گرفتن باشه، به شرطی که ",["$","strong",null,{"children":"جای فکر کردن رو برامون نگیره."}]]}]
+44:["$","h2",null,{"id":"یه-نکته-برای-آخر-شب","children":["$","$L2",null,{"href":"#یه-نکته-برای-آخر-شب","className":"heading-anchor","children":"یه نکته برای آخر شب"}]}]
+45:["$","p",null,{"children":"باگ داشتن یه بخش طبیعی از برنامه‌نویسیه. حتی باتجربه‌ترین برنامه‌نویس‌ها هم گاهی به مشکل‌هایی می‌خورن که پیدا کردن علتشون ساعت‌ها طول می‌کشه."}]
+46:["$","p",null,{"children":["اگه می‌خواید یه نمونه‌ی واقعی‌اش رو ببینید، یه سر به ماجراهای امسال ",["$","strong",null,{"children":"لینوس توروالدز"}],"، سازنده‌ی هسته‌ی لینوکس، با هوش مصنوعی بزنید. از یه طرف گلایه کرده که سیل گزارش‌های باگی که با AI ساخته شدن کار تیم امنیت کرنل رو سخت کرده، از اون طرف خودش هم از AI کمک گرفته تا یه تیکه کد پیچیده رو بفهمه و از قضا چند تا باگ قدیمی دیگه هم توش پیدا کرده."]}]
+47:["$","p",null,{"children":"مهم این نیست که هیچ‌وقت باگ نسازیم؛ مهم اینه که یاد بگیریم چطوری باهاشون روبه‌رو بشیم، تحلیلشون کنیم و از هر کدوم یه چیزی یاد بگیریم."}]
+48:["$","p",null,{"children":"پس دفعه‌ی بعد که برنامه‌تون اون‌جوری که انتظار داشتید کار نکرد، ناامید نشید. شاید همون باگ کوچیک فرصت خوبی باشه که یه قدم دیگه برنامه‌نویس بهتری بشید!"}]
+49:["$","p",null,{"children":"شبتون بخیر"}]
+4a:["$","p",null,{"children":["امیدوارم هیچ‌وقت مجبور نشید برای پیدا کردن یه ",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":";"}]}]}]}]," گمشده تا صبح بیدار بمونید!"]}]
+4b:["$","div",null,{"className":"not-prose mt-10 flex flex-wrap items-center gap-3 border-t pt-6","children":[["$","div",null,{"className":"flex items-center gap-3 text-sm leading-7","children":[["$","svg",null,{"viewBox":"94 14 146 150","overflow":"visible","aria-hidden":true,"className":"h-12 w-auto shrink-0 text-foreground","children":[["$","path",null,{"d":"M189 36 A64 64 0 1 0 189 156 A55 55 0 0 1 189 36Z","style":{"fill":"var(--mark-moon, light-dark(#6350ad, #b5a4f5))"}}],["$","path",null,{"d":"M168 72 C154 72 159 94 149 96 C159 98 154 120 168 120 M184 72 C198 72 193 94 203 96 C193 98 198 120 184 120","fill":"none","stroke":"currentColor","strokeWidth":"5","strokeLinecap":"round"}],["$","path",null,{"d":"M215 43 Q216 54 226 56 Q216 58 215 69 Q213 58 203 56 Q213 54 215 43Z","style":{"fill":"light-dark(#c89536, #f4d99f)"}}],["$","circle",null,{"cx":"229","cy":"89","r":"2.5","style":{"fill":"var(--mark-moon, light-dark(#6350ad, #b5a4f5))"}}],["$","circle",null,{"cx":"199","cy":"25","r":"2","style":{"fill":"var(--mark-moon, light-dark(#6350ad, #b5a4f5))"},"opacity":".7"}]]}],["$","div",null,{"className":"font-bold [&>p]:m-0","children":["$","p",null,{"children":"تیم کدنایت، نشریهٔ علمی فرهنگی بایت"}]}]]}],["$","a",null,{"href":"https://t.me/codenight_byte","target":"_blank","rel":"noopener noreferrer","dir":"ltr","className":"ms-auto inline-flex items-center gap-2 rounded-full bg-issue/10 px-3 py-1.5 font-sans text-sm font-semibold text-issue no-underline transition-colors hover:bg-issue/20 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-issue","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":16,"height":16,"fill":"currentColor","viewBox":"0 0 24 24","aria-hidden":"true","children":[["$","title",null,{"children":"Telegram"}],["$","path",null,{"d":"M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"}]]}],"@codenight_byte"]}]]}]
+4e:null
+55:["$","div",null,{"data-code-night":true,"children":["$","$L52",null,{"parallelRouterKey":"children","template":["$","$L53",null,{}]}]}]
+d:300
+d:C
+15:0
+f:"$undefined"
+11:"$undefined"
+14:"$undefined"
+c:"$undefined"
