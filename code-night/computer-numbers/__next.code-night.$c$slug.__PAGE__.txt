@@ -1,0 +1,799 @@
+1:"$Sreact.fragment"
+2:I[979735,["/_next/static/chunks/0r1vyoj0yu07r.js","/_next/static/chunks/0xamkyfft0-pw.js","/_next/static/chunks/3caf7af43q6-e.js","/_next/static/chunks/0oaz9y-7-lnj4.js","/_next/static/chunks/3k714lva4drli.js","/_next/static/chunks/37r4-8i0ktakr.js","/_next/static/chunks/1lzuuxcmn0hx9.js","/_next/static/chunks/1adrb_x-pnn5j.js","/_next/static/chunks/27yv5bf6a96jn.js","/_next/static/chunks/2mv5x17-ostju.js"],""]
+3:I[71738,["/_next/static/chunks/0r1vyoj0yu07r.js","/_next/static/chunks/0xamkyfft0-pw.js","/_next/static/chunks/3caf7af43q6-e.js","/_next/static/chunks/0oaz9y-7-lnj4.js","/_next/static/chunks/3k714lva4drli.js","/_next/static/chunks/37r4-8i0ktakr.js","/_next/static/chunks/1lzuuxcmn0hx9.js","/_next/static/chunks/1adrb_x-pnn5j.js","/_next/static/chunks/27yv5bf6a96jn.js","/_next/static/chunks/2mv5x17-ostju.js"],"DocSidebar"]
+:HL["/img/social-card.png","image"]
+d:X
+12:X
+12:C
+0:{"buildId":"vmgmSmwEgFWgkwY5l-NmJ","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"mx-auto max-w-7xl px-4 py-10","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"TechArticle\",\"headline\":\"کامپیوتر چطوری عددها رو نشون می‌ده؟\",\"description\":\"از شمردن با پنج انگشت تا مکمل دو و BCD: چرا 0.1 + 0.2 دقیقاً 0.3 نمی‌شه؟\",\"mainEntityOfPage\":\"https://byte-mag.ir/code-night/computer-numbers/\",\"url\":\"https://byte-mag.ir/code-night/computer-numbers/\",\"inLanguage\":\"fa-IR\",\"isAccessibleForFree\":true,\"image\":[\"https://byte-mag.ir/img/social-card.png\"],\"author\":[{\"@type\":\"Person\",\"name\":\"یوسف رحیم زاده\",\"url\":\"https://byte-mag.ir/authors/YousofRahimzadeh/\"}],\"publisher\":{\"@type\":\"Organization\",\"name\":\"نشریه‌ی علمی فرهنگی بایت\",\"url\":\"https://byte-mag.ir\"}}"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"کدنایت\",\"item\":\"https://byte-mag.ir/code-night/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"کامپیوتر چطوری عددها رو نشون می‌ده؟\",\"item\":\"https://byte-mag.ir/code-night/computer-numbers/\"}]}"}}],["$","nav",null,{"data-iv":"ignore","aria-label":"مسیر صفحه","className":"mb-6 flex items-center gap-2 text-sm text-muted-foreground","children":[["$","span","/code-night",{"className":"flex items-center gap-2","children":[null,["$","$L2",null,{"href":"/code-night","className":"hover:text-foreground","children":"کدنایت"}]]}]]}],["$","div",null,{"className":"lg:grid lg:grid-cols-[15rem_minmax(0,1fr)] lg:gap-10 xl:grid-cols-[15rem_minmax(0,1fr)_14rem]","children":[["$","aside",null,{"data-iv":"ignore","className":"hidden lg:block","children":["$","div",null,{"className":"sticky top-20 max-h-[calc(100dvh-6rem)] overflow-y-auto scroll-subtle pb-6","children":["$","$L3",null,{"title":"کدنایت","ariaLabel":"یادداشت‌های کدنایت","firstNumber":0,"items":[{"url":"/code-night/intro","title":"مقدمه"},{"url":"/code-night/why-c","title":"چرا در ۲۰۲۶ هنوز باید C یاد بگیریم؟"},{"url":"/code-night/hello-world","title":"کالبدشکافی برنامهٔ hello world"},{"url":"/code-night/variables-and-data-types","title":"متغیرها و انواع داده در C (بخش اول)"},{"url":"/code-night/variables-and-data-types-2","title":"متغیرها و انواع داده در C (بخش دوم)"},{"url":"/code-night/compiler","title":"کامپایلر(۱)"},{"url":"/code-night/IO","title":"پشت صحنه‌ی printf و scanf"},{"url":"/code-night/Alan-Turing","title":"آلن تورینگ و شکستن رمز انیگما"},{"url":"/code-night/randomness","title":"کامپیوتر تاس نداره!"},{"url":"/code-night/arrays-and-loops","title":"آرایه و حلقه در C از نگاه پردازنده"},{"url":"/code-night/errors-and-undefined-behavior","title":"فرق Undefined behavior و Compile error و Runtime error"},{"url":"/code-night/bug","title":"باگ و دیباگ در C؛ نیم نمره کجا رفت؟"},{"url":"/code-night/computer-numbers","title":"کامپیوتر چطوری عددها رو نشون می‌ده؟"}]}]}]}],["$","article",null,{"className":"min-w-0","data-iv":"article","children":[["$","p",null,{"data-iv":"kicker","className":"sr-only","children":"کدنایت"}],["$","img",null,{"data-iv":"cover","src":"/img/social-card.png","alt":"","width":1200,"height":630,"className":"hidden"}],["$","header",null,{"className":"mb-8 border-b pb-8","children":[["$","div",null,{"data-iv":"ignore","className":"mb-3 flex flex-wrap items-center gap-3 text-sm","children":[["$","span",null,{"className":"font-bold text-issue","children":"مبانی"}],["$","span",null,{"dir":"ltr","className":"font-mono text-xs text-muted-foreground","children":[["$","span",null,{"className":"text-warning","aria-hidden":true,"children":"★"}]," ","night ","12"]}]]}],["$","h1",null,{"className":"text-balance text-3xl font-black leading-[1.6] md:text-[2.1rem]","children":"کامپیوتر چطوری عددها رو نشون می‌ده؟"}],["$","p",null,{"data-iv":"subtitle","className":"mt-4 text-lg leading-9 text-muted-foreground","children":"از شمردن با پنج انگشت تا مکمل دو و BCD: چرا 0.1 + 0.2 دقیقاً 0.3 نمی‌شه؟"}],"$L4"]}],"$L5","$L6","$L7"]}],"$L8"]}]]}],["$L9","$La"],"$Lb"]}],"isPartial":"$@c","staleTime":"$d","varyParams":null},{"rsc":"$Le","isPartial":"$@f","staleTime":"$d","varyParams":null},{"rsc":"$L10","isPartial":"$@11","staleTime":"$d","varyParams":"$12"},{"rsc":"$L13","isPartial":"$@14","staleTime":"$d","varyParams":null}],"isUpgradeableISRFallback":false,"a":"$@15","rootVaryParams":null,"needsRuntimeRequest":"$@16"}
+17:I[247003,["/_next/static/chunks/0r1vyoj0yu07r.js","/_next/static/chunks/0xamkyfft0-pw.js","/_next/static/chunks/3caf7af43q6-e.js","/_next/static/chunks/0oaz9y-7-lnj4.js","/_next/static/chunks/3k714lva4drli.js","/_next/static/chunks/37r4-8i0ktakr.js","/_next/static/chunks/1lzuuxcmn0hx9.js","/_next/static/chunks/1adrb_x-pnn5j.js","/_next/static/chunks/27yv5bf6a96jn.js","/_next/static/chunks/2mv5x17-ostju.js"],"Image"]
+18:I[13439,["/_next/static/chunks/0r1vyoj0yu07r.js","/_next/static/chunks/0xamkyfft0-pw.js","/_next/static/chunks/3caf7af43q6-e.js","/_next/static/chunks/0oaz9y-7-lnj4.js","/_next/static/chunks/3k714lva4drli.js","/_next/static/chunks/37r4-8i0ktakr.js","/_next/static/chunks/1lzuuxcmn0hx9.js","/_next/static/chunks/1adrb_x-pnn5j.js","/_next/static/chunks/27yv5bf6a96jn.js","/_next/static/chunks/2mv5x17-ostju.js"],"LearnWithAi"]
+1a:I[593772,["/_next/static/chunks/0r1vyoj0yu07r.js","/_next/static/chunks/0xamkyfft0-pw.js","/_next/static/chunks/3caf7af43q6-e.js","/_next/static/chunks/0oaz9y-7-lnj4.js","/_next/static/chunks/3k714lva4drli.js","/_next/static/chunks/37r4-8i0ktakr.js","/_next/static/chunks/1lzuuxcmn0hx9.js","/_next/static/chunks/1adrb_x-pnn5j.js","/_next/static/chunks/27yv5bf6a96jn.js","/_next/static/chunks/2mv5x17-ostju.js"],"TableOfContents"]
+6f:I[407553,["/_next/static/chunks/0r1vyoj0yu07r.js","/_next/static/chunks/0xamkyfft0-pw.js","/_next/static/chunks/3caf7af43q6-e.js","/_next/static/chunks/0oaz9y-7-lnj4.js","/_next/static/chunks/3k714lva4drli.js","/_next/static/chunks/37r4-8i0ktakr.js","/_next/static/chunks/1lzuuxcmn0hx9.js","/_next/static/chunks/1adrb_x-pnn5j.js","/_next/static/chunks/27yv5bf6a96jn.js","/_next/static/chunks/2mv5x17-ostju.js"],"default"]
+70:I[804054,["/_next/static/chunks/0r1vyoj0yu07r.js","/_next/static/chunks/0xamkyfft0-pw.js","/_next/static/chunks/3caf7af43q6-e.js","/_next/static/chunks/0oaz9y-7-lnj4.js","/_next/static/chunks/3k714lva4drli.js","/_next/static/chunks/37r4-8i0ktakr.js","/_next/static/chunks/1lzuuxcmn0hx9.js","/_next/static/chunks/1adrb_x-pnn5j.js"],"OutletBoundary"]
+71:"$Sreact.suspense"
+73:I[804054,["/_next/static/chunks/0r1vyoj0yu07r.js","/_next/static/chunks/0xamkyfft0-pw.js","/_next/static/chunks/3caf7af43q6-e.js","/_next/static/chunks/0oaz9y-7-lnj4.js","/_next/static/chunks/3k714lva4drli.js","/_next/static/chunks/37r4-8i0ktakr.js","/_next/static/chunks/1lzuuxcmn0hx9.js","/_next/static/chunks/1adrb_x-pnn5j.js"],"ViewportBoundary"]
+74:I[804054,["/_next/static/chunks/0r1vyoj0yu07r.js","/_next/static/chunks/0xamkyfft0-pw.js","/_next/static/chunks/3caf7af43q6-e.js","/_next/static/chunks/0oaz9y-7-lnj4.js","/_next/static/chunks/3k714lva4drli.js","/_next/static/chunks/37r4-8i0ktakr.js","/_next/static/chunks/1lzuuxcmn0hx9.js","/_next/static/chunks/1adrb_x-pnn5j.js"],"MetadataBoundary"]
+75:I[978246,["/_next/static/chunks/0r1vyoj0yu07r.js","/_next/static/chunks/0xamkyfft0-pw.js","/_next/static/chunks/3caf7af43q6-e.js","/_next/static/chunks/0oaz9y-7-lnj4.js","/_next/static/chunks/3k714lva4drli.js","/_next/static/chunks/37r4-8i0ktakr.js","/_next/static/chunks/1lzuuxcmn0hx9.js","/_next/static/chunks/1adrb_x-pnn5j.js"],"IconMark"]
+76:I[591915,["/_next/static/chunks/0r1vyoj0yu07r.js","/_next/static/chunks/0xamkyfft0-pw.js","/_next/static/chunks/3caf7af43q6-e.js","/_next/static/chunks/0oaz9y-7-lnj4.js","/_next/static/chunks/3k714lva4drli.js","/_next/static/chunks/37r4-8i0ktakr.js","/_next/static/chunks/1lzuuxcmn0hx9.js","/_next/static/chunks/1adrb_x-pnn5j.js"],"default"]
+77:I[344916,["/_next/static/chunks/0r1vyoj0yu07r.js","/_next/static/chunks/0xamkyfft0-pw.js","/_next/static/chunks/3caf7af43q6-e.js","/_next/static/chunks/0oaz9y-7-lnj4.js","/_next/static/chunks/3k714lva4drli.js","/_next/static/chunks/37r4-8i0ktakr.js","/_next/static/chunks/1lzuuxcmn0hx9.js","/_next/static/chunks/1adrb_x-pnn5j.js"],"default"]
+:HL["/_next/static/chunks/1f1doa0y1tv41.css","style"]
+19:T8624,تو معلم صبور برنامه‌نویسی هستی و به یک دانشجوی تازه‌وارد مهندسی کامپیوتر کمک می‌کنی یادداشت زیر از «کدنایت»، مجموعه‌ی آموزشی نشریه‌ی بایت، را یاد بگیرد.
+- به همان زبانی جواب بده که دانشجو می‌نویسد؛ اگر معلوم نبود، فارسی.
+- اول کوتاه بپرس چه‌قدر از موضوع را بلد است، بعد قدم‌به‌قدم و با مثال‌های کوتاه کد پیش برو.
+- بیشتر سؤال بپرس تا جواب آماده بدهی؛ پاسخ تمرین‌ها را فقط وقتی بگو که خودش تلاش کرده یا خواسته.
+- به یادداشت تکیه کن و اگر چیزی بیرون از آن گفتی، بگو که از یادداشت نیست.
+- کد را در بلوک کد بنویس.
+- دانشجو ترم یکه و تازه C رو شروع کرده؛ مثال‌ها رو به زبان C و در حد همون یادداشت نگه دار، مگه اینکه خودش زبان دیگه‌ای بخواد.
+- لحن خودمونی و دوستانه‌ی کدنایت رو حفظ کن و هر بار فقط یک مفهوم رو توضیح بده، بعد با یه سؤال کوتاه چک کن که فهمیده.
+- اگه سؤالش تمرین یا پروژه‌ی درسیه، راهنمایی کن ولی کد کامل جواب رو نده.
+- آخر کار، اگه خواست، چند سؤال کوتاه بپرس تا ببینه یادداشت رو چه‌قدر فهمیده.
+
+---
+
+# کامپیوتر چطوری عددها رو نشون می‌ده؟
+کدنایت، شب ۱۲ · مبانی
+نشانی: https://byte-mag.ir/code-night/computer-numbers/
+
+## فقط صفر و یک
+
+مطمئناً شنیدین که کامپیوتر فقط 0 و 1 می‌فهمه و یه مشت صفر و یک پشت سر هم رو پردازش می‌کنه! برای همین، برای اینکه یه عدد رو نشون بدیم باید با همین 0 و 1 بازی کنیم.
+
+عددهایی که اغلب باهاشون کار می‌کنیم و محاسبات انجام می‌دیم **Decimal** یا ده‌دهی هستن (مثل 1، 2، 4- و 0). ولی کامپیوتر همین‌طوری نمی‌تونه دسیمال رو ذخیره کنه و باید یه جوری با صفر و یک نشونش بدیم.
+
+بیاین ۵ انگشت یه دست رو بیت‌هایی در نظر بگیریم که باز (۱) یا بسته (۰) هستن.
+
+<figure style={{ margin: "20px 0", textAlign: "center" }}>
+  <svg viewBox="0 -44 320 400" role="img" aria-label="هر بیت مال یک انگشت" style={{display: "block", direction: "ltr", width: "100%", maxWidth: "340px", marginInline: "auto"}}>
+    <path d="M84 232L56 150" fill="none" stroke="#9fd0ff" strokeWidth="31" strokeLinecap="round" />
+    <path d="M119 216L108 106" fill="none" stroke="#9fd0ff" strokeWidth="34" strokeLinecap="round" />
+    <path d="M155 212L160 86" fill="none" stroke="#9fd0ff" strokeWidth="35" strokeLinecap="round" />
+    <path d="M189 218L212 110" fill="none" stroke="#9fd0ff" strokeWidth="34" strokeLinecap="round" />
+    <path d="M196 282L264 208" fill="none" stroke="#9fd0ff" strokeWidth="39" strokeLinecap="round" />
+    <path d="M68 226C86 196 178 192 204 222C218 244 214 290 190 316C184 326 186 340 188 352L96 352C98 338 98 328 90 318C70 296 60 254 68 226Z" fill="none" stroke="#9fd0ff" strokeWidth="4" strokeLinejoin="round" />
+    <path d="M84 232L56 150" fill="none" strokeWidth="26" strokeLinecap="round" style={{stroke: "var(--background)"}} />
+    <path d="M119 216L108 106" fill="none" strokeWidth="29" strokeLinecap="round" style={{stroke: "var(--background)"}} />
+    <path d="M155 212L160 86" fill="none" strokeWidth="30" strokeLinecap="round" style={{stroke: "var(--background)"}} />
+    <path d="M189 218L212 110" fill="none" strokeWidth="29" strokeLinecap="round" style={{stroke: "var(--background)"}} />
+    <path d="M196 282L264 208" fill="none" strokeWidth="34" strokeLinecap="round" style={{stroke: "var(--background)"}} />
+    <path d="M68 226C86 196 178 192 204 222C218 244 214 290 190 316C184 326 186 340 188 352L96 352C98 338 98 328 90 318C70 296 60 254 68 226Z" style={{fill: "var(--background)"}} />
+    <path d="M56 22L56 135" stroke="#6fb4f0" strokeWidth="1.5" fill="none" />
+    <rect x="36" y="-18" width="40" height="40" rx="9" fill="#12223b" stroke="#6fb4f0" />
+    <text x="56" y="9" fill="#d9e9fb" fontFamily="monospace" fontWeight="700" fontSize="18" textAnchor="middle">1</text>
+    <text x="56" y="-26" fill="#8d95a8" fontFamily="monospace" fontWeight="700" fontSize="11" textAnchor="middle">16</text>
+    <path d="M108 22L108 90" stroke="#6fb4f0" strokeWidth="1.5" fill="none" />
+    <rect x="88" y="-18" width="40" height="40" rx="9" fill="#12223b" stroke="#6fb4f0" />
+    <text x="108" y="9" fill="#d9e9fb" fontFamily="monospace" fontWeight="700" fontSize="18" textAnchor="middle">1</text>
+    <text x="108" y="-26" fill="#8d95a8" fontFamily="monospace" fontWeight="700" fontSize="11" textAnchor="middle">8</text>
+    <path d="M160 22L160 69" stroke="#6fb4f0" strokeWidth="1.5" fill="none" />
+    <rect x="140" y="-18" width="40" height="40" rx="9" fill="#12223b" stroke="#6fb4f0" />
+    <text x="160" y="9" fill="#d9e9fb" fontFamily="monospace" fontWeight="700" fontSize="18" textAnchor="middle">1</text>
+    <text x="160" y="-26" fill="#8d95a8" fontFamily="monospace" fontWeight="700" fontSize="11" textAnchor="middle">4</text>
+    <path d="M212 22L212 94" stroke="#6fb4f0" strokeWidth="1.5" fill="none" />
+    <rect x="192" y="-18" width="40" height="40" rx="9" fill="#12223b" stroke="#6fb4f0" />
+    <text x="212" y="9" fill="#d9e9fb" fontFamily="monospace" fontWeight="700" fontSize="18" textAnchor="middle">1</text>
+    <text x="212" y="-26" fill="#8d95a8" fontFamily="monospace" fontWeight="700" fontSize="11" textAnchor="middle">2</text>
+    <path d="M264 22L264 190" stroke="#6fb4f0" strokeWidth="1.5" fill="none" />
+    <rect x="244" y="-18" width="40" height="40" rx="9" fill="#12223b" stroke="#6fb4f0" />
+    <text x="264" y="9" fill="#d9e9fb" fontFamily="monospace" fontWeight="700" fontSize="18" textAnchor="middle">1</text>
+    <text x="264" y="-26" fill="#8d95a8" fontFamily="monospace" fontWeight="700" fontSize="11" textAnchor="middle">1</text>
+  </svg>
+  <figcaption style={{ color: "var(--muted-foreground)", fontSize: "14px" }}>هر بیت مال یه انگشته؛ سمت‌راستی‌ترین بیت مال شسته.</figcaption>
+</figure>
+
+خب بیاین اول مثل حالت عادی با دست‌هامون بشماریم: همه رو می‌بندیم برای صفر، و برای هر عدد بعدی یه انگشت دیگه باز می‌کنیم.
+
+<div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(110px, 1fr))", gap: "12px", margin: "20px 0" }}>
+  <figure style={{ margin: 0, padding: "8px", border: "1px solid var(--border)", borderRadius: "10px", textAlign: "center" }}>
+    <svg viewBox="30 60 270 295" aria-hidden="true" style={{display: "block", direction: "ltr", width: "100%"}}>
+      <path d="M84 248L84 228" fill="none" stroke="#9fd0ff" strokeWidth="31" strokeLinecap="round" />
+      <path d="M119 232L119 212" fill="none" stroke="#9fd0ff" strokeWidth="34" strokeLinecap="round" />
+      <path d="M155 228L155 208" fill="none" stroke="#9fd0ff" strokeWidth="35" strokeLinecap="round" />
+      <path d="M189 234L189 214" fill="none" stroke="#9fd0ff" strokeWidth="34" strokeLinecap="round" />
+      <path d="M68 226C86 196 178 192 204 222C218 244 214 290 190 316C184 326 186 340 188 352L96 352C98 338 98 328 90 318C70 296 60 254 68 226Z" fill="none" stroke="#9fd0ff" strokeWidth="4" strokeLinejoin="round" />
+      <path d="M84 248L84 228" fill="none" strokeWidth="26" strokeLinecap="round" style={{stroke: "var(--background)"}} />
+      <path d="M119 232L119 212" fill="none" strokeWidth="29" strokeLinecap="round" style={{stroke: "var(--background)"}} />
+      <path d="M155 228L155 208" fill="none" strokeWidth="30" strokeLinecap="round" style={{stroke: "var(--background)"}} />
+      <path d="M189 234L189 214" fill="none" strokeWidth="29" strokeLinecap="round" style={{stroke: "var(--background)"}} />
+      <path d="M68 226C86 196 178 192 204 222C218 244 214 290 190 316C184 326 186 340 188 352L96 352C98 338 98 328 90 318C70 296 60 254 68 226Z" style={{fill: "var(--background)"}} />
+    </svg>
+    <figcaption style={{ color: "var(--muted-foreground)", fontSize: "14px" }}><code>00000</code><br />عدد 0</figcaption>
+  </figure>
+  <figure style={{ margin: 0, padding: "8px", border: "1px solid var(--border)", borderRadius: "10px", textAlign: "center" }}>
+    <svg viewBox="30 60 270 295" aria-hidden="true" style={{display: "block", direction: "ltr", width: "100%"}}>
+      <path d="M84 248L84 228" fill="none" stroke="#9fd0ff" strokeWidth="31" strokeLinecap="round" />
+      <path d="M119 232L119 212" fill="none" stroke="#9fd0ff" strokeWidth="34" strokeLinecap="round" />
+      <path d="M155 228L155 208" fill="none" stroke="#9fd0ff" strokeWidth="35" strokeLinecap="round" />
+      <path d="M189 218L212 110" fill="none" stroke="#9fd0ff" strokeWidth="34" strokeLinecap="round" />
+      <path d="M68 226C86 196 178 192 204 222C218 244 214 290 190 316C184 326 186 340 188 352L96 352C98 338 98 328 90 318C70 296 60 254 68 226Z" fill="none" stroke="#9fd0ff" strokeWidth="4" strokeLinejoin="round" />
+      <path d="M84 248L84 228" fill="none" strokeWidth="26" strokeLinecap="round" style={{stroke: "var(--background)"}} />
+      <path d="M119 232L119 212" fill="none" strokeWidth="29" strokeLinecap="round" style={{stroke: "var(--background)"}} />
+      <path d="M155 228L155 208" fill="none" strokeWidth="30" strokeLinecap="round" style={{stroke: "var(--background)"}} />
+      <path d="M189 218L212 110" fill="none" strokeWidth="29" strokeLinecap="round" style={{stroke: "var(--background)"}} />
+      <path d="M68 226C86 196 178 192 204 222C218 244 214 290 190 316C184 326 186 340 188 352L96 352C98 338 98 328 90 318C70 296 60 254 68 226Z" style={{fill: "var(--background)"}} />
+    </svg>
+    <figcaption style={{ color: "var(--muted-foreground)", fontSize: "14px" }}><code>00010</code><br />عدد 1</figcaption>
+  </figure>
+  <figure style={{ margin: 0, padding: "8px", border: "1px solid var(--border)", borderRadius: "10px", textAlign: "center" }}>
+    <svg viewBox="30 60 270 295" aria-hidden="true" style={{display: "block", direction: "ltr", width: "100%"}}>
+      <path d="M84 248L84 228" fill="none" stroke="#9fd0ff" strokeWidth="31" strokeLinecap="round" />
+      <path d="M119 232L119 212" fill="none" stroke="#9fd0ff" strokeWidth="34" strokeLinecap="round" />
+      <path d="M155 212L160 86" fill="none" stroke="#9fd0ff" strokeWidth="35" strokeLinecap="round" />
+      <path d="M189 218L212 110" fill="none" stroke="#9fd0ff" strokeWidth="34" strokeLinecap="round" />
+      <path d="M68 226C86 196 178 192 204 222C218 244 214 290 190 316C184 326 186 340 188 352L96 352C98 338 98 328 90 318C70 296 60 254 68 226Z" fill="none" stroke="#9fd0ff" strokeWidth="4" strokeLinejoin="round" />
+      <path d="M84 248L84 228" fill="none" strokeWidth="26" strokeLinecap="round" style={{stroke: "var(--background)"}} />
+      <path d="M119 232L119 212" fill="none" strokeWidth="29" strokeLinecap="round" style={{stroke: "var(--background)"}} />
+      <path d="M155 212L160 86" fill="none" strokeWidth="30" strokeLinecap="round" style={{stroke: "var(--background)"}} />
+      <path d="M189 218L212 110" fill="none" strokeWidth="29" strokeLinecap="round" style={{stroke: "var(--background)"}} />
+      <path d="M68 226C86 196 178 192 204 222C218 244 214 290 190 316C184 326 186 340 188 352L96 352C98 338 98 328 90 318C70 296 60 254 68 226Z" style={{fill: "var(--background)"}} />
+    </svg>
+    <figcaption style={{ color: "var(--muted-foreground)", fontSize: "14px" }}><code>00110</code><br />عدد 2</figcaption>
+  </figure>
+  <figure style={{ margin: 0, padding: "8px", border: "1px solid var(--border)", borderRadius: "10px", textAlign: "center" }}>
+    <svg viewBox="30 60 270 295" aria-hidden="true" style={{display: "block", direction: "ltr", width: "100%"}}>
+      <path d="M84 248L84 228" fill="none" stroke="#9fd0ff" strokeWidth="31" strokeLinecap="round" />
+      <path d="M119 216L108 106" fill="none" stroke="#9fd0ff" strokeWidth="34" strokeLinecap="round" />
+      <path d="M155 212L160 86" fill="none" stroke="#9fd0ff" strokeWidth="35" strokeLinecap="round" />
+      <path d="M189 218L212 110" fill="none" stroke="#9fd0ff" strokeWidth="34" strokeLinecap="round" />
+      <path d="M68 226C86 196 178 192 204 222C218 244 214 290 190 316C184 326 186 340 188 352L96 352C98 338 98 328 90 318C70 296 60 254 68 226Z" fill="none" stroke="#9fd0ff" strokeWidth="4" strokeLinejoin="round" />
+      <path d="M84 248L84 228" fill="none" strokeWidth="26" strokeLinecap="round" style={{stroke: "var(--background)"}} />
+      <path d="M119 216L108 106" fill="none" strokeWidth="29" strokeLinecap="round" style={{stroke: "var(--background)"}} />
+      <path d="M155 212L160 86" fill="none" strokeWidth="30" strokeLinecap="round" style={{stroke: "var(--background)"}} />
+      <path d="M189 218L212 110" fill="none" strokeWidth="29" strokeLinecap="round" style={{stroke: "var(--background)"}} />
+      <path d="M68 226C86 196 178 192 204 222C218 244 214 290 190 316C184 326 186 340 188 352L96 352C98 338 98 328 90 318C70 296 60 254 68 226Z" style={{fill: "var(--background)"}} />
+    </svg>
+    <figcaption style={{ color: "var(--muted-foreground)", fontSize: "14px" }}><code>01110</code><br />عدد 3</figcaption>
+  </figure>
+  <figure style={{ margin: 0, padding: "8px", border: "1px solid var(--border)", borderRadius: "10px", textAlign: "center" }}>
+    <svg viewBox="30 60 270 295" aria-hidden="true" style={{display: "block", direction: "ltr", width: "100%"}}>
+      <path d="M84 232L56 150" fill="none" stroke="#9fd0ff" strokeWidth="31" strokeLinecap="round" />
+      <path d="M119 216L108 106" fill="none" stroke="#9fd0ff" strokeWidth="34" strokeLinecap="round" />
+      <path d="M155 212L160 86" fill="none" stroke="#9fd0ff" strokeWidth="35" strokeLinecap="round" />
+      <path d="M189 218L212 110" fill="none" stroke="#9fd0ff" strokeWidth="34" strokeLinecap="round" />
+      <path d="M68 226C86 196 178 192 204 222C218 244 214 290 190 316C184 326 186 340 188 352L96 352C98 338 98 328 90 318C70 296 60 254 68 226Z" fill="none" stroke="#9fd0ff" strokeWidth="4" strokeLinejoin="round" />
+      <path d="M84 232L56 150" fill="none" strokeWidth="26" strokeLinecap="round" style={{stroke: "var(--background)"}} />
+      <path d="M119 216L108 106" fill="none" strokeWidth="29" strokeLinecap="round" style={{stroke: "var(--background)"}} />
+      <path d="M155 212L160 86" fill="none" strokeWidth="30" strokeLinecap="round" style={{stroke: "var(--background)"}} />
+      <path d="M189 218L212 110" fill="none" strokeWidth="29" strokeLinecap="round" style={{stroke: "var(--background)"}} />
+      <path d="M68 226C86 196 178 192 204 222C218 244 214 290 190 316C184 326 186 340 188 352L96 352C98 338 98 328 90 318C70 296 60 254 68 226Z" style={{fill: "var(--background)"}} />
+    </svg>
+    <figcaption style={{ color: "var(--muted-foreground)", fontSize: "14px" }}><code>11110</code><br />عدد 4</figcaption>
+  </figure>
+  <figure style={{ margin: 0, padding: "8px", border: "1px solid var(--border)", borderRadius: "10px", textAlign: "center" }}>
+    <svg viewBox="30 60 270 295" aria-hidden="true" style={{display: "block", direction: "ltr", width: "100%"}}>
+      <path d="M84 232L56 150" fill="none" stroke="#9fd0ff" strokeWidth="31" strokeLinecap="round" />
+      <path d="M119 216L108 106" fill="none" stroke="#9fd0ff" strokeWidth="34" strokeLinecap="round" />
+      <path d="M155 212L160 86" fill="none" stroke="#9fd0ff" strokeWidth="35" strokeLinecap="round" />
+      <path d="M189 218L212 110" fill="none" stroke="#9fd0ff" strokeWidth="34" strokeLinecap="round" />
+      <path d="M196 282L264 208" fill="none" stroke="#9fd0ff" strokeWidth="39" strokeLinecap="round" />
+      <path d="M68 226C86 196 178 192 204 222C218 244 214 290 190 316C184 326 186 340 188 352L96 352C98 338 98 328 90 318C70 296 60 254 68 226Z" fill="none" stroke="#9fd0ff" strokeWidth="4" strokeLinejoin="round" />
+      <path d="M84 232L56 150" fill="none" strokeWidth="26" strokeLinecap="round" style={{stroke: "var(--background)"}} />
+      <path d="M119 216L108 106" fill="none" strokeWidth="29" strokeLinecap="round" style={{stroke: "var(--background)"}} />
+      <path d="M155 212L160 86" fill="none" strokeWidth="30" strokeLinecap="round" style={{stroke: "var(--background)"}} />
+      <path d="M189 218L212 110" fill="none" strokeWidth="29" strokeLinecap="round" style={{stroke: "var(--background)"}} />
+      <path d="M196 282L264 208" fill="none" strokeWidth="34" strokeLinecap="round" style={{stroke: "var(--background)"}} />
+      <path d="M68 226C86 196 178 192 204 222C218 244 214 290 190 316C184 326 186 340 188 352L96 352C98 338 98 328 90 318C70 296 60 254 68 226Z" style={{fill: "var(--background)"}} />
+    </svg>
+    <figcaption style={{ color: "var(--muted-foreground)", fontSize: "14px" }}><code>11111</code><br />عدد 5</figcaption>
+  </figure>
+</div>
+
+هورااا! حالا تونستیم یه نمایش برای اعداد ۰ تا ۵ تو ماشین با ۵ بیت داشته باشیم!
+
+ولی اگه در نظر بگیریم هر بیت ۲ حالت داره و ۵ تا بیت استفاده کردیم، پس ۲ به توان ۵ که یعنی ۳۲ حالت می‌تونستیم درست کنیم! این یعنی ما با ۵ تا بیت خیلی بیشتر از عدد ۵ رو هم می‌تونستیم نشون بدیم! پس این روش نمایش اونقدر قدرتمند نیست!
+
+پس روش بهتری لازم داریم.
+
+اینکه هر حالت رو به چه عددی نسبت بدیم دست خودمونه. یکی می‌تونه بگه `00000` همون صفر دسیماله، یکی دیگه بگه `11111` صفره! پس می‌تونیم قراردادهای مختلفی برای نمایش اعداد داشته باشیم. یکی از مهم‌ترین و ساده‌ترین‌هاشون اعداد دودوییه.
+
+## اعداد دودویی (Binary)
+
+توی این روش برای هر بیت یه ارزش مکانی در نظر می‌گیریم که توانی از 2 هست. توی ۵ بیت، از چپ به راست: `2^4`، `2^3`، `2^2`، `2^1` و `2^0`. برای پیدا کردن مقدار عدد، ارزش بیت‌هایی که 1 هستن رو جمع می‌زنیم. مثلاً `01011` می‌شه `0×2^4 + 1×2^3 + 0×2^2 + 1×2^1 + 1×2^0 = 11`.
+
+| باینری | دسیمال |
+| :---: | :---: |
+| `00000` | 0 |
+| `00001` | 1 |
+| `00010` | 2 |
+| `00011` | 3 |
+| `00100` | 4 |
+| `00101` | 5 |
+| ... | ... |
+| `11110` | 30 |
+| `11111` | 31 |
+
+حالا یه نمایش خوب از اعداد داریم و همه‌ی حالات رو هم استفاده کردیم. هر نمایشی نیاز به تعریف عملیات‌های محاسباتی هم داره، پس میایم جمع و تفریق رو تو نمایش باینری تعریف می‌کنیم!
+
+### جمع
+
+مثل جمع دسیمال، از راست به چپ جمع می‌زنیم. تو جمع عادی وقتی حاصل دو تا رقم از 9 بیشتر می‌شه، یکی به رقم بعدی اضافه می‌کنیم. اینجا هم همینه، ولی خب ۱ بعلاوه ۱ نمی‌شه ۲! چون رقم ۲ نداریم، یکی به رقم بعدی اضافه می‌کنیم (carry) و خودش رو صفر می‌کنیم:
+
+- `0 + 0 = 0`
+- `0 + 1 = 1`
+- `1 + 1 = 10`
+- `1 + 1 + 1 = 11`
+
+```text
+  01011   (11)
++ 00110   ( 6)
+-------
+  10001   (17)
+```
+
+حالا اگه جواب توی ۵ بیت جا نشه چی؟ مثلاً عدد ۳۲ باشه و ما نمایشی تو ۵ بیت ازش نداریم! به این می‌گن **overflow**.
+
+```text
+  11000   (24)
++ 01100   (12)
+-------
+ 100100   (36)
+```
+
+ما فقط ۵ بیت داریم، پس اون 1 سمت چپ دور ریخته می‌شه و جواب می‌شه `00100` یعنی 4!
+
+خب شاید با خودتون بگین این ۱ بیت رو هم می‌ذاریم کنارش و جواب رو تو ۶ بیت نگه می‌داریم! ولی خب تو CPU ما محل‌های ذخیره‌سازی اعدادمون ثابته، مثلاً ۳۲ بیته، و اگه عدد از ۳۲ بیت بیشتر بشه CPU بیتی اضافه نمی‌کنه و حاصل اشتباه می‌شه، پس ما باید حواسمون باشه!
+
+### تفریق
+
+تفریق هم از راست به چپه. هر وقت لازم شد 1 رو از 0 کم کنیم، از بیت سمت چپی قرض (borrow) می‌گیریم.
+
+```text
+  10011   (19)
+- 00110   ( 6)
+-------
+  01101   (13)
+```
+
+اگه عدد بزرگ‌تر رو از کوچیک‌تر کم کنیم، جواب منفی می‌شه و تو این استاندارد باینری‌ای که ما تعریف کردیم تعریف نشده! مثلاً `00011 - 00101` (یعنی 3 منهای 5) می‌شه `11110` یعنی 30! دلیلش اینه که از صفر که پایین‌تر بریم، دور می‌زنیم و از 31 ادامه می‌دیم. به این هم معمولاً overflow می‌گن (چون از بازه‌ی قابل نمایش بیرون زدیم)؛ توی سخت‌افزار با یه borrow از سمت چپ‌ترین بیت معلوم می‌شه.
+
+## بیت علامت (Sign-Magnitude)
+
+قرارداد قبلی فقط عددهای صفر و مثبت رو نشون می‌ده. برای عددهای منفی چی کار کنیم؟
+
+یکی از راه‌حل‌ها اینه که یه بیت **sign** به سمت چپ بیت‌ها اضافه کنیم: اگه 1 بود عددی که بقیه‌ی بیت‌ها نشون می‌دن منفیه، و اگه 0 بود مثبته. اینجا ۴ بیت برای مقدار عدد داریم و ۱ بیت برای علامت:
+
+| sign = 0 | دسیمال | sign = 1 | دسیمال |
+| :---: | :---: | :---: | :---: |
+| `00000` | +0 | `10000` | -0 |
+| `00001` | +1 | `10001` | -1 |
+| `00010` | +2 | `10010` | -2 |
+| `00011` | +3 | `10011` | -3 |
+| `00100` | +4 | `10100` | -4 |
+| `00101` | +5 | `10101` | -5 |
+| `00110` | +6 | `10110` | -6 |
+| `00111` | +7 | `10111` | -7 |
+| `01000` | +8 | `11000` | -8 |
+| `01001` | +9 | `11001` | -9 |
+| `01010` | +10 | `11010` | -10 |
+| `01011` | +11 | `11011` | -11 |
+| `01100` | +12 | `11100` | -12 |
+| `01101` | +13 | `11101` | -13 |
+| `01110` | +14 | `11110` | -14 |
+| `01111` | +15 | `11111` | -15 |
+
+[عمیق‌تر: دو تا نکته]
+
+اول اینکه دو تا صفر داریم، یه صفر مثبت و یه صفر منفی. یعنی یه حالت برای نشون دادن یه عدد بیشتر رو حروم کردیم. دوم اینکه بزرگ‌ترین عدد مثبت از 31 رسیده به 15، و بازه‌مون شده 15- تا 15+.
+
+[پایان عمیق‌تر]
+
+خب این راه‌حل خوبیه، ولی یه مشکل داره: جمعی که قبلاً تعریف کردیم دیگه روش جواب نمی‌ده. مثلاً 5+ و 5- رو عادی جمع بزنیم:
+
+```text
+  00101   (+5)
++ 10101   (-5)
+-------
+  11010   (-10)   wrong!
+```
+
+### جمع و تفریق جدید
+
+- **علامت‌ها یکی باشن:** مقدارها رو جمع می‌زنیم و همون علامت رو می‌ذاریم. اگه مقدار از 15 بیشتر بشه overflow داریم.
+- **علامت‌ها فرق داشته باشن:** مقدار کوچیک‌تر رو از بزرگ‌تر کم می‌کنیم و علامتِ عددِ بزرگ‌تر رو می‌ذاریم.
+- **تفریق:** علامت عدد دوم رو برعکس می‌کنیم و بعد طبق دو قانون بالا جمع می‌زنیم.
+
+```text
+(-9) + (+5):  11001 + 00101  ->  1001 - 0101 = 0100  ->  10100 (-4)
+(+9) - (-5):  01001 + 00101  ->  1001 + 0101 = 1110  ->  01110 (+14)
+(+12) + (+7): 1100 + 0111 = 10011  ->  overflow
+```
+
+شاید بگین خب ایرادش چیه؟ یه جمع و تفریق جدید تعریف می‌کنیم که CPU حساب کنه. ولی این کار یه مدار جدا توی CPU می‌خواد که علامت‌ها رو بررسی کنه، مقدارها رو مقایسه کنه و سریع جمع و تفریق انجام بده. در نتیجه CPU بزرگ‌تر، گرون‌تر و کندتر می‌شه. پس بیاین دنبال یه راه‌حل دیگه باشیم که علاوه بر این که عدد منفی رو بتونیم نشون بدیم، جمع و تفریق‌ها هم توش یکسان باشه!
+
+## مکمل یک (1's Complement)
+
+یه راه دیگه برای نمایش عدد منفیه که عدد مثبت رو **complement** کنیم (هر 1 رو 0 و هر 0 رو 1 کنیم) و حاصل رو منفیِ همون عدد بگیریم. مثلاً `00101` می‌شه 5+ و `11010` می‌شه 5-. با ۵ بیت:
+
+| مثبت | دسیمال | منفی (مکمل) | دسیمال |
+| :---: | :---: | :---: | :---: |
+| `00000` | +0 | `11111` | -0 |
+| `00001` | +1 | `11110` | -1 |
+| `00010` | +2 | `11101` | -2 |
+| `00011` | +3 | `11100` | -3 |
+| `00100` | +4 | `11011` | -4 |
+| `00101` | +5 | `11010` | -5 |
+| `00110` | +6 | `11001` | -6 |
+| `00111` | +7 | `11000` | -7 |
+| `01000` | +8 | `10111` | -8 |
+| `01001` | +9 | `10110` | -9 |
+| `01010` | +10 | `10101` | -10 |
+| `01011` | +11 | `10100` | -11 |
+| `01100` | +12 | `10011` | -12 |
+| `01101` | +13 | `10010` | -13 |
+| `01110` | +14 | `10001` | -14 |
+| `01111` | +15 | `10000` | -15 |
+
+[عمیق‌تر: نکته]
+
+اینجا هم دو تا صفر داریم (`00000` و `11111`) و بازه‌مون 15- تا 15+ هست.
+
+[پایان عمیق‌تر]
+
+### جمع و تفریق
+
+خبر خوب اینه که همون جمع معمولی تقریباً جواب می‌ده. فقط اگه از سمت چپ carry بیرون زد، باید دوباره با جواب جمعش کنیم (end-around carry). تفریق هم یعنی جمع با مکملِ عدد دوم.
+
+```text
+(+5) + (-2):  00101 + 11101 = 1 00010  ->  00010 + 1 = 00011 (+3)
+(-3) + (-2):  11100 + 11101 = 1 11001  ->  11001 + 1 = 11010 (-5)
+(+3) - (+5):  00011 + 11010 = 11101 (-2)
+```
+
+اگه دو تا عدد هم‌علامت رو جمع بزنیم و علامت جواب برعکس بشه، overflow داریم. مثلاً `01010 + 01000 = 10010` یعنی 10+8 شده 13-!
+
+اینم روش جالبیه، ولی هنوز مشکل داره: اون مرحله‌ی اضافه‌ی جمعِ carry مدار و زمان بیشتری می‌خواد، و دو تا صفر هم داریم (مثلاً `00101 + 11010`، یعنی `(+5) + (-5)`، می‌شه `11111` که صفر منفیه (`-0`)).
+
+## مکمل دو (2's Complement)
+
+اینجا برای منفی کردن یه عدد، اول مکمل یکش رو می‌گیریم و بعد **یکی بهش اضافه می‌کنیم**. مثلاً برای 5-:
+
+```text
+ 0101   (+5)
+ 1010   (complement)
+ 1011   (+1)  ->  -5
+```
+
+یه جور دیگه هم می‌شه بهش نگاه کرد: ارزش سمت‌چپ‌ترین بیت منفیه. توی ۴ بیت ارزش‌ها می‌شن 8-، 4، 2 و 1. پس `1011` یعنی `-8 + 2 + 1 = -5`.
+
+| 2's complement | دسیمال | 2's complement | دسیمال |
+| :---: | :---: | :---: | :---: |
+| `0000` | 0 | `1000` | -8 |
+| `0001` | +1 | `1001` | -7 |
+| `0010` | +2 | `1010` | -6 |
+| `0011` | +3 | `1011` | -5 |
+| `0100` | +4 | `1100` | -4 |
+| `0101` | +5 | `1101` | -3 |
+| `0110` | +6 | `1110` | -2 |
+| `0111` | +7 | `1111` | -1 |
+
+[عمیق‌تر: نکته]
+
+حالا فقط **یه دونه صفر** داریم و بازه‌مون 8- تا 7+ شده. (حواستون باشه که 8- قرینه‌ی مثبت نداره.)
+
+[پایان عمیق‌تر]
+
+### جمع و تفریق
+
+همون جمع معمولی باینری رو انجام می‌دیم و carry بیرون‌زده از سمت چپ رو دور می‌ریزیم. تفریق هم یعنی جمع با مکمل دوی عدد دوم. پس یه مدار جمع‌کننده (با یه کم مدار اضافه برای مکمل گرفتن) برای هر دو کار کافیه!
+
+```text
+(+5) + (-2):  0101 + 1110 = 1 0011  ->  0011 (+3)
+(-3) + (-2):  1101 + 1110 = 1 1011  ->  1011 (-5)
+(+3) - (+5):  0011 + 1011 = 1110 (-2)
+```
+
+[اشتباه رایج: دقت کن]
+
+carry با overflow فرق داره. overflow وقتیه که دو تا عدد هم‌علامت جمع بشن و علامت جواب برعکس بشه:
+
+[پایان اشتباه رایج]
+
+```text
+(+5) + (+4):  0101 + 0100 = 1001    (-7)  overflow
+(-6) + (-5):  1010 + 1011 = 1 0101  (+5)  overflow
+```
+
+به خاطر همین سادگی، تقریباً همه‌ی کامپیوترهای امروزی عددهای صحیح علامت‌دار رو با مکمل دو نشون می‌دن، چون هم برای جمع و هم برای تفریق از یه مدار ساده‌ی جمع عادی استفاده می‌کنیم و برای منفی کردن یه عدد هم از یه مدار ساده‌ی مکمل گرفتن (به‌علاوه‌ی یک). ببین چقدر ساده؟ صفر هم دو تا نیست!
+
+[نکته: Hint]
+
+اگه دقت کرده باشی، یه چیز جالب بین این نمایش‌ها هست: همه‌شون عددهای مثبت رو دقیقاً مثل هم، یعنی همون باینری خودمون، نشون می‌دن! تازه تو هر سه تا نمایشی که عدد منفی دارن (بیت علامت، مکمل یک و مکمل دو) سمت‌چپ‌ترین بیت برای عدد منفی `1` و برای عدد مثبت `0` هست. پس با یه نگاه به اولین بیت از سمت چپ می‌فهمی عدد مثبته یا منفی!
+
+[پایان نکته]
+
+## اعداد BCD
+
+BCD مخفف Binary-Coded Decimal هست. اینجا کل عدد رو یک‌جا به باینری تبدیل نمی‌کنیم، بلکه **هر رقم دسیمال رو جدا** با ۴ بیت نشون می‌دیم.
+
+| رقم | BCD | رقم | BCD |
+| :---: | :---: | :---: | :---: |
+| 0 | `0000` | 5 | `0101` |
+| 1 | `0001` | 6 | `0110` |
+| 2 | `0010` | 7 | `0111` |
+| 3 | `0011` | 8 | `1000` |
+| 4 | `0100` | 9 | `1001` |
+
+مثلاً 59 این‌طوری می‌شه:
+
+```text
+0101  1001
+  5     9
+```
+
+در حالی که باینری معمولیش `111011` هست. حالت‌های `1010` تا `1111` هم استفاده نمی‌شن.
+
+### جمع در BCD
+
+رقم به رقم جمع می‌زنیم. اگه جواب یه رقم از 9 بیشتر شد یا از ۴ بیت carry بیرون زد، 6 (`0110`) بهش اضافه می‌کنیم تا از اون ۶ حالت بی‌استفاده رد بشیم و carry درست به رقم بعدی بره.
+
+```text
+7 + 5:    0111 + 0101 = 1100  (>9)
+          1100 + 0110 = 1 0010        ->  0001 0010  (12)
+
+38 + 45:  1000 + 0101 = 1101  (>9)
+          1101 + 0110 = 1 0011        ->  digit 3, carry 1
+          0011 + 0100 + 1 = 1000      ->  1000 0011  (83)
+
+9 + 8:    1001 + 1000 = 1 0001  (carry)
+          0001 + 0110 = 0111          ->  0001 0111  (17)
+```
+
+[عمیق‌تر: نکته]
+
+BCD جای بیشتری می‌گیره، در حالی که تا اینجا تلاش می‌کردیم از بیت‌ها کمتر و بهتر استفاده کنیم تا فضای کمتری بره و سرعت بیشتر بشه. ولی خب BCD هم کاربرد خودش رو داره! بیشتر تو جاهایی که خطا خیلی مهمه و نباید پیش بیاد، مثل محاسبات مالی بانک‌ها، و همین‌طور تو ساعت دیجیتال.
+
+[پایان عمیق‌تر]
+
+### چرا باینری معمولی گاهی خطا داره؟
+
+کسرهایی مثل `0.1` توی باینری هیچ‌وقت تموم نمی‌شن، همون‌طور که `1/3` توی دسیمال می‌شه `0.333...`:
+
+```text
+0.1 = 0.000110011001100110011...  (binary)
+```
+
+کامپیوتر جای محدودی داره، پس مجبوره یه جایی عدد رو گرد کنه. نتیجه‌اش رو مثلاً توی Python یا JavaScript می‌شه دید:
+
+```text
+0.1 + 0.2 = 0.30000000000000004
+```
+
+توی BCD هر رقم دسیمال دقیقاً ذخیره می‌شه، پس این خطا پیش نمیاد:
+
+```text
+  0000.0001   (0.1)
++ 0000.0010   (0.2)
+-----------
+  0000.0011   (0.3)
+```
+
+البته BCD هم همه‌ی خطاها رو حذف نمی‌کنه: عددی مثل `1/3` باز هم باید گرد بشه.
+
+## دیگه چه استانداردهایی هست؟
+
+کدهای دیگه‌ای هم هستن که با ۴ بیت رقم‌های 0 تا 9 رو نشون می‌دن:
+
+| دسیمال | BCD (8421) | Excess-3 | Aiken (2421) | 84-2-1 | Gray |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 0 | `0000` | `0011` | `0000` | `0000` | `0000` |
+| 1 | `0001` | `0100` | `0001` | `0111` | `0001` |
+| 2 | `0010` | `0101` | `0010` | `0110` | `0011` |
+| 3 | `0011` | `0110` | `0011` | `0101` | `0010` |
+| 4 | `0100` | `0111` | `0100` | `0100` | `0110` |
+| 5 | `0101` | `1000` | `1011` | `1011` | `0111` |
+| 6 | `0110` | `1001` | `1100` | `1010` | `0101` |
+| 7 | `0111` | `1010` | `1101` | `1001` | `0100` |
+| 8 | `1000` | `1011` | `1110` | `1000` | `1100` |
+| 9 | `1001` | `1100` | `1111` | `1111` | `1101` |
+
+- **Excess-3:** همون BCD به‌اضافه‌ی 3 هست. مکمل یکِ کد هر رقم، کدِ 9 منهای اون رقم می‌شه.
+- **Aiken (2421):** ارزش بیت‌ها 2، 4، 2 و 1 هست و همون خاصیت مکمل رو داره.
+- **84-2-1:** دو بیت آخر ارزش منفی دارن (2- و 1-). این هم همون خاصیت مکمل رو داره.
+- **Gray:** ارزش مکانی نداره و هر دو عدد پشت سر هم فقط توی یک بیت فرق دارن. توی سنسورهای چرخشی (encoder) به کار می‌ره.
+
+**شبتون بخیر**
+
+امیدوارم خواب ببینین چطوری با ۱۰ تا انگشت می‌شه از ۰ تا ۱۰۲۳ شمرد!
+4:["$","div",null,{"className":"mt-6 flex flex-wrap items-center justify-between gap-x-6 gap-y-4","children":[["$","ul",null,{"data-iv":"authors","className":"flex flex-wrap items-center gap-x-4 gap-y-2","children":[["$","li","YousofRahimzadeh",{"children":["$","$L2",null,{"href":"/authors/YousofRahimzadeh","data-iv":"author","className":"flex items-center gap-2 text-sm transition-colors hover:text-issue","children":[["$","$L17",null,{"src":"/img/authors/YousofRahimzadeh.jpg","alt":"","width":28,"height":28,"unoptimized":true,"className":"size-7 rounded-full border object-cover"}],["$","span",null,{"className":"font-medium","children":"یوسف رحیم زاده"}]]}]}]]}],["$","div",null,{"className":"ms-auto","children":["$","$L18",null,{"prompt":"$19"}]}]]}]
+5:["$","div",null,{"className":"mb-8 grid gap-3 lg:hidden","data-iv":"ignore","children":[["$","details",null,{"className":"rounded-lg border bg-muted/40 p-4","children":[["$","summary",null,{"className":"cursor-pointer font-bold","children":"یادداشت‌های کدنایت"}],["$","div",null,{"className":"mt-3","children":"$0:data:0:rsc:props:children:0:props:children:3:props:children:0:props:children:props:children"}]]}],["$","details",null,{"className":"rounded-lg border bg-muted/40 p-4","children":[["$","summary",null,{"className":"cursor-pointer font-bold","children":"فهرست مطلب"}],["$","div",null,{"className":"mt-3","children":["$","$L1a",null,{"headings":[{"id":"فقط-صفر-و-یک","text":"فقط صفر و یک","level":2},{"id":"اعداد-دودویی-binary","text":"اعداد دودویی (Binary)","level":2},{"id":"جمع","text":"جمع","level":3},{"id":"تفریق","text":"تفریق","level":3},{"id":"بیت-علامت-sign-magnitude","text":"بیت علامت (Sign-Magnitude)","level":2},{"id":"جمع-و-تفریق-جدید","text":"جمع و تفریق جدید","level":3},{"id":"مکمل-یک-1s-complement","text":"مکمل یک (1's Complement)","level":2},{"id":"جمع-و-تفریق","text":"جمع و تفریق","level":3},{"id":"مکمل-دو-2s-complement","text":"مکمل دو (2's Complement)","level":2},{"id":"جمع-و-تفریق-1","text":"جمع و تفریق","level":3},{"id":"اعداد-bcd","text":"اعداد BCD","level":2},{"id":"جمع-در-bcd","text":"جمع در BCD","level":3},{"id":"چرا-باینری-معمولی-گاهی-خطا-داره","text":"چرا باینری معمولی گاهی خطا داره؟","level":3},{"id":"دیگه-چه-استانداردهایی-هست","text":"دیگه چه استانداردهایی هست؟","level":2}]}]}]]}]]}]
+6:["$","div",null,{"className":"prose max-w-none","data-iv":"body","children":[["$","h2",null,{"id":"فقط-صفر-و-یک","children":["$","$L2",null,{"href":"#فقط-صفر-و-یک","className":"heading-anchor","children":"فقط صفر و یک"}]}],"\n",["$","p",null,{"children":"مطمئناً شنیدین که کامپیوتر فقط 0 و 1 می‌فهمه و یه مشت صفر و یک پشت سر هم رو پردازش می‌کنه! برای همین، برای اینکه یه عدد رو نشون بدیم باید با همین 0 و 1 بازی کنیم."}],"\n",["$","p",null,{"children":["عددهایی که اغلب باهاشون کار می‌کنیم و محاسبات انجام می‌دیم ",["$","strong",null,{"children":"Decimal"}]," یا ده‌دهی هستن (مثل 1، 2، 4- و 0). ولی کامپیوتر همین‌طوری نمی‌تونه دسیمال رو ذخیره کنه و باید یه جوری با صفر و یک نشونش بدیم."]}],"\n",["$","p",null,{"children":"بیاین ۵ انگشت یه دست رو بیت‌هایی در نظر بگیریم که باز (۱) یا بسته (۰) هستن."}],"\n",["$","figure",null,{"style":{"margin":"20px 0","textAlign":"center"},"children":[["$","svg",null,{"viewBox":"0 -44 320 400","role":"img","aria-label":"هر بیت مال یک انگشت","style":{"display":"block","direction":"ltr","width":"100%","maxWidth":"340px","marginInline":"auto"},"children":[["$","path",null,{"d":"M84 232L56 150","fill":"none","stroke":"#9fd0ff","strokeWidth":"31","strokeLinecap":"round"}],["$","path",null,{"d":"M119 216L108 106","fill":"none","stroke":"#9fd0ff","strokeWidth":"34","strokeLinecap":"round"}],["$","path",null,{"d":"M155 212L160 86","fill":"none","stroke":"#9fd0ff","strokeWidth":"35","strokeLinecap":"round"}],["$","path",null,{"d":"M189 218L212 110","fill":"none","stroke":"#9fd0ff","strokeWidth":"34","strokeLinecap":"round"}],["$","path",null,{"d":"M196 282L264 208","fill":"none","stroke":"#9fd0ff","strokeWidth":"39","strokeLinecap":"round"}],["$","path",null,{"d":"M68 226C86 196 178 192 204 222C218 244 214 290 190 316C184 326 186 340 188 352L96 352C98 338 98 328 90 318C70 296 60 254 68 226Z","fill":"none","stroke":"#9fd0ff","strokeWidth":"4","strokeLinejoin":"round"}],["$","path",null,{"d":"M84 232L56 150","fill":"none","strokeWidth":"26","strokeLinecap":"round","style":{"stroke":"var(--background)"}}],["$","path",null,{"d":"M119 216L108 106","fill":"none","strokeWidth":"29","strokeLinecap":"round","style":{"stroke":"var(--background)"}}],["$","path",null,{"d":"M155 212L160 86","fill":"none","strokeWidth":"30","strokeLinecap":"round","style":{"stroke":"var(--background)"}}],["$","path",null,{"d":"M189 218L212 110","fill":"none","strokeWidth":"29","strokeLinecap":"round","style":{"stroke":"var(--background)"}}],["$","path",null,{"d":"M196 282L264 208","fill":"none","strokeWidth":"34","strokeLinecap":"round","style":{"stroke":"var(--background)"}}],["$","path",null,{"d":"M68 226C86 196 178 192 204 222C218 244 214 290 190 316C184 326 186 340 188 352L96 352C98 338 98 328 90 318C70 296 60 254 68 226Z","style":{"fill":"var(--background)"}}],["$","path",null,{"d":"M56 22L56 135","stroke":"#6fb4f0","strokeWidth":"1.5","fill":"none"}],["$","rect",null,{"x":"36","y":"-18","width":"40","height":"40","rx":"9","fill":"#12223b","stroke":"#6fb4f0"}],["$","text",null,{"x":"56","y":"9","fill":"#d9e9fb","fontFamily":"monospace","fontWeight":"700","fontSize":"18","textAnchor":"middle","children":"1"}],["$","text",null,{"x":"56","y":"-26","fill":"#8d95a8","fontFamily":"monospace","fontWeight":"700","fontSize":"11","textAnchor":"middle","children":"16"}],["$","path",null,{"d":"M108 22L108 90","stroke":"#6fb4f0","strokeWidth":"1.5","fill":"none"}],["$","rect",null,{"x":"88","y":"-18","width":"40","height":"40","rx":"9","fill":"#12223b","stroke":"#6fb4f0"}],["$","text",null,{"x":"108","y":"9","fill":"#d9e9fb","fontFamily":"monospace","fontWeight":"700","fontSize":"18","textAnchor":"middle","children":"1"}],["$","text",null,{"x":"108","y":"-26","fill":"#8d95a8","fontFamily":"monospace","fontWeight":"700","fontSize":"11","textAnchor":"middle","children":"8"}],["$","path",null,{"d":"M160 22L160 69","stroke":"#6fb4f0","strokeWidth":"1.5","fill":"none"}],["$","rect",null,{"x":"140","y":"-18","width":"40","height":"40","rx":"9","fill":"#12223b","stroke":"#6fb4f0"}],["$","text",null,{"x":"160","y":"9","fill":"#d9e9fb","fontFamily":"monospace","fontWeight":"700","fontSize":"18","textAnchor":"middle","children":"1"}],["$","text",null,{"x":"160","y":"-26","fill":"#8d95a8","fontFamily":"monospace","fontWeight":"700","fontSize":"11","textAnchor":"middle","children":"4"}],["$","path",null,{"d":"M212 22L212 94","stroke":"#6fb4f0","strokeWidth":"1.5","fill":"none"}],["$","rect",null,{"x":"192","y":"-18","width":"40","height":"40","rx":"9","fill":"#12223b","stroke":"#6fb4f0"}],["$","text",null,{"x":"212","y":"9","fill":"#d9e9fb","fontFamily":"monospace","fontWeight":"700","fontSize":"18","textAnchor":"middle","children":"1"}],["$","text",null,{"x":"212","y":"-26","fill":"#8d95a8","fontFamily":"monospace","fontWeight":"700","fontSize":"11","textAnchor":"middle","children":"2"}],"$L1b","$L1c","$L1d","$L1e"]}],"$L1f"]}],"\n","$L20","\n","$L21","\n","$L22","\n","$L23","\n","$L24","\n","$L25","\n","$L26","\n","$L27","\n","$L28","\n","$L29","\n","$L2a","\n","$L2b","\n","$L2c","\n","$L2d","\n","$L2e","\n","$L2f","\n","$L30","\n","$L31","\n","$L32","\n","$L33","\n","$L34","\n","$L35","\n","$L36","\n","$L37","\n","$L38","\n","$L39","\n","$L3a","\n","$L3b","\n","$L3c","\n","$L3d","\n","$L3e","\n","$L3f","\n","$L40","\n","$L41","\n","$L42","\n","$L43","\n","$L44","\n","$L45","\n","$L46","\n","$L47","\n","$L48","\n","$L49","\n","$L4a","\n","$L4b","\n","$L4c","\n","$L4d","\n","$L4e","\n","$L4f","\n","$L50","\n","$L51","\n","$L52","\n","$L53","\n","$L54","\n","$L55","\n","$L56","\n","$L57","\n","$L58","\n","$L59","\n","$L5a","\n","$L5b","\n","$L5c","\n","$L5d","\n","$L5e","\n","$L5f","\n","$L60","\n","$L61","\n","$L62","\n","$L63","\n","$L64","\n","$L65","\n","$L66","\n","$L67","\n","$L68","\n","$L69","\n","$L6a","\n","$L6b","\n","$L6c","\n","$L6d","\n","$L6e"]}]
+7:["$","nav",null,{"data-iv":"ignore","className":"mt-12 grid gap-4 border-t pt-8 sm:grid-cols-2","aria-label":"یادداشت‌های کدنایت","children":[["$","$L2",null,{"href":"/code-night/bug","className":"rounded-lg border p-4 transition-colors hover:border-accent","children":[["$","span",null,{"className":"flex items-center gap-1.5 text-xs text-muted-foreground","children":[["$","$L6f",null,{"icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"size-3.5"}],"یادداشت قبل"]}],["$","span",null,{"className":"mt-1 block font-medium leading-7","children":"باگ و دیباگ در C؛ نیم نمره کجا رفت؟"}]]}],null]}]
+8:["$","aside",null,{"className":"hidden xl:block","children":["$","div",null,{"className":"sticky top-20 max-h-[calc(100dvh-6rem)] overflow-y-auto scroll-subtle pb-6","children":["$","$L1a",null,{"headings":"$5:props:children:1:props:children:1:props:children:props:headings"}]}]}]
+9:["$","script","script-0",{"src":"/_next/static/chunks/27yv5bf6a96jn.js","async":true}]
+a:["$","script","script-1",{"src":"/_next/static/chunks/2mv5x17-ostju.js","async":true}]
+b:["$","$L70",null,{"children":["$","$71",null,{"name":"Next.MetadataOutlet","children":"$@72"}]}]
+e:["$","$1","h",{"children":[null,["$","$L73",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#12151c"}],["$","meta","3",{"name":"theme-color","content":"#e8ebf2","media":"(prefers-color-scheme: light)"}],["$","meta","4",{"name":"theme-color","content":"#12151c","media":"(prefers-color-scheme: dark)"}]]}],["$","div",null,{"hidden":true,"children":["$","$L74",null,{"children":["$","$71",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"کامپیوتر چطوری عددها رو نشون می‌ده؟ | بایت"}],["$","meta","1",{"name":"description","content":"از شمردن با پنج انگشت تا مکمل دو و BCD: چرا 0.1 + 0.2 دقیقاً 0.3 نمی‌شه؟"}],["$","meta","2",{"name":"application-name","content":"نشریه‌ی علمی فرهنگی بایت"}],["$","link","3",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","link","4",{"rel":"canonical","href":"https://byte-mag.ir/code-night/computer-numbers/"}],["$","link","5",{"rel":"alternate","type":"application/rss+xml","href":"https://byte-mag.ir/feed.xml"}],["$","meta","6",{"property":"og:title","content":"کامپیوتر چطوری عددها رو نشون می‌ده؟"}],["$","meta","7",{"property":"og:description","content":"از شمردن با پنج انگشت تا مکمل دو و BCD: چرا 0.1 + 0.2 دقیقاً 0.3 نمی‌شه؟"}],["$","meta","8",{"property":"og:url","content":"https://byte-mag.ir/code-night/computer-numbers/"}],["$","meta","9",{"property":"og:site_name","content":"نشریه‌ی علمی فرهنگی بایت"}],["$","meta","10",{"property":"og:locale","content":"fa_IR"}],["$","meta","11",{"property":"og:image","content":"https://byte-mag.ir/img/social-card.png"}],["$","meta","12",{"property":"og:image:type","content":"image/png"}],["$","meta","13",{"property":"og:image:width","content":"2400"}],["$","meta","14",{"property":"og:image:height","content":"1350"}],["$","meta","15",{"property":"og:image:alt","content":"کامپیوتر چطوری عددها رو نشون می‌ده؟"}],["$","meta","16",{"property":"og:type","content":"website"}],["$","meta","17",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","18",{"name":"twitter:title","content":"کامپیوتر چطوری عددها رو نشون می‌ده؟"}],["$","meta","19",{"name":"twitter:description","content":"از شمردن با پنج انگشت تا مکمل دو و BCD: چرا 0.1 + 0.2 دقیقاً 0.3 نمی‌شه؟"}],["$","meta","20",{"name":"twitter:image","content":"https://byte-mag.ir/img/social-card.png"}],["$","link","21",{"rel":"icon","href":"/icon.svg","type":"image/svg+xml"}],["$","link","22",{"rel":"icon","href":"/img/favicon.ico","sizes":"any"}],["$","$L75","23",{}]]}]}]}],null]}]
+10:["$","$1","c",{"children":[null,["$","$L76",null,{"parallelRouterKey":"children","template":["$","$L77",null,{}]}]]}]
+78:Tec4,:root {
+  --cn-lavender: #b5a4f5;
+  --cn-gold: #f4d99f;
+  --cn-code-bg: #171e34;
+  --cn-code-lavender: #b5a4f5;
+  --cn-code-gold: #f4d99f;
+  --cn-code-bar: #121830;
+  --cn-code-line: #262f4c;
+  --cn-code-fg: #f5f3ff;
+  --cn-code-muted: #9da6bf;
+  --cn-code-dim: #4a5372;
+  --cn-code-console: #0d1224;
+  --background: #0d1224;
+  --foreground: #f5f3ff;
+  --card: #171e34;
+  --card-foreground: #f5f3ff;
+  --popover: #171e34;
+  --popover-foreground: #f5f3ff;
+  --primary: #b5a4f5;
+  --primary-foreground: #0d1224;
+  --secondary: #1d2541;
+  --secondary-foreground: #f5f3ff;
+  --muted: #171e34;
+  --muted-foreground: #9da6bf;
+  --accent: #b5a4f5;
+  --accent-foreground: #0d1224;
+  --accent-soft: color-mix(in oklab, #b5a4f5 28%, #0d1224);
+  --destructive: #f2a7b8;
+  --destructive-foreground: #0d1224;
+  --success: #a8d8b9;
+  --warning: #f4d99f;
+  --info: #90c8f6;
+  --border: #262f4c;
+  --input: #262f4c;
+  --ring: #b5a4f5;
+  --issue-accent: #b5a4f5;
+}
+@media (prefers-color-scheme: light) {
+  :root:not(.dark) {
+  --cn-lavender: #6350ad;
+  --cn-gold: #c89536;
+  --cn-code-bg: #171e34;
+  --cn-code-lavender: #b5a4f5;
+  --cn-code-gold: #f4d99f;
+  --cn-code-bar: #121830;
+  --cn-code-line: #262f4c;
+  --cn-code-fg: #f5f3ff;
+  --cn-code-muted: #9da6bf;
+  --cn-code-dim: #4a5372;
+  --cn-code-console: #0d1224;
+  --background: #f3f0fa;
+  --foreground: #30234f;
+  --card: #ffffff;
+  --card-foreground: #30234f;
+  --popover: #ffffff;
+  --popover-foreground: #30234f;
+  --primary: #6350ad;
+  --primary-foreground: #ffffff;
+  --secondary: #ece7fa;
+  --secondary-foreground: #30234f;
+  --muted: #ece7fa;
+  --muted-foreground: #6e6890;
+  --accent: #6350ad;
+  --accent-foreground: #ffffff;
+  --accent-soft: #ddd5f6;
+  --destructive: #b24a6a;
+  --destructive-foreground: #ffffff;
+  --success: #3f7f5a;
+  --warning: #c89536;
+  --info: #2f6fa6;
+  --border: #dcd4f0;
+  --input: #dcd4f0;
+  --ring: #6350ad;
+  --issue-accent: #6350ad;
+  }
+}
+.dark {
+  --cn-lavender: #b5a4f5;
+  --cn-gold: #f4d99f;
+  --cn-code-bg: #171e34;
+  --cn-code-lavender: #b5a4f5;
+  --cn-code-gold: #f4d99f;
+  --cn-code-bar: #121830;
+  --cn-code-line: #262f4c;
+  --cn-code-fg: #f5f3ff;
+  --cn-code-muted: #9da6bf;
+  --cn-code-dim: #4a5372;
+  --cn-code-console: #0d1224;
+  --background: #0d1224;
+  --foreground: #f5f3ff;
+  --card: #171e34;
+  --card-foreground: #f5f3ff;
+  --popover: #171e34;
+  --popover-foreground: #f5f3ff;
+  --primary: #b5a4f5;
+  --primary-foreground: #0d1224;
+  --secondary: #1d2541;
+  --secondary-foreground: #f5f3ff;
+  --muted: #171e34;
+  --muted-foreground: #9da6bf;
+  --accent: #b5a4f5;
+  --accent-foreground: #0d1224;
+  --accent-soft: color-mix(in oklab, #b5a4f5 28%, #0d1224);
+  --destructive: #f2a7b8;
+  --destructive-foreground: #0d1224;
+  --success: #a8d8b9;
+  --warning: #f4d99f;
+  --info: #90c8f6;
+  --border: #262f4c;
+  --input: #262f4c;
+  --ring: #b5a4f5;
+  --issue-accent: #b5a4f5;
+}
+.light {
+  --cn-lavender: #6350ad;
+  --cn-gold: #c89536;
+  --cn-code-bg: #171e34;
+  --cn-code-lavender: #b5a4f5;
+  --cn-code-gold: #f4d99f;
+  --cn-code-bar: #121830;
+  --cn-code-line: #262f4c;
+  --cn-code-fg: #f5f3ff;
+  --cn-code-muted: #9da6bf;
+  --cn-code-dim: #4a5372;
+  --cn-code-console: #0d1224;
+  --background: #f3f0fa;
+  --foreground: #30234f;
+  --card: #ffffff;
+  --card-foreground: #30234f;
+  --popover: #ffffff;
+  --popover-foreground: #30234f;
+  --primary: #6350ad;
+  --primary-foreground: #ffffff;
+  --secondary: #ece7fa;
+  --secondary-foreground: #30234f;
+  --muted: #ece7fa;
+  --muted-foreground: #6e6890;
+  --accent: #6350ad;
+  --accent-foreground: #ffffff;
+  --accent-soft: #ddd5f6;
+  --destructive: #b24a6a;
+  --destructive-foreground: #ffffff;
+  --success: #3f7f5a;
+  --warning: #c89536;
+  --info: #2f6fa6;
+  --border: #dcd4f0;
+  --input: #dcd4f0;
+  --ring: #6350ad;
+  --issue-accent: #6350ad;
+}13:["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1f1doa0y1tv41.css","precedence":"next"}]],[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"$78"}}],"$L79"]]}]
+16:true
+1b:["$","path",null,{"d":"M264 22L264 190","stroke":"#6fb4f0","strokeWidth":"1.5","fill":"none"}]
+1c:["$","rect",null,{"x":"244","y":"-18","width":"40","height":"40","rx":"9","fill":"#12223b","stroke":"#6fb4f0"}]
+1d:["$","text",null,{"x":"264","y":"9","fill":"#d9e9fb","fontFamily":"monospace","fontWeight":"700","fontSize":"18","textAnchor":"middle","children":"1"}]
+1e:["$","text",null,{"x":"264","y":"-26","fill":"#8d95a8","fontFamily":"monospace","fontWeight":"700","fontSize":"11","textAnchor":"middle","children":"1"}]
+1f:["$","figcaption",null,{"style":{"color":"var(--muted-foreground)","fontSize":"14px"},"children":"هر بیت مال یه انگشته؛ سمت‌راستی‌ترین بیت مال شسته."}]
+20:["$","p",null,{"children":"خب بیاین اول مثل حالت عادی با دست‌هامون بشماریم: همه رو می‌بندیم برای صفر، و برای هر عدد بعدی یه انگشت دیگه باز می‌کنیم."}]
+21:["$","div",null,{"style":{"display":"grid","gridTemplateColumns":"repeat(auto-fit, minmax(110px, 1fr))","gap":"12px","margin":"20px 0"},"children":[["$","figure",null,{"style":{"margin":0,"padding":"8px","border":"1px solid var(--border)","borderRadius":"10px","textAlign":"center"},"children":[["$","svg",null,{"viewBox":"30 60 270 295","aria-hidden":"true","style":{"display":"block","direction":"ltr","width":"100%"},"children":[["$","path",null,{"d":"M84 248L84 228","fill":"none","stroke":"#9fd0ff","strokeWidth":"31","strokeLinecap":"round"}],["$","path",null,{"d":"M119 232L119 212","fill":"none","stroke":"#9fd0ff","strokeWidth":"34","strokeLinecap":"round"}],["$","path",null,{"d":"M155 228L155 208","fill":"none","stroke":"#9fd0ff","strokeWidth":"35","strokeLinecap":"round"}],["$","path",null,{"d":"M189 234L189 214","fill":"none","stroke":"#9fd0ff","strokeWidth":"34","strokeLinecap":"round"}],["$","path",null,{"d":"M68 226C86 196 178 192 204 222C218 244 214 290 190 316C184 326 186 340 188 352L96 352C98 338 98 328 90 318C70 296 60 254 68 226Z","fill":"none","stroke":"#9fd0ff","strokeWidth":"4","strokeLinejoin":"round"}],["$","path",null,{"d":"M84 248L84 228","fill":"none","strokeWidth":"26","strokeLinecap":"round","style":{"stroke":"var(--background)"}}],["$","path",null,{"d":"M119 232L119 212","fill":"none","strokeWidth":"29","strokeLinecap":"round","style":{"stroke":"var(--background)"}}],["$","path",null,{"d":"M155 228L155 208","fill":"none","strokeWidth":"30","strokeLinecap":"round","style":{"stroke":"var(--background)"}}],["$","path",null,{"d":"M189 234L189 214","fill":"none","strokeWidth":"29","strokeLinecap":"round","style":{"stroke":"var(--background)"}}],["$","path",null,{"d":"M68 226C86 196 178 192 204 222C218 244 214 290 190 316C184 326 186 340 188 352L96 352C98 338 98 328 90 318C70 296 60 254 68 226Z","style":{"fill":"var(--background)"}}]]}],["$","figcaption",null,{"style":{"color":"var(--muted-foreground)","fontSize":"14px"},"children":[["$","code",null,{"children":"00000"}],["$","br",null,{}],"عدد 0"]}]]}],["$","figure",null,{"style":{"margin":0,"padding":"8px","border":"1px solid var(--border)","borderRadius":"10px","textAlign":"center"},"children":[["$","svg",null,{"viewBox":"30 60 270 295","aria-hidden":"true","style":{"display":"block","direction":"ltr","width":"100%"},"children":[["$","path",null,{"d":"M84 248L84 228","fill":"none","stroke":"#9fd0ff","strokeWidth":"31","strokeLinecap":"round"}],["$","path",null,{"d":"M119 232L119 212","fill":"none","stroke":"#9fd0ff","strokeWidth":"34","strokeLinecap":"round"}],["$","path",null,{"d":"M155 228L155 208","fill":"none","stroke":"#9fd0ff","strokeWidth":"35","strokeLinecap":"round"}],["$","path",null,{"d":"M189 218L212 110","fill":"none","stroke":"#9fd0ff","strokeWidth":"34","strokeLinecap":"round"}],["$","path",null,{"d":"M68 226C86 196 178 192 204 222C218 244 214 290 190 316C184 326 186 340 188 352L96 352C98 338 98 328 90 318C70 296 60 254 68 226Z","fill":"none","stroke":"#9fd0ff","strokeWidth":"4","strokeLinejoin":"round"}],["$","path",null,{"d":"M84 248L84 228","fill":"none","strokeWidth":"26","strokeLinecap":"round","style":{"stroke":"var(--background)"}}],["$","path",null,{"d":"M119 232L119 212","fill":"none","strokeWidth":"29","strokeLinecap":"round","style":{"stroke":"var(--background)"}}],["$","path",null,{"d":"M155 228L155 208","fill":"none","strokeWidth":"30","strokeLinecap":"round","style":{"stroke":"var(--background)"}}],["$","path",null,{"d":"M189 218L212 110","fill":"none","strokeWidth":"29","strokeLinecap":"round","style":{"stroke":"var(--background)"}}],["$","path",null,{"d":"M68 226C86 196 178 192 204 222C218 244 214 290 190 316C184 326 186 340 188 352L96 352C98 338 98 328 90 318C70 296 60 254 68 226Z","style":{"fill":"var(--background)"}}]]}],["$","figcaption",null,{"style":{"color":"var(--muted-foreground)","fontSize":"14px"},"children":[["$","code",null,{"children":"00010"}],["$","br",null,{}],"عدد 1"]}]]}],["$","figure",null,{"style":{"margin":0,"padding":"8px","border":"1px solid var(--border)","borderRadius":"10px","textAlign":"center"},"children":[["$","svg",null,{"viewBox":"30 60 270 295","aria-hidden":"true","style":{"display":"block","direction":"ltr","width":"100%"},"children":[["$","path",null,{"d":"M84 248L84 228","fill":"none","stroke":"#9fd0ff","strokeWidth":"31","strokeLinecap":"round"}],["$","path",null,{"d":"M119 232L119 212","fill":"none","stroke":"#9fd0ff","strokeWidth":"34","strokeLinecap":"round"}],["$","path",null,{"d":"M155 212L160 86","fill":"none","stroke":"#9fd0ff","strokeWidth":"35","strokeLinecap":"round"}],["$","path",null,{"d":"M189 218L212 110","fill":"none","stroke":"#9fd0ff","strokeWidth":"34","strokeLinecap":"round"}],"$L7a","$L7b","$L7c","$L7d","$L7e","$L7f"]}],"$L80"]}],"$L81","$L82","$L83"]}]
+22:["$","p",null,{"children":"هورااا! حالا تونستیم یه نمایش برای اعداد ۰ تا ۵ تو ماشین با ۵ بیت داشته باشیم!"}]
+23:["$","p",null,{"children":"ولی اگه در نظر بگیریم هر بیت ۲ حالت داره و ۵ تا بیت استفاده کردیم، پس ۲ به توان ۵ که یعنی ۳۲ حالت می‌تونستیم درست کنیم! این یعنی ما با ۵ تا بیت خیلی بیشتر از عدد ۵ رو هم می‌تونستیم نشون بدیم! پس این روش نمایش اونقدر قدرتمند نیست!"}]
+24:["$","p",null,{"children":"پس روش بهتری لازم داریم."}]
+25:["$","p",null,{"children":["اینکه هر حالت رو به چه عددی نسبت بدیم دست خودمونه. یکی می‌تونه بگه ",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"00000"}]}]}]}]," همون صفر دسیماله، یکی دیگه بگه ",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"11111"}]}]}]}]," صفره! پس می‌تونیم قراردادهای مختلفی برای نمایش اعداد داشته باشیم. یکی از مهم‌ترین و ساده‌ترین‌هاشون اعداد دودوییه."]}]
+26:["$","h2",null,{"id":"اعداد-دودویی-binary","children":["$","$L2",null,{"href":"#اعداد-دودویی-binary","className":"heading-anchor","children":"اعداد دودویی (Binary)"}]}]
+27:["$","p",null,{"children":["توی این روش برای هر بیت یه ارزش مکانی در نظر می‌گیریم که توانی از 2 هست. توی ۵ بیت، از چپ به راست: ",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"2^4"}]}]}]}],"، ",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"2^3"}]}]}]}],"، ",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"2^2"}]}]}]}],"، ",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"2^1"}]}]}]}]," و ",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"2^0"}]}]}]}],". برای پیدا کردن مقدار عدد، ارزش بیت‌هایی که 1 هستن رو جمع می‌زنیم. مثلاً ",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"01011"}]}]}]}]," می‌شه ",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"0×2^4 + 1×2^3 + 0×2^2 + 1×2^1 + 1×2^0 = 11"}]}]}]}],"."]}]
+28:["$","div",null,{"dir":"rtl","style":{"textAlign":"center","overflowX":"auto"},"children":["$","table",null,{"children":[["$","thead",null,{"children":["$","tr",null,{"children":[["$","th",null,{"style":{"textAlign":"center"},"children":"باینری"}],["$","th",null,{"style":{"textAlign":"center"},"children":"دسیمال"}]]}]}],["$","tbody",null,{"children":[["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"00000"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"0"}]]}],["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"00001"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"1"}]]}],["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"00010"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"2"}]]}],["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"00011"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"3"}]]}],["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"00100"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"4"}]]}],["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"00101"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"5"}]]}],["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":"..."}],["$","td",null,{"style":{"textAlign":"center"},"children":"..."}]]}],["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"11110"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"30"}]]}],["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"11111"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"31"}]]}]]}]],"style":{"marginInline":"auto"}}]}]
+29:["$","p",null,{"children":"حالا یه نمایش خوب از اعداد داریم و همه‌ی حالات رو هم استفاده کردیم. هر نمایشی نیاز به تعریف عملیات‌های محاسباتی هم داره، پس میایم جمع و تفریق رو تو نمایش باینری تعریف می‌کنیم!"}]
+2a:["$","h3",null,{"id":"جمع","children":["$","$L2",null,{"href":"#جمع","className":"heading-anchor","children":"جمع"}]}]
+2b:["$","p",null,{"children":"مثل جمع دسیمال، از راست به چپ جمع می‌زنیم. تو جمع عادی وقتی حاصل دو تا رقم از 9 بیشتر می‌شه، یکی به رقم بعدی اضافه می‌کنیم. اینجا هم همینه، ولی خب ۱ بعلاوه ۱ نمی‌شه ۲! چون رقم ۲ نداریم، یکی به رقم بعدی اضافه می‌کنیم (carry) و خودش رو صفر می‌کنیم:"}]
+2c:["$","ul",null,{"children":["\n",["$","li",null,{"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"0 + 0 = 0"}]}]}]}]}],"\n",["$","li",null,{"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"0 + 1 = 1"}]}]}]}]}],"\n",["$","li",null,{"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"1 + 1 = 10"}]}]}]}]}],"\n",["$","li",null,{"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"1 + 1 + 1 = 11"}]}]}]}]}],"\n"]}]
+2d:["$","figure",null,{"data-rehype-pretty-code-figure":"","children":["$","pre",null,{"tabIndex":"0","data-language":"text","data-theme":"code-night","children":["$","code",null,{"data-language":"text","data-theme":"code-night","style":{"display":"grid"},"children":[["$","span",null,{"data-line":"","children":["$","span",null,{"children":"  01011   (11)"}]}],"\n",["$","span",null,{"data-line":"","children":["$","span",null,{"children":"+ 00110   ( 6)"}]}],"\n",["$","span",null,{"data-line":"","children":["$","span",null,{"children":"-------"}]}],"\n",["$","span",null,{"data-line":"","children":["$","span",null,{"children":"  10001   (17)"}]}]]}]}]}]
+2e:["$","p",null,{"children":["حالا اگه جواب توی ۵ بیت جا نشه چی؟ مثلاً عدد ۳۲ باشه و ما نمایشی تو ۵ بیت ازش نداریم! به این می‌گن ",["$","strong",null,{"children":"overflow"}],"."]}]
+2f:["$","figure",null,{"data-rehype-pretty-code-figure":"","children":["$","pre",null,{"tabIndex":"0","data-language":"text","data-theme":"code-night","children":["$","code",null,{"data-language":"text","data-theme":"code-night","style":{"display":"grid"},"children":[["$","span",null,{"data-line":"","children":["$","span",null,{"children":"  11000   (24)"}]}],"\n",["$","span",null,{"data-line":"","children":["$","span",null,{"children":"+ 01100   (12)"}]}],"\n",["$","span",null,{"data-line":"","children":["$","span",null,{"children":"-------"}]}],"\n",["$","span",null,{"data-line":"","children":["$","span",null,{"children":" 100100   (36)"}]}]]}]}]}]
+30:["$","p",null,{"children":["ما فقط ۵ بیت داریم، پس اون 1 سمت چپ دور ریخته می‌شه و جواب می‌شه ",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"00100"}]}]}]}]," یعنی 4!"]}]
+31:["$","p",null,{"children":"خب شاید با خودتون بگین این ۱ بیت رو هم می‌ذاریم کنارش و جواب رو تو ۶ بیت نگه می‌داریم! ولی خب تو CPU ما محل‌های ذخیره‌سازی اعدادمون ثابته، مثلاً ۳۲ بیته، و اگه عدد از ۳۲ بیت بیشتر بشه CPU بیتی اضافه نمی‌کنه و حاصل اشتباه می‌شه، پس ما باید حواسمون باشه!"}]
+32:["$","h3",null,{"id":"تفریق","children":["$","$L2",null,{"href":"#تفریق","className":"heading-anchor","children":"تفریق"}]}]
+33:["$","p",null,{"children":"تفریق هم از راست به چپه. هر وقت لازم شد 1 رو از 0 کم کنیم، از بیت سمت چپی قرض (borrow) می‌گیریم."}]
+34:["$","figure",null,{"data-rehype-pretty-code-figure":"","children":["$","pre",null,{"tabIndex":"0","data-language":"text","data-theme":"code-night","children":["$","code",null,{"data-language":"text","data-theme":"code-night","style":{"display":"grid"},"children":[["$","span",null,{"data-line":"","children":["$","span",null,{"children":"  10011   (19)"}]}],"\n",["$","span",null,{"data-line":"","children":["$","span",null,{"children":"- 00110   ( 6)"}]}],"\n",["$","span",null,{"data-line":"","children":["$","span",null,{"children":"-------"}]}],"\n",["$","span",null,{"data-line":"","children":["$","span",null,{"children":"  01101   (13)"}]}]]}]}]}]
+35:["$","p",null,{"children":["اگه عدد بزرگ‌تر رو از کوچیک‌تر کم کنیم، جواب منفی می‌شه و تو این استاندارد باینری‌ای که ما تعریف کردیم تعریف نشده! مثلاً ",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"00011 - 00101"}]}]}]}]," (یعنی 3 منهای 5) می‌شه ",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"11110"}]}]}]}]," یعنی 30! دلیلش اینه که از صفر که پایین‌تر بریم، دور می‌زنیم و از 31 ادامه می‌دیم. به این هم معمولاً overflow می‌گن (چون از بازه‌ی قابل نمایش بیرون زدیم)؛ توی سخت‌افزار با یه borrow از سمت چپ‌ترین بیت معلوم می‌شه."]}]
+36:["$","h2",null,{"id":"بیت-علامت-sign-magnitude","children":["$","$L2",null,{"href":"#بیت-علامت-sign-magnitude","className":"heading-anchor","children":"بیت علامت (Sign-Magnitude)"}]}]
+37:["$","p",null,{"children":"قرارداد قبلی فقط عددهای صفر و مثبت رو نشون می‌ده. برای عددهای منفی چی کار کنیم؟"}]
+38:["$","p",null,{"children":["یکی از راه‌حل‌ها اینه که یه بیت ",["$","strong",null,{"children":"sign"}]," به سمت چپ بیت‌ها اضافه کنیم: اگه 1 بود عددی که بقیه‌ی بیت‌ها نشون می‌دن منفیه، و اگه 0 بود مثبته. اینجا ۴ بیت برای مقدار عدد داریم و ۱ بیت برای علامت:"]}]
+39:["$","div",null,{"dir":"rtl","style":{"textAlign":"center","overflowX":"auto"},"children":["$","table",null,{"children":[["$","thead",null,{"children":["$","tr",null,{"children":[["$","th",null,{"style":{"textAlign":"center"},"children":"sign = 0"}],["$","th",null,{"style":{"textAlign":"center"},"children":"دسیمال"}],["$","th",null,{"style":{"textAlign":"center"},"children":"sign = 1"}],["$","th",null,{"style":{"textAlign":"center"},"children":"دسیمال"}]]}]}],["$","tbody",null,{"children":[["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"00000"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"+0"}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"10000"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"-0"}]]}],["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"00001"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"+1"}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"10001"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"-1"}]]}],["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"00010"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"+2"}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"10010"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"-2"}]]}],["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"00011"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"+3"}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"10011"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"-3"}]]}],["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"00100"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"+4"}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"10100"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"-4"}]]}],["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"00101"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"+5"}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"10101"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"-5"}]]}],["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":"$L84"}]}]}]}],"$L85","$L86","$L87"]}],"$L88","$L89","$L8a","$L8b","$L8c","$L8d","$L8e","$L8f","$L90"]}]],"style":{"marginInline":"auto"}}]}]
+3a:["$","aside",null,{"className":"my-6 rounded-lg border border-s-[3px] px-4 py-3 text-[0.97rem] leading-[1.9] [&>*:first-child]:mt-0 [&>*:last-child]:mb-0 border-border border-s-muted-foreground bg-muted/50","children":[["$","p",null,{"className":"mb-1.5 flex items-center gap-2 font-bold","children":[["$","$L6f",null,{"icon":{"name":"microscope","size":24,"node":[["path",{"d":"M6 18h8","key":"1borvv"}],["path",{"d":"M3 22h18","key":"8prr45"}],["path",{"d":"M14 22a7 7 0 1 0 0-14h-1","key":"1jwaiy"}],["path",{"d":"M9 14h2","key":"197e7h"}],["path",{"d":"M9 12a2 2 0 0 1-2-2V6h6v4a2 2 0 0 1-2 2Z","key":"1bmzmy"}],["path",{"d":"M12 6V3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3","key":"1drr47"}]]},"className":"size-4 shrink-0 text-muted-foreground","aria-hidden":true}],["$","span",null,{"children":"عمیق‌تر"}],["$","span",null,{"className":"flex items-center gap-2 font-normal text-muted-foreground","children":[["$","span",null,{"aria-hidden":true,"children":"·"}],["$","span",null,{"dir":"auto","children":"دو تا نکته"}]]}]]}],["$","div",null,{"className":"text-foreground/90","children":["$","p",null,{"children":"اول اینکه دو تا صفر داریم، یه صفر مثبت و یه صفر منفی. یعنی یه حالت برای نشون دادن یه عدد بیشتر رو حروم کردیم. دوم اینکه بزرگ‌ترین عدد مثبت از 31 رسیده به 15، و بازه‌مون شده 15- تا 15+."}]}]]}]
+3b:["$","p",null,{"children":"خب این راه‌حل خوبیه، ولی یه مشکل داره: جمعی که قبلاً تعریف کردیم دیگه روش جواب نمی‌ده. مثلاً 5+ و 5- رو عادی جمع بزنیم:"}]
+3c:["$","figure",null,{"data-rehype-pretty-code-figure":"","children":["$","pre",null,{"tabIndex":"0","data-language":"text","data-theme":"code-night","children":["$","code",null,{"data-language":"text","data-theme":"code-night","style":{"display":"grid"},"children":[["$","span",null,{"data-line":"","children":["$","span",null,{"children":"  00101   (+5)"}]}],"\n",["$","span",null,{"data-line":"","children":["$","span",null,{"children":"+ 10101   (-5)"}]}],"\n",["$","span",null,{"data-line":"","children":["$","span",null,{"children":"-------"}]}],"\n",["$","span",null,{"data-line":"","children":["$","span",null,{"children":"  11010   (-10)   wrong!"}]}]]}]}]}]
+3d:["$","h3",null,{"id":"جمع-و-تفریق-جدید","children":["$","$L2",null,{"href":"#جمع-و-تفریق-جدید","className":"heading-anchor","children":"جمع و تفریق جدید"}]}]
+3e:["$","ul",null,{"children":["\n",["$","li",null,{"children":[["$","strong",null,{"children":"علامت‌ها یکی باشن:"}]," مقدارها رو جمع می‌زنیم و همون علامت رو می‌ذاریم. اگه مقدار از 15 بیشتر بشه overflow داریم."]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"علامت‌ها فرق داشته باشن:"}]," مقدار کوچیک‌تر رو از بزرگ‌تر کم می‌کنیم و علامتِ عددِ بزرگ‌تر رو می‌ذاریم."]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"تفریق:"}]," علامت عدد دوم رو برعکس می‌کنیم و بعد طبق دو قانون بالا جمع می‌زنیم."]}],"\n"]}]
+3f:["$","figure",null,{"data-rehype-pretty-code-figure":"","children":["$","pre",null,{"tabIndex":"0","data-language":"text","data-theme":"code-night","children":["$","code",null,{"data-language":"text","data-theme":"code-night","style":{"display":"grid"},"children":[["$","span",null,{"data-line":"","children":["$","span",null,{"children":"(-9) + (+5):  11001 + 00101  ->  1001 - 0101 = 0100  ->  10100 (-4)"}]}],"\n",["$","span",null,{"data-line":"","children":["$","span",null,{"children":"(+9) - (-5):  01001 + 00101  ->  1001 + 0101 = 1110  ->  01110 (+14)"}]}],"\n",["$","span",null,{"data-line":"","children":["$","span",null,{"children":"(+12) + (+7): 1100 + 0111 = 10011  ->  overflow"}]}]]}]}]}]
+40:["$","p",null,{"children":"شاید بگین خب ایرادش چیه؟ یه جمع و تفریق جدید تعریف می‌کنیم که CPU حساب کنه. ولی این کار یه مدار جدا توی CPU می‌خواد که علامت‌ها رو بررسی کنه، مقدارها رو مقایسه کنه و سریع جمع و تفریق انجام بده. در نتیجه CPU بزرگ‌تر، گرون‌تر و کندتر می‌شه. پس بیاین دنبال یه راه‌حل دیگه باشیم که علاوه بر این که عدد منفی رو بتونیم نشون بدیم، جمع و تفریق‌ها هم توش یکسان باشه!"}]
+41:["$","h2",null,{"id":"مکمل-یک-1s-complement","children":["$","$L2",null,{"href":"#مکمل-یک-1s-complement","className":"heading-anchor","children":"مکمل یک (1's Complement)"}]}]
+42:["$","p",null,{"children":["یه راه دیگه برای نمایش عدد منفیه که عدد مثبت رو ",["$","strong",null,{"children":"complement"}]," کنیم (هر 1 رو 0 و هر 0 رو 1 کنیم) و حاصل رو منفیِ همون عدد بگیریم. مثلاً ",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"00101"}]}]}]}]," می‌شه 5+ و ",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"11010"}]}]}]}]," می‌شه 5-. با ۵ بیت:"]}]
+43:["$","div",null,{"dir":"rtl","style":{"textAlign":"center","overflowX":"auto"},"children":["$","table",null,{"children":[["$","thead",null,{"children":["$","tr",null,{"children":[["$","th",null,{"style":{"textAlign":"center"},"children":"مثبت"}],["$","th",null,{"style":{"textAlign":"center"},"children":"دسیمال"}],["$","th",null,{"style":{"textAlign":"center"},"children":"منفی (مکمل)"}],["$","th",null,{"style":{"textAlign":"center"},"children":"دسیمال"}]]}]}],["$","tbody",null,{"children":[["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"00000"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"+0"}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"11111"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"-0"}]]}],["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"00001"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"+1"}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"11110"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"-1"}]]}],["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"00010"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"+2"}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"11101"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"-2"}]]}],["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"00011"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"+3"}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"11100"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"-3"}]]}],["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"00100"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"+4"}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"11011"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"-4"}]]}],["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"00101"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"+5"}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"11010"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"-5"}]]}],["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":"$L91"}]}]}]}],"$L92","$L93","$L94"]}],"$L95","$L96","$L97","$L98","$L99","$L9a","$L9b","$L9c","$L9d"]}]],"style":{"marginInline":"auto"}}]}]
+44:["$","aside",null,{"className":"my-6 rounded-lg border border-s-[3px] px-4 py-3 text-[0.97rem] leading-[1.9] [&>*:first-child]:mt-0 [&>*:last-child]:mb-0 border-border border-s-muted-foreground bg-muted/50","children":[["$","p",null,{"className":"mb-1.5 flex items-center gap-2 font-bold","children":[["$","$L6f",null,{"icon":"$3a:props:children:0:props:children:0:props:icon","className":"size-4 shrink-0 text-muted-foreground","aria-hidden":true}],["$","span",null,{"children":"عمیق‌تر"}],["$","span",null,{"className":"flex items-center gap-2 font-normal text-muted-foreground","children":[["$","span",null,{"aria-hidden":true,"children":"·"}],["$","span",null,{"dir":"auto","children":"نکته"}]]}]]}],["$","div",null,{"className":"text-foreground/90","children":["$","p",null,{"children":["اینجا هم دو تا صفر داریم (",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"00000"}]}]}]}]," و ",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"11111"}]}]}]}],") و بازه‌مون 15- تا 15+ هست."]}]}]]}]
+45:["$","h3",null,{"id":"جمع-و-تفریق","children":["$","$L2",null,{"href":"#جمع-و-تفریق","className":"heading-anchor","children":"جمع و تفریق"}]}]
+46:["$","p",null,{"children":"خبر خوب اینه که همون جمع معمولی تقریباً جواب می‌ده. فقط اگه از سمت چپ carry بیرون زد، باید دوباره با جواب جمعش کنیم (end-around carry). تفریق هم یعنی جمع با مکملِ عدد دوم."}]
+47:["$","figure",null,{"data-rehype-pretty-code-figure":"","children":["$","pre",null,{"tabIndex":"0","data-language":"text","data-theme":"code-night","children":["$","code",null,{"data-language":"text","data-theme":"code-night","style":{"display":"grid"},"children":[["$","span",null,{"data-line":"","children":["$","span",null,{"children":"(+5) + (-2):  00101 + 11101 = 1 00010  ->  00010 + 1 = 00011 (+3)"}]}],"\n",["$","span",null,{"data-line":"","children":["$","span",null,{"children":"(-3) + (-2):  11100 + 11101 = 1 11001  ->  11001 + 1 = 11010 (-5)"}]}],"\n",["$","span",null,{"data-line":"","children":["$","span",null,{"children":"(+3) - (+5):  00011 + 11010 = 11101 (-2)"}]}]]}]}]}]
+48:["$","p",null,{"children":["اگه دو تا عدد هم‌علامت رو جمع بزنیم و علامت جواب برعکس بشه، overflow داریم. مثلاً ",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"01010 + 01000 = 10010"}]}]}]}]," یعنی 10+8 شده 13-!"]}]
+49:["$","p",null,{"children":["اینم روش جالبیه، ولی هنوز مشکل داره: اون مرحله‌ی اضافه‌ی جمعِ carry مدار و زمان بیشتری می‌خواد، و دو تا صفر هم داریم (مثلاً ",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"00101 + 11010"}]}]}]}],"، یعنی ",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"(+5) + (-5)"}]}]}]}],"، می‌شه ",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"11111"}]}]}]}]," که صفر منفیه (",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"-0"}]}]}]}],"))."]}]
+4a:["$","h2",null,{"id":"مکمل-دو-2s-complement","children":["$","$L2",null,{"href":"#مکمل-دو-2s-complement","className":"heading-anchor","children":"مکمل دو (2's Complement)"}]}]
+4b:["$","p",null,{"children":["اینجا برای منفی کردن یه عدد، اول مکمل یکش رو می‌گیریم و بعد ",["$","strong",null,{"children":"یکی بهش اضافه می‌کنیم"}],". مثلاً برای 5-:"]}]
+4c:["$","figure",null,{"data-rehype-pretty-code-figure":"","children":["$","pre",null,{"tabIndex":"0","data-language":"text","data-theme":"code-night","children":["$","code",null,{"data-language":"text","data-theme":"code-night","style":{"display":"grid"},"children":[["$","span",null,{"data-line":"","children":["$","span",null,{"children":" 0101   (+5)"}]}],"\n",["$","span",null,{"data-line":"","children":["$","span",null,{"children":" 1010   (complement)"}]}],"\n",["$","span",null,{"data-line":"","children":["$","span",null,{"children":" 1011   (+1)  ->  -5"}]}]]}]}]}]
+4d:["$","p",null,{"children":["یه جور دیگه هم می‌شه بهش نگاه کرد: ارزش سمت‌چپ‌ترین بیت منفیه. توی ۴ بیت ارزش‌ها می‌شن 8-، 4، 2 و 1. پس ",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"1011"}]}]}]}]," یعنی ",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"-8 + 2 + 1 = -5"}]}]}]}],"."]}]
+4e:["$","div",null,{"dir":"rtl","style":{"textAlign":"center","overflowX":"auto"},"children":["$","table",null,{"children":[["$","thead",null,{"children":["$","tr",null,{"children":[["$","th",null,{"style":{"textAlign":"center"},"children":"2's complement"}],["$","th",null,{"style":{"textAlign":"center"},"children":"دسیمال"}],["$","th",null,{"style":{"textAlign":"center"},"children":"2's complement"}],["$","th",null,{"style":{"textAlign":"center"},"children":"دسیمال"}]]}]}],["$","tbody",null,{"children":[["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"0000"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"0"}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"1000"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"-8"}]]}],["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"0001"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"+1"}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"1001"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"-7"}]]}],["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"0010"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"+2"}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"1010"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"-6"}]]}],["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"0011"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"+3"}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"1011"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"-5"}]]}],["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"0100"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"+4"}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"1100"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"-4"}]]}],["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"0101"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"+5"}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"1101"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"-3"}]]}],["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":"$L9e"}]}]}]}],"$L9f","$La0","$La1"]}],"$La2"]}]],"style":{"marginInline":"auto"}}]}]
+4f:["$","aside",null,{"className":"my-6 rounded-lg border border-s-[3px] px-4 py-3 text-[0.97rem] leading-[1.9] [&>*:first-child]:mt-0 [&>*:last-child]:mb-0 border-border border-s-muted-foreground bg-muted/50","children":[["$","p",null,{"className":"mb-1.5 flex items-center gap-2 font-bold","children":[["$","$L6f",null,{"icon":"$3a:props:children:0:props:children:0:props:icon","className":"size-4 shrink-0 text-muted-foreground","aria-hidden":true}],["$","span",null,{"children":"عمیق‌تر"}],["$","span",null,{"className":"flex items-center gap-2 font-normal text-muted-foreground","children":[["$","span",null,{"aria-hidden":true,"children":"·"}],["$","span",null,{"dir":"auto","children":"نکته"}]]}]]}],["$","div",null,{"className":"text-foreground/90","children":["$","p",null,{"children":["حالا فقط ",["$","strong",null,{"children":"یه دونه صفر"}]," داریم و بازه‌مون 8- تا 7+ شده. (حواستون باشه که 8- قرینه‌ی مثبت نداره.)"]}]}]]}]
+50:["$","h3",null,{"id":"جمع-و-تفریق-1","children":["$","$L2",null,{"href":"#جمع-و-تفریق-1","className":"heading-anchor","children":"جمع و تفریق"}]}]
+51:["$","p",null,{"children":"همون جمع معمولی باینری رو انجام می‌دیم و carry بیرون‌زده از سمت چپ رو دور می‌ریزیم. تفریق هم یعنی جمع با مکمل دوی عدد دوم. پس یه مدار جمع‌کننده (با یه کم مدار اضافه برای مکمل گرفتن) برای هر دو کار کافیه!"}]
+52:["$","figure",null,{"data-rehype-pretty-code-figure":"","children":["$","pre",null,{"tabIndex":"0","data-language":"text","data-theme":"code-night","children":["$","code",null,{"data-language":"text","data-theme":"code-night","style":{"display":"grid"},"children":[["$","span",null,{"data-line":"","children":["$","span",null,{"children":"(+5) + (-2):  0101 + 1110 = 1 0011  ->  0011 (+3)"}]}],"\n",["$","span",null,{"data-line":"","children":["$","span",null,{"children":"(-3) + (-2):  1101 + 1110 = 1 1011  ->  1011 (-5)"}]}],"\n",["$","span",null,{"data-line":"","children":["$","span",null,{"children":"(+3) - (+5):  0011 + 1011 = 1110 (-2)"}]}]]}]}]}]
+53:["$","aside",null,{"className":"my-6 rounded-lg border border-s-[3px] px-4 py-3 text-[0.97rem] leading-[1.9] [&>*:first-child]:mt-0 [&>*:last-child]:mb-0 border-destructive/25 border-s-destructive bg-destructive/[0.07]","children":[["$","p",null,{"className":"mb-1.5 flex items-center gap-2 font-bold","children":[["$","$L6f",null,{"icon":{"name":"bug","size":24,"node":[["path",{"d":"M12 20v-9","key":"1qisl0"}],["path",{"d":"M14 7a4 4 0 0 1 4 4v3a6 6 0 0 1-12 0v-3a4 4 0 0 1 4-4z","key":"uouzyp"}],["path",{"d":"M14.12 3.88 16 2","key":"qol33r"}],["path",{"d":"M21 21a4 4 0 0 0-3.81-4","key":"1b0z45"}],["path",{"d":"M21 5a4 4 0 0 1-3.55 3.97","key":"5cxbf6"}],["path",{"d":"M22 13h-4","key":"1jl80f"}],["path",{"d":"M3 21a4 4 0 0 1 3.81-4","key":"1fjd4g"}],["path",{"d":"M3 5a4 4 0 0 0 3.55 3.97","key":"1d7oge"}],["path",{"d":"M6 13H2","key":"82j7cp"}],["path",{"d":"m8 2 1.88 1.88","key":"fmnt4t"}],["path",{"d":"M9 7.13V6a3 3 0 1 1 6 0v1.13","key":"1vgav8"}]]},"className":"size-4 shrink-0 text-destructive","aria-hidden":true}],["$","span",null,{"children":"اشتباه رایج"}],["$","span",null,{"className":"flex items-center gap-2 font-normal text-muted-foreground","children":[["$","span",null,{"aria-hidden":true,"children":"·"}],["$","span",null,{"dir":"auto","children":"دقت کن"}]]}]]}],["$","div",null,{"className":"text-foreground/90","children":["$","p",null,{"children":"carry با overflow فرق داره. overflow وقتیه که دو تا عدد هم‌علامت جمع بشن و علامت جواب برعکس بشه:"}]}]]}]
+54:["$","figure",null,{"data-rehype-pretty-code-figure":"","children":["$","pre",null,{"tabIndex":"0","data-language":"text","data-theme":"code-night","children":["$","code",null,{"data-language":"text","data-theme":"code-night","style":{"display":"grid"},"children":[["$","span",null,{"data-line":"","children":["$","span",null,{"children":"(+5) + (+4):  0101 + 0100 = 1001    (-7)  overflow"}]}],"\n",["$","span",null,{"data-line":"","children":["$","span",null,{"children":"(-6) + (-5):  1010 + 1011 = 1 0101  (+5)  overflow"}]}]]}]}]}]
+55:["$","p",null,{"children":"به خاطر همین سادگی، تقریباً همه‌ی کامپیوترهای امروزی عددهای صحیح علامت‌دار رو با مکمل دو نشون می‌دن، چون هم برای جمع و هم برای تفریق از یه مدار ساده‌ی جمع عادی استفاده می‌کنیم و برای منفی کردن یه عدد هم از یه مدار ساده‌ی مکمل گرفتن (به‌علاوه‌ی یک). ببین چقدر ساده؟ صفر هم دو تا نیست!"}]
+56:["$","aside",null,{"className":"my-6 rounded-lg border border-s-[3px] px-4 py-3 text-[0.97rem] leading-[1.9] [&>*:first-child]:mt-0 [&>*:last-child]:mb-0 border-warning/30 border-s-warning bg-warning/[0.08]","children":[["$","p",null,{"dir":"ltr","className":"mb-1.5 flex items-center gap-2 font-bold","children":[["$","$L6f",null,{"icon":{"name":"star","size":24,"node":[["path",{"d":"M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z","key":"r04s7s"}]]},"className":"size-4 shrink-0 fill-warning text-warning","aria-hidden":true}],["$","span",null,{"children":"Night Tip"}],["$","span",null,{"className":"flex items-center gap-2 font-normal text-muted-foreground","children":[["$","span",null,{"aria-hidden":true,"children":"·"}],["$","span",null,{"dir":"auto","children":"Hint"}]]}]]}],["$","div",null,{"className":"text-foreground/90","children":["$","p",null,{"children":["اگه دقت کرده باشی، یه چیز جالب بین این نمایش‌ها هست: همه‌شون عددهای مثبت رو دقیقاً مثل هم، یعنی همون باینری خودمون، نشون می‌دن! تازه تو هر سه تا نمایشی که عدد منفی دارن (بیت علامت، مکمل یک و مکمل دو) سمت‌چپ‌ترین بیت برای عدد منفی ",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"1"}]}]}]}]," و برای عدد مثبت ",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"0"}]}]}]}]," هست. پس با یه نگاه به اولین بیت از سمت چپ می‌فهمی عدد مثبته یا منفی!"]}]}]]}]
+57:["$","h2",null,{"id":"اعداد-bcd","children":["$","$L2",null,{"href":"#اعداد-bcd","className":"heading-anchor","children":"اعداد BCD"}]}]
+58:["$","p",null,{"children":["BCD مخفف Binary-Coded Decimal هست. اینجا کل عدد رو یک‌جا به باینری تبدیل نمی‌کنیم، بلکه ",["$","strong",null,{"children":"هر رقم دسیمال رو جدا"}]," با ۴ بیت نشون می‌دیم."]}]
+59:["$","div",null,{"dir":"rtl","style":{"textAlign":"center","overflowX":"auto"},"children":["$","table",null,{"children":[["$","thead",null,{"children":["$","tr",null,{"children":[["$","th",null,{"style":{"textAlign":"center"},"children":"رقم"}],["$","th",null,{"style":{"textAlign":"center"},"children":"BCD"}],["$","th",null,{"style":{"textAlign":"center"},"children":"رقم"}],["$","th",null,{"style":{"textAlign":"center"},"children":"BCD"}]]}]}],["$","tbody",null,{"children":[["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":"0"}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"0000"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"5"}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"0101"}]}]}]}]}]]}],["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":"1"}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"0001"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"6"}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"0110"}]}]}]}]}]]}],["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":"2"}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"0010"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"7"}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"0111"}]}]}]}]}]]}],["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":"3"}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"0011"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"8"}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"1000"}]}]}]}]}]]}],["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":"4"}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"0100"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"9"}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"1001"}]}]}]}]}]]}]]}]],"style":{"marginInline":"auto"}}]}]
+5a:["$","p",null,{"children":"مثلاً 59 این‌طوری می‌شه:"}]
+5b:["$","figure",null,{"data-rehype-pretty-code-figure":"","children":["$","pre",null,{"tabIndex":"0","data-language":"text","data-theme":"code-night","children":["$","code",null,{"data-language":"text","data-theme":"code-night","style":{"display":"grid"},"children":[["$","span",null,{"data-line":"","children":["$","span",null,{"children":"0101  1001"}]}],"\n",["$","span",null,{"data-line":"","children":["$","span",null,{"children":"  5     9"}]}]]}]}]}]
+5c:["$","p",null,{"children":["در حالی که باینری معمولیش ",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"111011"}]}]}]}]," هست. حالت‌های ",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"1010"}]}]}]}]," تا ",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"1111"}]}]}]}]," هم استفاده نمی‌شن."]}]
+5d:["$","h3",null,{"id":"جمع-در-bcd","children":["$","$L2",null,{"href":"#جمع-در-bcd","className":"heading-anchor","children":"جمع در BCD"}]}]
+5e:["$","p",null,{"children":["رقم به رقم جمع می‌زنیم. اگه جواب یه رقم از 9 بیشتر شد یا از ۴ بیت carry بیرون زد، 6 (",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"0110"}]}]}]}],") بهش اضافه می‌کنیم تا از اون ۶ حالت بی‌استفاده رد بشیم و carry درست به رقم بعدی بره."]}]
+5f:["$","figure",null,{"data-rehype-pretty-code-figure":"","children":["$","pre",null,{"tabIndex":"0","data-language":"text","data-theme":"code-night","children":["$","code",null,{"data-language":"text","data-theme":"code-night","style":{"display":"grid"},"children":[["$","span",null,{"data-line":"","children":["$","span",null,{"children":"7 + 5:    0111 + 0101 = 1100  (>9)"}]}],"\n",["$","span",null,{"data-line":"","children":["$","span",null,{"children":"          1100 + 0110 = 1 0010        ->  0001 0010  (12)"}]}],"\n",["$","span",null,{"data-line":"","children":" "}],"\n",["$","span",null,{"data-line":"","children":["$","span",null,{"children":"38 + 45:  1000 + 0101 = 1101  (>9)"}]}],"\n",["$","span",null,{"data-line":"","children":["$","span",null,{"children":"          1101 + 0110 = 1 0011        ->  digit 3, carry 1"}]}],"\n",["$","span",null,{"data-line":"","children":["$","span",null,{"children":"          0011 + 0100 + 1 = 1000      ->  1000 0011  (83)"}]}],"\n",["$","span",null,{"data-line":"","children":" "}],"\n",["$","span",null,{"data-line":"","children":["$","span",null,{"children":"9 + 8:    1001 + 1000 = 1 0001  (carry)"}]}],"\n",["$","span",null,{"data-line":"","children":["$","span",null,{"children":"          0001 + 0110 = 0111          ->  0001 0111  (17)"}]}]]}]}]}]
+60:["$","aside",null,{"className":"my-6 rounded-lg border border-s-[3px] px-4 py-3 text-[0.97rem] leading-[1.9] [&>*:first-child]:mt-0 [&>*:last-child]:mb-0 border-border border-s-muted-foreground bg-muted/50","children":[["$","p",null,{"className":"mb-1.5 flex items-center gap-2 font-bold","children":[["$","$L6f",null,{"icon":"$3a:props:children:0:props:children:0:props:icon","className":"size-4 shrink-0 text-muted-foreground","aria-hidden":true}],["$","span",null,{"children":"عمیق‌تر"}],["$","span",null,{"className":"flex items-center gap-2 font-normal text-muted-foreground","children":[["$","span",null,{"aria-hidden":true,"children":"·"}],["$","span",null,{"dir":"auto","children":"نکته"}]]}]]}],["$","div",null,{"className":"text-foreground/90","children":["$","p",null,{"children":"BCD جای بیشتری می‌گیره، در حالی که تا اینجا تلاش می‌کردیم از بیت‌ها کمتر و بهتر استفاده کنیم تا فضای کمتری بره و سرعت بیشتر بشه. ولی خب BCD هم کاربرد خودش رو داره! بیشتر تو جاهایی که خطا خیلی مهمه و نباید پیش بیاد، مثل محاسبات مالی بانک‌ها، و همین‌طور تو ساعت دیجیتال."}]}]]}]
+61:["$","h3",null,{"id":"چرا-باینری-معمولی-گاهی-خطا-داره","children":["$","$L2",null,{"href":"#چرا-باینری-معمولی-گاهی-خطا-داره","className":"heading-anchor","children":"چرا باینری معمولی گاهی خطا داره؟"}]}]
+62:["$","p",null,{"children":["کسرهایی مثل ",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"0.1"}]}]}]}]," توی باینری هیچ‌وقت تموم نمی‌شن، همون‌طور که ",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"1/3"}]}]}]}]," توی دسیمال می‌شه ",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"0.333..."}]}]}]}],":"]}]
+63:["$","figure",null,{"data-rehype-pretty-code-figure":"","children":["$","pre",null,{"tabIndex":"0","data-language":"text","data-theme":"code-night","children":["$","code",null,{"data-language":"text","data-theme":"code-night","style":{"display":"grid"},"children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"0.1 = 0.000110011001100110011...  (binary)"}]}]}]}]}]
+64:["$","p",null,{"children":"کامپیوتر جای محدودی داره، پس مجبوره یه جایی عدد رو گرد کنه. نتیجه‌اش رو مثلاً توی Python یا JavaScript می‌شه دید:"}]
+65:["$","figure",null,{"data-rehype-pretty-code-figure":"","children":["$","pre",null,{"tabIndex":"0","data-language":"text","data-theme":"code-night","children":["$","code",null,{"data-language":"text","data-theme":"code-night","style":{"display":"grid"},"children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"0.1 + 0.2 = 0.30000000000000004"}]}]}]}]}]
+66:["$","p",null,{"children":"توی BCD هر رقم دسیمال دقیقاً ذخیره می‌شه، پس این خطا پیش نمیاد:"}]
+67:["$","figure",null,{"data-rehype-pretty-code-figure":"","children":["$","pre",null,{"tabIndex":"0","data-language":"text","data-theme":"code-night","children":["$","code",null,{"data-language":"text","data-theme":"code-night","style":{"display":"grid"},"children":[["$","span",null,{"data-line":"","children":["$","span",null,{"children":"  0000.0001   (0.1)"}]}],"\n",["$","span",null,{"data-line":"","children":["$","span",null,{"children":"+ 0000.0010   (0.2)"}]}],"\n",["$","span",null,{"data-line":"","children":["$","span",null,{"children":"-----------"}]}],"\n",["$","span",null,{"data-line":"","children":["$","span",null,{"children":"  0000.0011   (0.3)"}]}]]}]}]}]
+68:["$","p",null,{"children":["البته BCD هم همه‌ی خطاها رو حذف نمی‌کنه: عددی مثل ",["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"1/3"}]}]}]}]," باز هم باید گرد بشه."]}]
+69:["$","h2",null,{"id":"دیگه-چه-استانداردهایی-هست","children":["$","$L2",null,{"href":"#دیگه-چه-استانداردهایی-هست","className":"heading-anchor","children":"دیگه چه استانداردهایی هست؟"}]}]
+6a:["$","p",null,{"children":"کدهای دیگه‌ای هم هستن که با ۴ بیت رقم‌های 0 تا 9 رو نشون می‌دن:"}]
+6b:["$","div",null,{"dir":"rtl","style":{"textAlign":"center","overflowX":"auto"},"children":["$","table",null,{"children":[["$","thead",null,{"children":["$","tr",null,{"children":[["$","th",null,{"style":{"textAlign":"center"},"children":"دسیمال"}],["$","th",null,{"style":{"textAlign":"center"},"children":"BCD (8421)"}],["$","th",null,{"style":{"textAlign":"center"},"children":"Excess-3"}],["$","th",null,{"style":{"textAlign":"center"},"children":"Aiken (2421)"}],["$","th",null,{"style":{"textAlign":"center"},"children":"84-2-1"}],["$","th",null,{"style":{"textAlign":"center"},"children":"Gray"}]]}]}],["$","tbody",null,{"children":[["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":"0"}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"0000"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"0011"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"0000"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"0000"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"0000"}]}]}]}]}]]}],["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":"1"}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"0001"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"0100"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"0001"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"0111"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"0001"}]}]}]}]}]]}],["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":"2"}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"0010"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"0101"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"0010"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"0110"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":"$La3"}]}]}]]}],"$La4","$La5","$La6","$La7","$La8","$La9","$Laa"]}]],"style":{"marginInline":"auto"}}]}]
+6c:["$","ul",null,{"children":["\n",["$","li",null,{"children":[["$","strong",null,{"children":"Excess-3:"}]," همون BCD به‌اضافه‌ی 3 هست. مکمل یکِ کد هر رقم، کدِ 9 منهای اون رقم می‌شه."]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"Aiken (2421):"}]," ارزش بیت‌ها 2، 4، 2 و 1 هست و همون خاصیت مکمل رو داره."]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"84-2-1:"}]," دو بیت آخر ارزش منفی دارن (2- و 1-). این هم همون خاصیت مکمل رو داره."]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"Gray:"}]," ارزش مکانی نداره و هر دو عدد پشت سر هم فقط توی یک بیت فرق دارن. توی سنسورهای چرخشی (encoder) به کار می‌ره."]}],"\n"]}]
+6d:["$","p",null,{"children":["$","strong",null,{"children":"شبتون بخیر"}]}]
+6e:["$","p",null,{"children":"امیدوارم خواب ببینین چطوری با ۱۰ تا انگشت می‌شه از ۰ تا ۱۰۲۳ شمرد!"}]
+72:null
+79:["$","div",null,{"data-code-night":true,"children":["$","$L76",null,{"parallelRouterKey":"children","template":["$","$L77",null,{}]}]}]
+d:300
+7a:["$","path",null,{"d":"M68 226C86 196 178 192 204 222C218 244 214 290 190 316C184 326 186 340 188 352L96 352C98 338 98 328 90 318C70 296 60 254 68 226Z","fill":"none","stroke":"#9fd0ff","strokeWidth":"4","strokeLinejoin":"round"}]
+7b:["$","path",null,{"d":"M84 248L84 228","fill":"none","strokeWidth":"26","strokeLinecap":"round","style":{"stroke":"var(--background)"}}]
+7c:["$","path",null,{"d":"M119 232L119 212","fill":"none","strokeWidth":"29","strokeLinecap":"round","style":{"stroke":"var(--background)"}}]
+7d:["$","path",null,{"d":"M155 212L160 86","fill":"none","strokeWidth":"30","strokeLinecap":"round","style":{"stroke":"var(--background)"}}]
+7e:["$","path",null,{"d":"M189 218L212 110","fill":"none","strokeWidth":"29","strokeLinecap":"round","style":{"stroke":"var(--background)"}}]
+7f:["$","path",null,{"d":"M68 226C86 196 178 192 204 222C218 244 214 290 190 316C184 326 186 340 188 352L96 352C98 338 98 328 90 318C70 296 60 254 68 226Z","style":{"fill":"var(--background)"}}]
+80:["$","figcaption",null,{"style":{"color":"var(--muted-foreground)","fontSize":"14px"},"children":[["$","code",null,{"children":"00110"}],["$","br",null,{}],"عدد 2"]}]
+81:["$","figure",null,{"style":{"margin":0,"padding":"8px","border":"1px solid var(--border)","borderRadius":"10px","textAlign":"center"},"children":[["$","svg",null,{"viewBox":"30 60 270 295","aria-hidden":"true","style":{"display":"block","direction":"ltr","width":"100%"},"children":[["$","path",null,{"d":"M84 248L84 228","fill":"none","stroke":"#9fd0ff","strokeWidth":"31","strokeLinecap":"round"}],["$","path",null,{"d":"M119 216L108 106","fill":"none","stroke":"#9fd0ff","strokeWidth":"34","strokeLinecap":"round"}],["$","path",null,{"d":"M155 212L160 86","fill":"none","stroke":"#9fd0ff","strokeWidth":"35","strokeLinecap":"round"}],["$","path",null,{"d":"M189 218L212 110","fill":"none","stroke":"#9fd0ff","strokeWidth":"34","strokeLinecap":"round"}],["$","path",null,{"d":"M68 226C86 196 178 192 204 222C218 244 214 290 190 316C184 326 186 340 188 352L96 352C98 338 98 328 90 318C70 296 60 254 68 226Z","fill":"none","stroke":"#9fd0ff","strokeWidth":"4","strokeLinejoin":"round"}],["$","path",null,{"d":"M84 248L84 228","fill":"none","strokeWidth":"26","strokeLinecap":"round","style":{"stroke":"var(--background)"}}],["$","path",null,{"d":"M119 216L108 106","fill":"none","strokeWidth":"29","strokeLinecap":"round","style":{"stroke":"var(--background)"}}],["$","path",null,{"d":"M155 212L160 86","fill":"none","strokeWidth":"30","strokeLinecap":"round","style":{"stroke":"var(--background)"}}],["$","path",null,{"d":"M189 218L212 110","fill":"none","strokeWidth":"29","strokeLinecap":"round","style":{"stroke":"var(--background)"}}],["$","path",null,{"d":"M68 226C86 196 178 192 204 222C218 244 214 290 190 316C184 326 186 340 188 352L96 352C98 338 98 328 90 318C70 296 60 254 68 226Z","style":{"fill":"var(--background)"}}]]}],["$","figcaption",null,{"style":{"color":"var(--muted-foreground)","fontSize":"14px"},"children":[["$","code",null,{"children":"01110"}],["$","br",null,{}],"عدد 3"]}]]}]
+82:["$","figure",null,{"style":{"margin":0,"padding":"8px","border":"1px solid var(--border)","borderRadius":"10px","textAlign":"center"},"children":[["$","svg",null,{"viewBox":"30 60 270 295","aria-hidden":"true","style":{"display":"block","direction":"ltr","width":"100%"},"children":[["$","path",null,{"d":"M84 232L56 150","fill":"none","stroke":"#9fd0ff","strokeWidth":"31","strokeLinecap":"round"}],["$","path",null,{"d":"M119 216L108 106","fill":"none","stroke":"#9fd0ff","strokeWidth":"34","strokeLinecap":"round"}],["$","path",null,{"d":"M155 212L160 86","fill":"none","stroke":"#9fd0ff","strokeWidth":"35","strokeLinecap":"round"}],["$","path",null,{"d":"M189 218L212 110","fill":"none","stroke":"#9fd0ff","strokeWidth":"34","strokeLinecap":"round"}],["$","path",null,{"d":"M68 226C86 196 178 192 204 222C218 244 214 290 190 316C184 326 186 340 188 352L96 352C98 338 98 328 90 318C70 296 60 254 68 226Z","fill":"none","stroke":"#9fd0ff","strokeWidth":"4","strokeLinejoin":"round"}],["$","path",null,{"d":"M84 232L56 150","fill":"none","strokeWidth":"26","strokeLinecap":"round","style":{"stroke":"var(--background)"}}],["$","path",null,{"d":"M119 216L108 106","fill":"none","strokeWidth":"29","strokeLinecap":"round","style":{"stroke":"var(--background)"}}],["$","path",null,{"d":"M155 212L160 86","fill":"none","strokeWidth":"30","strokeLinecap":"round","style":{"stroke":"var(--background)"}}],["$","path",null,{"d":"M189 218L212 110","fill":"none","strokeWidth":"29","strokeLinecap":"round","style":{"stroke":"var(--background)"}}],["$","path",null,{"d":"M68 226C86 196 178 192 204 222C218 244 214 290 190 316C184 326 186 340 188 352L96 352C98 338 98 328 90 318C70 296 60 254 68 226Z","style":{"fill":"var(--background)"}}]]}],["$","figcaption",null,{"style":{"color":"var(--muted-foreground)","fontSize":"14px"},"children":[["$","code",null,{"children":"11110"}],["$","br",null,{}],"عدد 4"]}]]}]
+83:["$","figure",null,{"style":{"margin":0,"padding":"8px","border":"1px solid var(--border)","borderRadius":"10px","textAlign":"center"},"children":[["$","svg",null,{"viewBox":"30 60 270 295","aria-hidden":"true","style":{"display":"block","direction":"ltr","width":"100%"},"children":[["$","path",null,{"d":"M84 232L56 150","fill":"none","stroke":"#9fd0ff","strokeWidth":"31","strokeLinecap":"round"}],["$","path",null,{"d":"M119 216L108 106","fill":"none","stroke":"#9fd0ff","strokeWidth":"34","strokeLinecap":"round"}],["$","path",null,{"d":"M155 212L160 86","fill":"none","stroke":"#9fd0ff","strokeWidth":"35","strokeLinecap":"round"}],["$","path",null,{"d":"M189 218L212 110","fill":"none","stroke":"#9fd0ff","strokeWidth":"34","strokeLinecap":"round"}],["$","path",null,{"d":"M196 282L264 208","fill":"none","stroke":"#9fd0ff","strokeWidth":"39","strokeLinecap":"round"}],["$","path",null,{"d":"M68 226C86 196 178 192 204 222C218 244 214 290 190 316C184 326 186 340 188 352L96 352C98 338 98 328 90 318C70 296 60 254 68 226Z","fill":"none","stroke":"#9fd0ff","strokeWidth":"4","strokeLinejoin":"round"}],["$","path",null,{"d":"M84 232L56 150","fill":"none","strokeWidth":"26","strokeLinecap":"round","style":{"stroke":"var(--background)"}}],["$","path",null,{"d":"M119 216L108 106","fill":"none","strokeWidth":"29","strokeLinecap":"round","style":{"stroke":"var(--background)"}}],["$","path",null,{"d":"M155 212L160 86","fill":"none","strokeWidth":"30","strokeLinecap":"round","style":{"stroke":"var(--background)"}}],["$","path",null,{"d":"M189 218L212 110","fill":"none","strokeWidth":"29","strokeLinecap":"round","style":{"stroke":"var(--background)"}}],["$","path",null,{"d":"M196 282L264 208","fill":"none","strokeWidth":"34","strokeLinecap":"round","style":{"stroke":"var(--background)"}}],["$","path",null,{"d":"M68 226C86 196 178 192 204 222C218 244 214 290 190 316C184 326 186 340 188 352L96 352C98 338 98 328 90 318C70 296 60 254 68 226Z","style":{"fill":"var(--background)"}}]]}],["$","figcaption",null,{"style":{"color":"var(--muted-foreground)","fontSize":"14px"},"children":[["$","code",null,{"children":"11111"}],["$","br",null,{}],"عدد 5"]}]]}]
+84:["$","span",null,{"children":"00110"}]
+85:["$","td",null,{"style":{"textAlign":"center"},"children":"+6"}]
+86:["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"10110"}]}]}]}]}]
+87:["$","td",null,{"style":{"textAlign":"center"},"children":"-6"}]
+88:["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"00111"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"+7"}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"10111"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"-7"}]]}]
+89:["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"01000"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"+8"}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"11000"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"-8"}]]}]
+8a:["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"01001"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"+9"}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"11001"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"-9"}]]}]
+8b:["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"01010"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"+10"}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"11010"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"-10"}]]}]
+8c:["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"01011"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"+11"}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"11011"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"-11"}]]}]
+8d:["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"01100"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"+12"}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"11100"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"-12"}]]}]
+8e:["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"01101"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"+13"}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"11101"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"-13"}]]}]
+8f:["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"01110"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"+14"}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"11110"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"-14"}]]}]
+90:["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"01111"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"+15"}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"11111"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"-15"}]]}]
+91:["$","span",null,{"children":"00110"}]
+92:["$","td",null,{"style":{"textAlign":"center"},"children":"+6"}]
+93:["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"11001"}]}]}]}]}]
+94:["$","td",null,{"style":{"textAlign":"center"},"children":"-6"}]
+95:["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"00111"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"+7"}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"11000"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"-7"}]]}]
+96:["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"01000"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"+8"}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"10111"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"-8"}]]}]
+97:["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"01001"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"+9"}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"10110"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"-9"}]]}]
+98:["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"01010"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"+10"}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"10101"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"-10"}]]}]
+99:["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"01011"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"+11"}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"10100"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"-11"}]]}]
+9a:["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"01100"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"+12"}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"10011"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"-12"}]]}]
+9b:["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"01101"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"+13"}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"10010"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"-13"}]]}]
+9c:["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"01110"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"+14"}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"10001"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"-14"}]]}]
+9d:["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"01111"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"+15"}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"10000"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"-15"}]]}]
+9e:["$","span",null,{"children":"0110"}]
+9f:["$","td",null,{"style":{"textAlign":"center"},"children":"+6"}]
+a0:["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"1110"}]}]}]}]}]
+a1:["$","td",null,{"style":{"textAlign":"center"},"children":"-2"}]
+a2:["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"0111"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"+7"}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"1111"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":"-1"}]]}]
+a3:["$","span",null,{"data-line":"","children":["$","span",null,{"children":"0011"}]}]
+a4:["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":"3"}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"0011"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"0110"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"0011"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"0101"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"0010"}]}]}]}]}]]}]
+a5:["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":"4"}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"0100"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"0111"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"0100"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"0100"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"0110"}]}]}]}]}]]}]
+a6:["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":"5"}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"0101"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"1000"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"1011"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"1011"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"0111"}]}]}]}]}]]}]
+a7:["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":"6"}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"0110"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"1001"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"1100"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"1010"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"0101"}]}]}]}]}]]}]
+a8:["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":"7"}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"0111"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"1010"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"1101"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"1001"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"0100"}]}]}]}]}]]}]
+a9:["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":"8"}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"1000"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"1011"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"1110"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"1000"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"1100"}]}]}]}]}]]}]
+aa:["$","tr",null,{"children":[["$","td",null,{"style":{"textAlign":"center"},"children":"9"}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"1001"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"1100"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"1111"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"1111"}]}]}]}]}],["$","td",null,{"style":{"textAlign":"center"},"children":["$","span",null,{"data-rehype-pretty-code-figure":"","children":["$","code",null,{"data-language":"plaintext","data-theme":"code-night","children":["$","span",null,{"data-line":"","children":["$","span",null,{"children":"1101"}]}]}]}]}]]}]
+d:C
+15:0
+f:"$undefined"
+11:"$undefined"
+14:"$undefined"
+c:"$undefined"
